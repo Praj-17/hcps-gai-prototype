@@ -1,0 +1,70 @@
+{
+  "routes": [
+    {
+      "planId": "health-4yr",
+      "careers": ["Health"],
+      "paths": ["4-year college"],
+      "strengths": ["Science", "Math"]
+    },
+    {
+      "planId": "health-community",
+      "careers": ["Health"],
+      "paths": ["community college", "trade/technical", "undecided"],
+      "strengths": ["Science", "Math"]
+    },
+    {
+      "planId": "tech-4yr",
+      "careers": ["Tech"],
+      "paths": ["4-year college"],
+      "strengths": ["Math", "Technology", "Science"]
+    },
+    {
+      "planId": "tech-community",
+      "careers": ["Tech"],
+      "paths": ["community college", "trade/technical", "undecided"],
+      "strengths": ["Math", "Technology"]
+    },
+    {
+      "planId": "business-4yr",
+      "careers": ["Business"],
+      "paths": ["4-year college"],
+      "strengths": ["English", "Math", "Technology"]
+    },
+    {
+      "planId": "business-community",
+      "careers": ["Business"],
+      "paths": ["community college", "trade/technical", "undecided"],
+      "strengths": ["English", "Math"]
+    },
+    {
+      "planId": "trades",
+      "careers": ["Skilled Trades"],
+      "paths": ["4-year college", "trade/technical", "community college", "undecided"],
+      "strengths": ["Shop", "Math", "Technology"]
+    },
+    {
+      "planId": "trades-military",
+      "careers": ["Skilled Trades"],
+      "paths": ["military"],
+      "strengths": ["Shop", "Math"]
+    },
+    {
+      "planId": "arts",
+      "careers": ["Arts"],
+      "paths": ["4-year college", "community college", "undecided"],
+      "strengths": ["Arts", "English"]
+    },
+    {
+      "planId": "military",
+      "careers": [],
+      "paths": ["military"],
+      "strengths": []
+    },
+    {
+      "planId": "exploration",
+      "careers": [],
+      "paths": ["undecided"],
+      "strengths": []
+    }
+  ]
+}

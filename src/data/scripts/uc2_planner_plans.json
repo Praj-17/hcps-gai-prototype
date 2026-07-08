@@ -1,0 +1,112 @@
+{
+  "health-4yr": {
+    "id": "health-4yr",
+    "title": "Health Sciences Pathway",
+    "cluster": "Health Science",
+    "courses": ["AP Biology", "Anatomy & Physiology", "Health Science CTE Intro"],
+    "nextActions": [
+      "Talk to your counselor about AP Biology for next year",
+      "Explore the CTE Health Sciences pathway fair in the fall"
+    ]
+  },
+  "health-community": {
+    "id": "health-community",
+    "title": "Allied Health & Nursing Prep",
+    "cluster": "Health Science",
+    "courses": ["Health Science Foundations", "Medical Terminology", "Dual-enrollment Nursing Prep"],
+    "nextActions": [
+      "Ask about dual enrollment at the local community college",
+      "Job-shadow at a clinic or hospital this semester"
+    ]
+  },
+  "tech-4yr": {
+    "id": "tech-4yr",
+    "title": "Computer Science & Engineering Pathway",
+    "cluster": "Information Technology",
+    "courses": ["AP Computer Science A", "Data Structures", "Engineering Design"],
+    "nextActions": [
+      "Join the Coding Club or Robotics team",
+      "Ask about AP CS and math progression with your counselor"
+    ]
+  },
+  "tech-community": {
+    "id": "tech-community",
+    "title": "IT & Computing Pathway",
+    "cluster": "Information Technology",
+    "courses": ["Computer Science Foundations", "Cybersecurity I", "Dual-enrollment IT"],
+    "nextActions": [
+      "Ask about dual enrollment at the local community college",
+      "Join the Coding Club or Robotics team"
+    ]
+  },
+  "business-4yr": {
+    "id": "business-4yr",
+    "title": "Business & Entrepreneurship Pathway",
+    "cluster": "Business Management & Administration",
+    "courses": ["AP Economics", "Business Management", "Accounting I"],
+    "nextActions": [
+      "Join DECA or a student entrepreneurship club",
+      "Talk to your counselor about math and English coursework for business majors"
+    ]
+  },
+  "business-community": {
+    "id": "business-community",
+    "title": "Business Operations & Finance",
+    "cluster": "Finance",
+    "courses": ["Personal Finance", "Business Foundations", "Dual-enrollment Accounting"],
+    "nextActions": [
+      "Explore dual enrollment business courses",
+      "Interview a local small-business owner about career paths"
+    ]
+  },
+  "trades": {
+    "id": "trades",
+    "title": "Skilled Trades Pathway",
+    "cluster": "Architecture & Construction",
+    "courses": ["CTE Construction", "Welding I", "Workplace Readiness"],
+    "nextActions": [
+      "Visit the career & technical center open house",
+      "Talk to your counselor about apprenticeship options"
+    ]
+  },
+  "trades-military": {
+    "id": "trades-military",
+    "title": "Technical Trades & Service Readiness",
+    "cluster": "Manufacturing",
+    "courses": ["Workplace Readiness", "CTE Electronics", "Physical Training elective"],
+    "nextActions": [
+      "Meet with a military recruiter and your counselor about ASVAB prep",
+      "Tour the career & technical center programs"
+    ]
+  },
+  "arts": {
+    "id": "arts",
+    "title": "Creative Arts & Media Pathway",
+    "cluster": "Arts, A/V Technology & Communications",
+    "courses": ["Visual Arts III", "Digital Media Production", "Creative Writing"],
+    "nextActions": [
+      "Build a portfolio for magnet or specialty program applications",
+      "Ask about arts electives and internship opportunities"
+    ]
+  },
+  "military": {
+    "id": "military",
+    "title": "Military Service Preparation",
+    "cluster": "Government & Public Administration",
+    "courses": ["JROTC", "Physical Education", "Workplace Readiness"],
+    "nextActions": [
+      "Meet with JROTC and your counselor about service pathways",
+      "Research ASVAB study resources and fitness requirements"
+    ]
+  },
+  "exploration": {
+    "id": "exploration",
+    "title": "Exploration Plan",
+    "cluster": "Career Exploration",
+    "courses": ["Career Investigation", "Elective of interest", "Counselor check-in"],
+    "nextActions": [
+      "Schedule a meeting with your school counselor",
+      "Try one elective that matches a career you're curious about"
+    ]
+  }
+}

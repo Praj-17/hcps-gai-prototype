@@ -2,7 +2,36 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
-  margin: 1rem 0 1.25rem;
+  margin: 1rem 0 0;
+}
+
+.planner-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.planner-section h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.planner-submit {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.plan-picker {
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border, #e2e8f0);
+}
+
+.plan-picker-label {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  color: var(--text-muted, #64748b);
 }
 
 .plan-actions {
@@ -13,7 +42,14 @@
 }
 
 .plan-summary h2 {
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.plan-outcome-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+  color: var(--hcps-navy, #003366);
 }
 
 .plan-summary h3 {
