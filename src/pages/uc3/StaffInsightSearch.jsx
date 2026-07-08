@@ -7,14 +7,23 @@ import './StaffInsights.css';
 
 export default function StaffInsightSearch() {
   const [query, setQuery] = useState('');
+  const [gradeFilter, setGradeFilter] = useState('all');
   const [selectedId, setSelectedId] = useState(null);
   const [planOpen, setPlanOpen] = useState(false);
 
+  const grades = useMemo(
+    () => [...new Set(students.map((s) => s.grade))].sort((a, b) => a - b),
+    []
+  );
+
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    if (!q) return students;
-    return students.filter((s) => s.name.toLowerCase().includes(q));
-  }, [query]);
+    return students.filter((s) => {
+      if (gradeFilter !== 'all' && s.grade !== Number(gradeFilter)) return false;
+      if (q && !s.name.toLowerCase().includes(q)) return false;
+      return true;
+    });
+  }, [query, gradeFilter]);
 
   const selected = students.find((s) => s.id === selectedId);
 
@@ -45,7 +54,7 @@ export default function StaffInsightSearch() {
         </div>
         <div style={{ marginTop: '1.25rem' }}>
           <TrendChart
-            title="Quiz score trend (demo)"
+            title="Quiz score trend"
             type="line"
             data={selected.quizScores}
             xKey="label"
@@ -73,28 +82,61 @@ export default function StaffInsightSearch() {
 
   return (
     <div>
-      <h1 className="page-title">Student Academic Insights</h1>
-      <p className="page-subtitle">Search the synthetic roster (demo — no real student data).</p>
-      <label className="search-label">
-        Search student by name
-        <input
-          type="search"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-          placeholder="e.g. Alex Rivera"
-        />
-      </label>
-      <div className="student-list">
-        {filtered.map((s) => (
-          <button key={s.id} type="button" className="student-row card" onClick={() => setSelectedId(s.id)}>
-            <strong>{s.name}</strong>
-            <span>Grade {s.grade} · {s.school}</span>
-          </button>
-        ))}
+      <div className="feature-page-header">
+        <div>
+          <h1 className="page-title">Student Academic Insights</h1>
+          <p className="page-subtitle">Search the student roster by name or filter by grade.</p>
+        </div>
+        <Link to="/hub" className="back-btn">← All features</Link>
       </div>
-      <p style={{ marginTop: '1rem' }}>
-        <Link to="/">Switch role</Link> to explore family support as a parent.
-      </p>
+
+      <div className="staff-filters">
+        <label className="search-label">
+          Search student by name
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="e.g. Alex Rivera"
+          />
+        </label>
+
+        <div className="grade-filter" role="group" aria-label="Filter by grade">
+          <span className="grade-filter-label">Class / grade</span>
+          <div className="chip-wrap">
+            <button
+              type="button"
+              className={`chip ${gradeFilter === 'all' ? 'active' : ''}`}
+              onClick={() => setGradeFilter('all')}
+            >
+              All grades
+            </button>
+            {grades.map((g) => (
+              <button
+                key={g}
+                type="button"
+                className={`chip ${gradeFilter === String(g) ? 'active' : ''}`}
+                onClick={() => setGradeFilter(String(g))}
+              >
+                Grade {g}
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <div className="student-list">
+        {filtered.length === 0 ? (
+          <p className="empty-roster">No students match your search or grade filter.</p>
+        ) : (
+          filtered.map((s) => (
+            <button key={s.id} type="button" className="student-row card" onClick={() => setSelectedId(s.id)}>
+              <strong>{s.name}</strong>
+              <span>Grade {s.grade} · {s.school}</span>
+            </button>
+          ))
+        )}
+      </div>
     </div>
   );
 }

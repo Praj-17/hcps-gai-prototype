@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect, useMemo } from 'react';
+import { Link } from 'react-router-dom';
 import AIDisclosureBanner from '../../components/global/AIDisclosureBanner';
 import ChatBubble from '../../components/global/ChatBubble';
 import ChatInput from '../../components/global/ChatInput';
@@ -66,8 +67,13 @@ export default function InteractiveQueryChat() {
 
   return (
     <div dir={isRtl(currentLanguage) ? 'rtl' : 'ltr'}>
-      <h1 className="page-title">Division Decision Support</h1>
-      <p className="page-subtitle">Ask a question about division data.</p>
+      <div className="feature-page-header">
+        <div>
+          <h1 className="page-title">Division Decision Support</h1>
+          <p className="page-subtitle">Ask a question about division data.</p>
+        </div>
+        <Link to="/hub" className="back-btn">← All features</Link>
+      </div>
       <div className="leader-shell card">
         <AIDisclosureBanner />
         <div className="chat-messages leader-messages" aria-live="polite">

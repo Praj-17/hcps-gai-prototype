@@ -265,7 +265,9 @@ def run():
         try:
             console_errors = []
             dismiss_overlays(page)
-            page.get_by_role("link", name=re.compile(r"Academic Planner", re.I)).click()
+            page.get_by_role("link", name=re.compile(r"All features", re.I)).click()
+            page.wait_for_url(re.compile(r"/hub"))
+            open_feature(page, r"Academic.*Planner|Career Planner")
             page.wait_for_url(re.compile(r"/planner"))
             page.get_by_role("button", name="Science").click()
             page.get_by_role("button", name="Math").click()
@@ -309,7 +311,6 @@ def run():
             page.get_by_role("button", name=re.compile(r"Tieng Viet|Tiếng Việt", re.I)).click()
             page.get_by_role("heading", name=re.compile(r"Hỗ trợ gia đình|Ho tro gia dinh", re.I)).wait_for()
             page.get_by_role("button", name="Academic").click()
-            page.get_by_role("button", name="Continue").click()
             page.get_by_role("button", name="Homework help").click()
             page.get_by_role("button", name=re.compile(r"Xem tài nguyên|See resources", re.I)).click()
             page.get_by_role("heading", name=re.compile(r"Tài nguyên|Suggested resources", re.I)).wait_for()

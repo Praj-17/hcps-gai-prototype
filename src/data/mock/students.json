@@ -1,169 +1,1820 @@
 [
   {
-    "id": "s1",
-    "name": "Alex Rivera",
-    "grade": 8,
-    "school": "Lakeside Middle (demo)",
+    "id": "s9",
+    "name": "Quinn Ellis",
+    "grade": 5,
+    "school": "Maple Grove Elementary",
     "flags": [
-      { "label": "Attendance trending down — 3 absences in last 2 weeks", "severity": "amber" },
-      { "label": "Math grade dropped from B to C", "severity": "red" }
+      {
+        "label": "Strong in math screening",
+        "severity": "green"
+      }
     ],
     "quizScores": [
-      { "label": "W1", "score": 88 },
-      { "label": "W2", "score": 84 },
-      { "label": "W3", "score": 80 },
-      { "label": "W4", "score": 76 },
-      { "label": "W5", "score": 74 },
-      { "label": "W6", "score": 72 }
-    ],
-    "interventionKey": "grades"
-  },
-  {
-    "id": "s2",
-    "name": "Jordan Kim",
-    "grade": 10,
-    "school": "Riverbend High (demo)",
-    "flags": [
-      { "label": "On-track for graduation", "severity": "green" },
-      { "label": "ELA strengths — consider AP Language", "severity": "amber" }
-    ],
-    "quizScores": [
-      { "label": "W1", "score": 90 },
-      { "label": "W2", "score": 91 },
-      { "label": "W3", "score": 89 },
-      { "label": "W4", "score": 93 },
-      { "label": "W5", "score": 92 },
-      { "label": "W6", "score": 94 }
+      {
+        "label": "W1",
+        "score": 92
+      },
+      {
+        "label": "W2",
+        "score": 90
+      },
+      {
+        "label": "W3",
+        "score": 93
+      },
+      {
+        "label": "W4",
+        "score": 91
+      },
+      {
+        "label": "W5",
+        "score": 94
+      },
+      {
+        "label": "W6",
+        "score": 95
+      }
     ],
     "interventionKey": "default"
   },
   {
-    "id": "s3",
-    "name": "Sam Patel",
-    "grade": 7,
-    "school": "Oakridge Middle (demo)",
+    "id": "s13",
+    "name": "Ash White",
+    "grade": 5,
+    "school": "Maple Grove Elementary",
     "flags": [
-      { "label": "Attendance trending down — 4 absences in last 3 weeks", "severity": "red" },
-      { "label": "Science quiz average slipped", "severity": "amber" }
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      },
+      {
+        "label": "Quiz average below class median",
+        "severity": "amber"
+      }
     ],
     "quizScores": [
-      { "label": "W1", "score": 82 },
-      { "label": "W2", "score": 80 },
-      { "label": "W3", "score": 78 },
-      { "label": "W4", "score": 75 },
-      { "label": "W5", "score": 73 },
-      { "label": "W6", "score": 70 }
+      {
+        "label": "W1",
+        "score": 79
+      },
+      {
+        "label": "W2",
+        "score": 79
+      },
+      {
+        "label": "W3",
+        "score": 75
+      },
+      {
+        "label": "W4",
+        "score": 74
+      },
+      {
+        "label": "W5",
+        "score": 70
+      },
+      {
+        "label": "W6",
+        "score": 70
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s14",
+    "name": "Shawn Adams",
+    "grade": 5,
+    "school": "Maple Grove Elementary",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 76
+      },
+      {
+        "label": "W2",
+        "score": 77
+      },
+      {
+        "label": "W3",
+        "score": 73
+      },
+      {
+        "label": "W4",
+        "score": 74
+      },
+      {
+        "label": "W5",
+        "score": 70
+      },
+      {
+        "label": "W6",
+        "score": 71
+      }
     ],
     "interventionKey": "attendance"
   },
   {
-    "id": "s4",
-    "name": "Taylor Brooks",
-    "grade": 9,
-    "school": "Cedar Point High (demo)",
+    "id": "s15",
+    "name": "Jordan Santos",
+    "grade": 5,
+    "school": "Maple Grove Elementary",
     "flags": [
-      { "label": "Steady progress in Algebra I", "severity": "green" }
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      }
     ],
     "quizScores": [
-      { "label": "W1", "score": 78 },
-      { "label": "W2", "score": 80 },
-      { "label": "W3", "score": 81 },
-      { "label": "W4", "score": 83 },
-      { "label": "W5", "score": 85 },
-      { "label": "W6", "score": 86 }
+      {
+        "label": "W1",
+        "score": 89
+      },
+      {
+        "label": "W2",
+        "score": 92
+      },
+      {
+        "label": "W3",
+        "score": 91
+      },
+      {
+        "label": "W4",
+        "score": 93
+      },
+      {
+        "label": "W5",
+        "score": 92
+      },
+      {
+        "label": "W6",
+        "score": 95
+      }
     ],
     "interventionKey": "default"
   },
   {
-    "id": "s5",
-    "name": "Casey Nguyen",
-    "grade": 11,
-    "school": "Riverbend High (demo)",
+    "id": "s16",
+    "name": "Casey Miller",
+    "grade": 5,
+    "school": "Maple Grove Elementary",
     "flags": [
-      { "label": "Missing 2 lab reports", "severity": "amber" },
-      { "label": "AP Physics on track", "severity": "green" }
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      }
     ],
     "quizScores": [
-      { "label": "W1", "score": 86 },
-      { "label": "W2", "score": 84 },
-      { "label": "W3", "score": 85 },
-      { "label": "W4", "score": 83 },
-      { "label": "W5", "score": 82 },
-      { "label": "W6", "score": 84 }
+      {
+        "label": "W1",
+        "score": 76
+      },
+      {
+        "label": "W2",
+        "score": 76
+      },
+      {
+        "label": "W3",
+        "score": 72
+      },
+      {
+        "label": "W4",
+        "score": 71
+      },
+      {
+        "label": "W5",
+        "score": 67
+      },
+      {
+        "label": "W6",
+        "score": 67
+      }
     ],
     "interventionKey": "grades"
+  },
+  {
+    "id": "s17",
+    "name": "Avery Lewis",
+    "grade": 5,
+    "school": "Maple Grove Elementary",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      },
+      {
+        "label": "Chronic absenteeism risk flag",
+        "severity": "red"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 73
+      },
+      {
+        "label": "W2",
+        "score": 74
+      },
+      {
+        "label": "W3",
+        "score": 70
+      },
+      {
+        "label": "W4",
+        "score": 71
+      },
+      {
+        "label": "W5",
+        "score": 67
+      },
+      {
+        "label": "W6",
+        "score": 68
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s18",
+    "name": "Harper Rivera",
+    "grade": 5,
+    "school": "Maple Grove Elementary",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 92
+      },
+      {
+        "label": "W2",
+        "score": 95
+      },
+      {
+        "label": "W3",
+        "score": 94
+      },
+      {
+        "label": "W4",
+        "score": 96
+      },
+      {
+        "label": "W5",
+        "score": 95
+      },
+      {
+        "label": "W6",
+        "score": 98
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s19",
+    "name": "Reese Wright",
+    "grade": 5,
+    "school": "Maple Grove Elementary",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      },
+      {
+        "label": "Quiz average below class median",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 79
+      },
+      {
+        "label": "W2",
+        "score": 79
+      },
+      {
+        "label": "W3",
+        "score": 75
+      },
+      {
+        "label": "W4",
+        "score": 74
+      },
+      {
+        "label": "W5",
+        "score": 70
+      },
+      {
+        "label": "W6",
+        "score": 70
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s20",
+    "name": "Rowan Anderson",
+    "grade": 5,
+    "school": "Maple Grove Elementary",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 75
+      },
+      {
+        "label": "W2",
+        "score": 76
+      },
+      {
+        "label": "W3",
+        "score": 72
+      },
+      {
+        "label": "W4",
+        "score": 73
+      },
+      {
+        "label": "W5",
+        "score": 69
+      },
+      {
+        "label": "W6",
+        "score": 70
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s21",
+    "name": "Hayden Scott",
+    "grade": 5,
+    "school": "Maple Grove Elementary",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 87
+      },
+      {
+        "label": "W2",
+        "score": 90
+      },
+      {
+        "label": "W3",
+        "score": 89
+      },
+      {
+        "label": "W4",
+        "score": 91
+      },
+      {
+        "label": "W5",
+        "score": 90
+      },
+      {
+        "label": "W6",
+        "score": 93
+      }
+    ],
+    "interventionKey": "default"
   },
   {
     "id": "s6",
     "name": "Riley Thompson",
     "grade": 6,
-    "school": "Lakeside Middle (demo)",
+    "school": "Lakeside Middle",
     "flags": [
-      { "label": "Reading fluency improving", "severity": "green" }
+      {
+        "label": "Reading fluency improving",
+        "severity": "green"
+      }
     ],
     "quizScores": [
-      { "label": "W1", "score": 70 },
-      { "label": "W2", "score": 72 },
-      { "label": "W3", "score": 74 },
-      { "label": "W4", "score": 76 },
-      { "label": "W5", "score": 78 },
-      { "label": "W6", "score": 80 }
+      {
+        "label": "W1",
+        "score": 70
+      },
+      {
+        "label": "W2",
+        "score": 72
+      },
+      {
+        "label": "W3",
+        "score": 74
+      },
+      {
+        "label": "W4",
+        "score": 76
+      },
+      {
+        "label": "W5",
+        "score": 78
+      },
+      {
+        "label": "W6",
+        "score": 80
+      }
     ],
     "interventionKey": "default"
   },
   {
-    "id": "s7",
-    "name": "Morgan Lee",
-    "grade": 12,
-    "school": "Cedar Point High (demo)",
+    "id": "s22",
+    "name": "Sam Young",
+    "grade": 6,
+    "school": "Lakeside Middle",
     "flags": [
-      { "label": "College applications due soon", "severity": "amber" },
-      { "label": "GPA stable at 3.4", "severity": "green" }
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      },
+      {
+        "label": "Chronic absenteeism risk flag",
+        "severity": "red"
+      }
     ],
     "quizScores": [
-      { "label": "W1", "score": 88 },
-      { "label": "W2", "score": 87 },
-      { "label": "W3", "score": 89 },
-      { "label": "W4", "score": 90 },
-      { "label": "W5", "score": 88 },
-      { "label": "W6", "score": 91 }
+      {
+        "label": "W1",
+        "score": 77
+      },
+      {
+        "label": "W2",
+        "score": 78
+      },
+      {
+        "label": "W3",
+        "score": 74
+      },
+      {
+        "label": "W4",
+        "score": 75
+      },
+      {
+        "label": "W5",
+        "score": 71
+      },
+      {
+        "label": "W6",
+        "score": 72
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s23",
+    "name": "Riley Kim",
+    "grade": 6,
+    "school": "Lakeside Middle",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 90
+      },
+      {
+        "label": "W2",
+        "score": 93
+      },
+      {
+        "label": "W3",
+        "score": 92
+      },
+      {
+        "label": "W4",
+        "score": 94
+      },
+      {
+        "label": "W5",
+        "score": 93
+      },
+      {
+        "label": "W6",
+        "score": 96
+      }
     ],
     "interventionKey": "default"
+  },
+  {
+    "id": "s24",
+    "name": "Quinn Chen",
+    "grade": 6,
+    "school": "Lakeside Middle",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      },
+      {
+        "label": "Quiz average below class median",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 79
+      },
+      {
+        "label": "W2",
+        "score": 79
+      },
+      {
+        "label": "W3",
+        "score": 75
+      },
+      {
+        "label": "W4",
+        "score": 74
+      },
+      {
+        "label": "W5",
+        "score": 70
+      },
+      {
+        "label": "W6",
+        "score": 70
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s25",
+    "name": "Cameron Thomas",
+    "grade": 6,
+    "school": "Lakeside Middle",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 74
+      },
+      {
+        "label": "W2",
+        "score": 75
+      },
+      {
+        "label": "W3",
+        "score": 71
+      },
+      {
+        "label": "W4",
+        "score": 72
+      },
+      {
+        "label": "W5",
+        "score": 68
+      },
+      {
+        "label": "W6",
+        "score": 69
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s26",
+    "name": "Skyler Green",
+    "grade": 6,
+    "school": "Lakeside Middle",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 85
+      },
+      {
+        "label": "W2",
+        "score": 88
+      },
+      {
+        "label": "W3",
+        "score": 87
+      },
+      {
+        "label": "W4",
+        "score": 89
+      },
+      {
+        "label": "W5",
+        "score": 88
+      },
+      {
+        "label": "W6",
+        "score": 91
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s27",
+    "name": "Finley Thompson",
+    "grade": 6,
+    "school": "Lakeside Middle",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 76
+      },
+      {
+        "label": "W2",
+        "score": 76
+      },
+      {
+        "label": "W3",
+        "score": 72
+      },
+      {
+        "label": "W4",
+        "score": 71
+      },
+      {
+        "label": "W5",
+        "score": 67
+      },
+      {
+        "label": "W6",
+        "score": 67
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s28",
+    "name": "Logan Brown",
+    "grade": 6,
+    "school": "Lakeside Middle",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      },
+      {
+        "label": "Chronic absenteeism risk flag",
+        "severity": "red"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 76
+      },
+      {
+        "label": "W2",
+        "score": 77
+      },
+      {
+        "label": "W3",
+        "score": 73
+      },
+      {
+        "label": "W4",
+        "score": 74
+      },
+      {
+        "label": "W5",
+        "score": 70
+      },
+      {
+        "label": "W6",
+        "score": 71
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s29",
+    "name": "Phoenix Martin",
+    "grade": 6,
+    "school": "Lakeside Middle",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 88
+      },
+      {
+        "label": "W2",
+        "score": 91
+      },
+      {
+        "label": "W3",
+        "score": 90
+      },
+      {
+        "label": "W4",
+        "score": 92
+      },
+      {
+        "label": "W5",
+        "score": 91
+      },
+      {
+        "label": "W6",
+        "score": 94
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s30",
+    "name": "Robin Hill",
+    "grade": 6,
+    "school": "Lakeside Middle",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      },
+      {
+        "label": "Quiz average below class median",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 79
+      },
+      {
+        "label": "W2",
+        "score": 79
+      },
+      {
+        "label": "W3",
+        "score": 75
+      },
+      {
+        "label": "W4",
+        "score": 74
+      },
+      {
+        "label": "W5",
+        "score": 70
+      },
+      {
+        "label": "W6",
+        "score": 70
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s3",
+    "name": "Sam Patel",
+    "grade": 7,
+    "school": "Oakridge Middle",
+    "flags": [
+      {
+        "label": "Attendance trending down — 4 absences in last 3 weeks",
+        "severity": "red"
+      },
+      {
+        "label": "Science quiz average slipped",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 82
+      },
+      {
+        "label": "W2",
+        "score": 80
+      },
+      {
+        "label": "W3",
+        "score": 78
+      },
+      {
+        "label": "W4",
+        "score": 75
+      },
+      {
+        "label": "W5",
+        "score": 73
+      },
+      {
+        "label": "W6",
+        "score": 70
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s12",
+    "name": "Cameron Wright",
+    "grade": 7,
+    "school": "Lakeside Middle",
+    "flags": [
+      {
+        "label": "ELA writing conference recommended",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 79
+      },
+      {
+        "label": "W2",
+        "score": 81
+      },
+      {
+        "label": "W3",
+        "score": 80
+      },
+      {
+        "label": "W4",
+        "score": 82
+      },
+      {
+        "label": "W5",
+        "score": 81
+      },
+      {
+        "label": "W6",
+        "score": 83
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s31",
+    "name": "Jamie Baker",
+    "grade": 7,
+    "school": "Oakridge Middle",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      },
+      {
+        "label": "Quiz average below class median",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 77
+      },
+      {
+        "label": "W2",
+        "score": 77
+      },
+      {
+        "label": "W3",
+        "score": 73
+      },
+      {
+        "label": "W4",
+        "score": 72
+      },
+      {
+        "label": "W5",
+        "score": 68
+      },
+      {
+        "label": "W6",
+        "score": 68
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s32",
+    "name": "Blake Lee",
+    "grade": 7,
+    "school": "Oakridge Middle",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 76
+      },
+      {
+        "label": "W2",
+        "score": 77
+      },
+      {
+        "label": "W3",
+        "score": 73
+      },
+      {
+        "label": "W4",
+        "score": 74
+      },
+      {
+        "label": "W5",
+        "score": 70
+      },
+      {
+        "label": "W6",
+        "score": 71
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s33",
+    "name": "Parker Davis",
+    "grade": 7,
+    "school": "Oakridge Middle",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      },
+      {
+        "label": "Counselor check-in recommended",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 85
+      },
+      {
+        "label": "W2",
+        "score": 88
+      },
+      {
+        "label": "W3",
+        "score": 87
+      },
+      {
+        "label": "W4",
+        "score": 89
+      },
+      {
+        "label": "W5",
+        "score": 88
+      },
+      {
+        "label": "W6",
+        "score": 91
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s34",
+    "name": "Drew Clark",
+    "grade": 7,
+    "school": "Oakridge Middle",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 80
+      },
+      {
+        "label": "W2",
+        "score": 80
+      },
+      {
+        "label": "W3",
+        "score": 76
+      },
+      {
+        "label": "W4",
+        "score": 75
+      },
+      {
+        "label": "W5",
+        "score": 71
+      },
+      {
+        "label": "W6",
+        "score": 71
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s35",
+    "name": "Emery Baker",
+    "grade": 7,
+    "school": "Oakridge Middle",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      },
+      {
+        "label": "Chronic absenteeism risk flag",
+        "severity": "red"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 73
+      },
+      {
+        "label": "W2",
+        "score": 74
+      },
+      {
+        "label": "W3",
+        "score": 70
+      },
+      {
+        "label": "W4",
+        "score": 71
+      },
+      {
+        "label": "W5",
+        "score": 67
+      },
+      {
+        "label": "W6",
+        "score": 68
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s36",
+    "name": "River Diaz",
+    "grade": 7,
+    "school": "Oakridge Middle",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      },
+      {
+        "label": "Counselor check-in recommended",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 88
+      },
+      {
+        "label": "W2",
+        "score": 91
+      },
+      {
+        "label": "W3",
+        "score": 90
+      },
+      {
+        "label": "W4",
+        "score": 92
+      },
+      {
+        "label": "W5",
+        "score": 91
+      },
+      {
+        "label": "W6",
+        "score": 94
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s37",
+    "name": "Terry Taylor",
+    "grade": 7,
+    "school": "Oakridge Middle",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      },
+      {
+        "label": "Quiz average below class median",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 77
+      },
+      {
+        "label": "W2",
+        "score": 77
+      },
+      {
+        "label": "W3",
+        "score": 73
+      },
+      {
+        "label": "W4",
+        "score": 72
+      },
+      {
+        "label": "W5",
+        "score": 68
+      },
+      {
+        "label": "W6",
+        "score": 68
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s38",
+    "name": "Pat King",
+    "grade": 7,
+    "school": "Oakridge Middle",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 75
+      },
+      {
+        "label": "W2",
+        "score": 76
+      },
+      {
+        "label": "W3",
+        "score": 72
+      },
+      {
+        "label": "W4",
+        "score": 73
+      },
+      {
+        "label": "W5",
+        "score": 69
+      },
+      {
+        "label": "W6",
+        "score": 70
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s1",
+    "name": "Alex Rivera",
+    "grade": 8,
+    "school": "Lakeside Middle",
+    "flags": [
+      {
+        "label": "Attendance trending down — 3 absences in last 2 weeks",
+        "severity": "amber"
+      },
+      {
+        "label": "Math grade dropped from B to C",
+        "severity": "red"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 88
+      },
+      {
+        "label": "W2",
+        "score": 84
+      },
+      {
+        "label": "W3",
+        "score": 80
+      },
+      {
+        "label": "W4",
+        "score": 76
+      },
+      {
+        "label": "W5",
+        "score": 74
+      },
+      {
+        "label": "W6",
+        "score": 72
+      }
+    ],
+    "interventionKey": "grades"
   },
   {
     "id": "s8",
     "name": "Avery Santos",
     "grade": 8,
-    "school": "Oakridge Middle (demo)",
+    "school": "Oakridge Middle",
     "flags": [
-      { "label": "Math grade dropped from B to C-", "severity": "red" },
-      { "label": "2 discipline referrals this month", "severity": "amber" }
+      {
+        "label": "Math grade dropped from B to C-",
+        "severity": "red"
+      },
+      {
+        "label": "2 discipline referrals this month",
+        "severity": "amber"
+      }
     ],
     "quizScores": [
-      { "label": "W1", "score": 85 },
-      { "label": "W2", "score": 80 },
-      { "label": "W3", "score": 76 },
-      { "label": "W4", "score": 72 },
-      { "label": "W5", "score": 70 },
-      { "label": "W6", "score": 68 }
+      {
+        "label": "W1",
+        "score": 85
+      },
+      {
+        "label": "W2",
+        "score": 80
+      },
+      {
+        "label": "W3",
+        "score": 76
+      },
+      {
+        "label": "W4",
+        "score": 72
+      },
+      {
+        "label": "W5",
+        "score": 70
+      },
+      {
+        "label": "W6",
+        "score": 68
+      }
     ],
     "interventionKey": "grades"
   },
   {
-    "id": "s9",
-    "name": "Quinn Ellis",
-    "grade": 5,
-    "school": "Maple Grove Elementary (demo)",
+    "id": "s39",
+    "name": "Rowan Rivera",
+    "grade": 8,
+    "school": "Lakeside Middle",
     "flags": [
-      { "label": "Strong in math screening", "severity": "green" }
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      },
+      {
+        "label": "Chronic absenteeism risk flag",
+        "severity": "red"
+      }
     ],
     "quizScores": [
-      { "label": "W1", "score": 92 },
-      { "label": "W2", "score": 90 },
-      { "label": "W3", "score": 93 },
-      { "label": "W4", "score": 91 },
-      { "label": "W5", "score": 94 },
-      { "label": "W6", "score": 95 }
+      {
+        "label": "W1",
+        "score": 77
+      },
+      {
+        "label": "W2",
+        "score": 78
+      },
+      {
+        "label": "W3",
+        "score": 74
+      },
+      {
+        "label": "W4",
+        "score": 75
+      },
+      {
+        "label": "W5",
+        "score": 71
+      },
+      {
+        "label": "W6",
+        "score": 72
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s40",
+    "name": "Hayden Wright",
+    "grade": 8,
+    "school": "Lakeside Middle",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      },
+      {
+        "label": "Counselor check-in recommended",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 86
+      },
+      {
+        "label": "W2",
+        "score": 89
+      },
+      {
+        "label": "W3",
+        "score": 88
+      },
+      {
+        "label": "W4",
+        "score": 90
+      },
+      {
+        "label": "W5",
+        "score": 89
+      },
+      {
+        "label": "W6",
+        "score": 92
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s41",
+    "name": "Sage Anderson",
+    "grade": 8,
+    "school": "Lakeside Middle",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      },
+      {
+        "label": "Quiz average below class median",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 77
+      },
+      {
+        "label": "W2",
+        "score": 77
+      },
+      {
+        "label": "W3",
+        "score": 73
+      },
+      {
+        "label": "W4",
+        "score": 72
+      },
+      {
+        "label": "W5",
+        "score": 68
+      },
+      {
+        "label": "W6",
+        "score": 68
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s42",
+    "name": "Dallas Scott",
+    "grade": 8,
+    "school": "Lakeside Middle",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 74
+      },
+      {
+        "label": "W2",
+        "score": 75
+      },
+      {
+        "label": "W3",
+        "score": 71
+      },
+      {
+        "label": "W4",
+        "score": 72
+      },
+      {
+        "label": "W5",
+        "score": 68
+      },
+      {
+        "label": "W6",
+        "score": 69
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s43",
+    "name": "Kelly Nguyen",
+    "grade": 8,
+    "school": "Lakeside Middle",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      },
+      {
+        "label": "Counselor check-in recommended",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 89
+      },
+      {
+        "label": "W2",
+        "score": 92
+      },
+      {
+        "label": "W3",
+        "score": 91
+      },
+      {
+        "label": "W4",
+        "score": 93
+      },
+      {
+        "label": "W5",
+        "score": 92
+      },
+      {
+        "label": "W6",
+        "score": 95
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s44",
+    "name": "Jesse Williams",
+    "grade": 8,
+    "school": "Lakeside Middle",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 80
+      },
+      {
+        "label": "W2",
+        "score": 80
+      },
+      {
+        "label": "W3",
+        "score": 76
+      },
+      {
+        "label": "W4",
+        "score": 75
+      },
+      {
+        "label": "W5",
+        "score": 71
+      },
+      {
+        "label": "W6",
+        "score": 71
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s45",
+    "name": "Nicky Harris",
+    "grade": 8,
+    "school": "Lakeside Middle",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      },
+      {
+        "label": "Chronic absenteeism risk flag",
+        "severity": "red"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 76
+      },
+      {
+        "label": "W2",
+        "score": 77
+      },
+      {
+        "label": "W3",
+        "score": 73
+      },
+      {
+        "label": "W4",
+        "score": 74
+      },
+      {
+        "label": "W5",
+        "score": 70
+      },
+      {
+        "label": "W6",
+        "score": 71
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s46",
+    "name": "Remy Nelson",
+    "grade": 8,
+    "school": "Lakeside Middle",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      },
+      {
+        "label": "Counselor check-in recommended",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 92
+      },
+      {
+        "label": "W2",
+        "score": 95
+      },
+      {
+        "label": "W3",
+        "score": 94
+      },
+      {
+        "label": "W4",
+        "score": 96
+      },
+      {
+        "label": "W5",
+        "score": 95
+      },
+      {
+        "label": "W6",
+        "score": 98
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s4",
+    "name": "Taylor Brooks",
+    "grade": 9,
+    "school": "Cedar Point High",
+    "flags": [
+      {
+        "label": "Steady progress in Algebra I",
+        "severity": "green"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 78
+      },
+      {
+        "label": "W2",
+        "score": 80
+      },
+      {
+        "label": "W3",
+        "score": 81
+      },
+      {
+        "label": "W4",
+        "score": 83
+      },
+      {
+        "label": "W5",
+        "score": 85
+      },
+      {
+        "label": "W6",
+        "score": 86
+      }
     ],
     "interventionKey": "default"
   },
@@ -171,53 +1822,1736 @@
     "id": "s10",
     "name": "Jamie Ortiz",
     "grade": 9,
-    "school": "Riverbend High (demo)",
+    "school": "Riverbend High",
     "flags": [
-      { "label": "Attendance trending down — 5 absences YTD", "severity": "amber" }
+      {
+        "label": "Attendance trending down — 5 absences YTD",
+        "severity": "amber"
+      }
     ],
     "quizScores": [
-      { "label": "W1", "score": 75 },
-      { "label": "W2", "score": 74 },
-      { "label": "W3", "score": 76 },
-      { "label": "W4", "score": 73 },
-      { "label": "W5", "score": 72 },
-      { "label": "W6", "score": 71 }
+      {
+        "label": "W1",
+        "score": 75
+      },
+      {
+        "label": "W2",
+        "score": 74
+      },
+      {
+        "label": "W3",
+        "score": 76
+      },
+      {
+        "label": "W4",
+        "score": 73
+      },
+      {
+        "label": "W5",
+        "score": 72
+      },
+      {
+        "label": "W6",
+        "score": 71
+      }
     ],
     "interventionKey": "attendance"
+  },
+  {
+    "id": "s47",
+    "name": "Phoenix Thompson",
+    "grade": 9,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      },
+      {
+        "label": "Counselor check-in recommended",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 87
+      },
+      {
+        "label": "W2",
+        "score": 90
+      },
+      {
+        "label": "W3",
+        "score": 89
+      },
+      {
+        "label": "W4",
+        "score": 91
+      },
+      {
+        "label": "W5",
+        "score": 90
+      },
+      {
+        "label": "W6",
+        "score": 93
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s48",
+    "name": "Robin Brown",
+    "grade": 9,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 80
+      },
+      {
+        "label": "W2",
+        "score": 80
+      },
+      {
+        "label": "W3",
+        "score": 76
+      },
+      {
+        "label": "W4",
+        "score": 75
+      },
+      {
+        "label": "W5",
+        "score": 71
+      },
+      {
+        "label": "W6",
+        "score": 71
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s49",
+    "name": "Chris Martin",
+    "grade": 9,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      },
+      {
+        "label": "Chronic absenteeism risk flag",
+        "severity": "red"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 75
+      },
+      {
+        "label": "W2",
+        "score": 76
+      },
+      {
+        "label": "W3",
+        "score": 72
+      },
+      {
+        "label": "W4",
+        "score": 73
+      },
+      {
+        "label": "W5",
+        "score": 69
+      },
+      {
+        "label": "W6",
+        "score": 70
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s50",
+    "name": "Alexis Hill",
+    "grade": 9,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      },
+      {
+        "label": "Counselor check-in recommended",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 90
+      },
+      {
+        "label": "W2",
+        "score": 93
+      },
+      {
+        "label": "W3",
+        "score": 92
+      },
+      {
+        "label": "W4",
+        "score": 94
+      },
+      {
+        "label": "W5",
+        "score": 93
+      },
+      {
+        "label": "W6",
+        "score": 96
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s51",
+    "name": "Ash Ortiz",
+    "grade": 9,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      },
+      {
+        "label": "Quiz average below class median",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 77
+      },
+      {
+        "label": "W2",
+        "score": 77
+      },
+      {
+        "label": "W3",
+        "score": 73
+      },
+      {
+        "label": "W4",
+        "score": 72
+      },
+      {
+        "label": "W5",
+        "score": 68
+      },
+      {
+        "label": "W6",
+        "score": 68
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s52",
+    "name": "Shawn Moore",
+    "grade": 9,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 77
+      },
+      {
+        "label": "W2",
+        "score": 78
+      },
+      {
+        "label": "W3",
+        "score": 74
+      },
+      {
+        "label": "W4",
+        "score": 75
+      },
+      {
+        "label": "W5",
+        "score": 71
+      },
+      {
+        "label": "W6",
+        "score": 72
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s53",
+    "name": "Jordan Allen",
+    "grade": 9,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      },
+      {
+        "label": "Counselor check-in recommended",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 85
+      },
+      {
+        "label": "W2",
+        "score": 88
+      },
+      {
+        "label": "W3",
+        "score": 87
+      },
+      {
+        "label": "W4",
+        "score": 89
+      },
+      {
+        "label": "W5",
+        "score": 88
+      },
+      {
+        "label": "W6",
+        "score": 91
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s54",
+    "name": "Casey Patel",
+    "grade": 9,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 80
+      },
+      {
+        "label": "W2",
+        "score": 80
+      },
+      {
+        "label": "W3",
+        "score": 76
+      },
+      {
+        "label": "W4",
+        "score": 75
+      },
+      {
+        "label": "W5",
+        "score": 71
+      },
+      {
+        "label": "W6",
+        "score": 71
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s2",
+    "name": "Jordan Kim",
+    "grade": 10,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "On-track for graduation",
+        "severity": "green"
+      },
+      {
+        "label": "ELA strengths — consider AP Language",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 90
+      },
+      {
+        "label": "W2",
+        "score": 91
+      },
+      {
+        "label": "W3",
+        "score": 89
+      },
+      {
+        "label": "W4",
+        "score": 93
+      },
+      {
+        "label": "W5",
+        "score": 92
+      },
+      {
+        "label": "W6",
+        "score": 94
+      }
+    ],
+    "interventionKey": "default"
   },
   {
     "id": "s11",
     "name": "Harper Diaz",
     "grade": 10,
-    "school": "Cedar Point High (demo)",
+    "school": "Cedar Point High",
     "flags": [
-      { "label": "CTE pathway: Health Sciences interest", "severity": "green" }
+      {
+        "label": "CTE pathway: Health Sciences interest",
+        "severity": "green"
+      }
     ],
     "quizScores": [
-      { "label": "W1", "score": 84 },
-      { "label": "W2", "score": 85 },
-      { "label": "W3", "score": 86 },
-      { "label": "W4", "score": 85 },
-      { "label": "W5", "score": 87 },
-      { "label": "W6", "score": 88 }
+      {
+        "label": "W1",
+        "score": 84
+      },
+      {
+        "label": "W2",
+        "score": 85
+      },
+      {
+        "label": "W3",
+        "score": 86
+      },
+      {
+        "label": "W4",
+        "score": 85
+      },
+      {
+        "label": "W5",
+        "score": 87
+      },
+      {
+        "label": "W6",
+        "score": 88
+      }
     ],
     "interventionKey": "default"
   },
   {
-    "id": "s12",
-    "name": "Cameron Wright",
-    "grade": 7,
-    "school": "Lakeside Middle (demo)",
+    "id": "s55",
+    "name": "Pat Diaz",
+    "grade": 10,
+    "school": "Cedar Point High",
     "flags": [
-      { "label": "ELA writing conference recommended", "severity": "amber" }
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      },
+      {
+        "label": "Quiz average below class median",
+        "severity": "amber"
+      }
     ],
     "quizScores": [
-      { "label": "W1", "score": 79 },
-      { "label": "W2", "score": 81 },
-      { "label": "W3", "score": 80 },
-      { "label": "W4", "score": 82 },
-      { "label": "W5", "score": 81 },
-      { "label": "W6", "score": 83 }
+      {
+        "label": "W1",
+        "score": 77
+      },
+      {
+        "label": "W2",
+        "score": 77
+      },
+      {
+        "label": "W3",
+        "score": 73
+      },
+      {
+        "label": "W4",
+        "score": 72
+      },
+      {
+        "label": "W5",
+        "score": 68
+      },
+      {
+        "label": "W6",
+        "score": 68
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s56",
+    "name": "Dana Taylor",
+    "grade": 10,
+    "school": "Cedar Point High",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 76
+      },
+      {
+        "label": "W2",
+        "score": 77
+      },
+      {
+        "label": "W3",
+        "score": 73
+      },
+      {
+        "label": "W4",
+        "score": 74
+      },
+      {
+        "label": "W5",
+        "score": 70
+      },
+      {
+        "label": "W6",
+        "score": 71
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s57",
+    "name": "Kai King",
+    "grade": 10,
+    "school": "Cedar Point High",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      },
+      {
+        "label": "Counselor check-in recommended",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 91
+      },
+      {
+        "label": "W2",
+        "score": 94
+      },
+      {
+        "label": "W3",
+        "score": 93
+      },
+      {
+        "label": "W4",
+        "score": 95
+      },
+      {
+        "label": "W5",
+        "score": 94
+      },
+      {
+        "label": "W6",
+        "score": 97
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s58",
+    "name": "Ari Brooks",
+    "grade": 10,
+    "school": "Cedar Point High",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 80
+      },
+      {
+        "label": "W2",
+        "score": 80
+      },
+      {
+        "label": "W3",
+        "score": 76
+      },
+      {
+        "label": "W4",
+        "score": 75
+      },
+      {
+        "label": "W5",
+        "score": 71
+      },
+      {
+        "label": "W6",
+        "score": 71
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s59",
+    "name": "Sam Johnson",
+    "grade": 10,
+    "school": "Cedar Point High",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      },
+      {
+        "label": "Chronic absenteeism risk flag",
+        "severity": "red"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 73
+      },
+      {
+        "label": "W2",
+        "score": 74
+      },
+      {
+        "label": "W3",
+        "score": 70
+      },
+      {
+        "label": "W4",
+        "score": 71
+      },
+      {
+        "label": "W5",
+        "score": 67
+      },
+      {
+        "label": "W6",
+        "score": 68
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s60",
+    "name": "Riley White",
+    "grade": 10,
+    "school": "Cedar Point High",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      },
+      {
+        "label": "Counselor check-in recommended",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 86
+      },
+      {
+        "label": "W2",
+        "score": 89
+      },
+      {
+        "label": "W3",
+        "score": 88
+      },
+      {
+        "label": "W4",
+        "score": 90
+      },
+      {
+        "label": "W5",
+        "score": 89
+      },
+      {
+        "label": "W6",
+        "score": 92
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s61",
+    "name": "Quinn Adams",
+    "grade": 10,
+    "school": "Cedar Point High",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      },
+      {
+        "label": "Quiz average below class median",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 77
+      },
+      {
+        "label": "W2",
+        "score": 77
+      },
+      {
+        "label": "W3",
+        "score": 73
+      },
+      {
+        "label": "W4",
+        "score": 72
+      },
+      {
+        "label": "W5",
+        "score": 68
+      },
+      {
+        "label": "W6",
+        "score": 68
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s62",
+    "name": "Cameron Santos",
+    "grade": 10,
+    "school": "Cedar Point High",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 75
+      },
+      {
+        "label": "W2",
+        "score": 76
+      },
+      {
+        "label": "W3",
+        "score": 72
+      },
+      {
+        "label": "W4",
+        "score": 73
+      },
+      {
+        "label": "W5",
+        "score": 69
+      },
+      {
+        "label": "W6",
+        "score": 70
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s5",
+    "name": "Casey Nguyen",
+    "grade": 11,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "Missing 2 lab reports",
+        "severity": "amber"
+      },
+      {
+        "label": "AP Physics on track",
+        "severity": "green"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 86
+      },
+      {
+        "label": "W2",
+        "score": 84
+      },
+      {
+        "label": "W3",
+        "score": 85
+      },
+      {
+        "label": "W4",
+        "score": 83
+      },
+      {
+        "label": "W5",
+        "score": 82
+      },
+      {
+        "label": "W6",
+        "score": 84
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s63",
+    "name": "Remy Williams",
+    "grade": 11,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      },
+      {
+        "label": "Quiz average below class median",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 79
+      },
+      {
+        "label": "W2",
+        "score": 79
+      },
+      {
+        "label": "W3",
+        "score": 75
+      },
+      {
+        "label": "W4",
+        "score": 74
+      },
+      {
+        "label": "W5",
+        "score": 70
+      },
+      {
+        "label": "W6",
+        "score": 70
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s64",
+    "name": "Alex Harris",
+    "grade": 11,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 76
+      },
+      {
+        "label": "W2",
+        "score": 77
+      },
+      {
+        "label": "W3",
+        "score": 73
+      },
+      {
+        "label": "W4",
+        "score": 74
+      },
+      {
+        "label": "W5",
+        "score": 70
+      },
+      {
+        "label": "W6",
+        "score": 71
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s65",
+    "name": "Taylor Nelson",
+    "grade": 11,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 85
+      },
+      {
+        "label": "W2",
+        "score": 88
+      },
+      {
+        "label": "W3",
+        "score": 87
+      },
+      {
+        "label": "W4",
+        "score": 89
+      },
+      {
+        "label": "W5",
+        "score": 88
+      },
+      {
+        "label": "W6",
+        "score": 91
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s66",
+    "name": "Morgan Ellis",
+    "grade": 11,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 76
+      },
+      {
+        "label": "W2",
+        "score": 76
+      },
+      {
+        "label": "W3",
+        "score": 72
+      },
+      {
+        "label": "W4",
+        "score": 71
+      },
+      {
+        "label": "W5",
+        "score": 67
+      },
+      {
+        "label": "W6",
+        "score": 67
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s67",
+    "name": "Jamie Wilson",
+    "grade": 11,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      },
+      {
+        "label": "Chronic absenteeism risk flag",
+        "severity": "red"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 73
+      },
+      {
+        "label": "W2",
+        "score": 74
+      },
+      {
+        "label": "W3",
+        "score": 70
+      },
+      {
+        "label": "W4",
+        "score": 71
+      },
+      {
+        "label": "W5",
+        "score": 67
+      },
+      {
+        "label": "W6",
+        "score": 68
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s68",
+    "name": "Blake Young",
+    "grade": 11,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 88
+      },
+      {
+        "label": "W2",
+        "score": 91
+      },
+      {
+        "label": "W3",
+        "score": 90
+      },
+      {
+        "label": "W4",
+        "score": 92
+      },
+      {
+        "label": "W5",
+        "score": 91
+      },
+      {
+        "label": "W6",
+        "score": 94
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s69",
+    "name": "Parker Kim",
+    "grade": 11,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      },
+      {
+        "label": "Quiz average below class median",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 79
+      },
+      {
+        "label": "W2",
+        "score": 79
+      },
+      {
+        "label": "W3",
+        "score": 75
+      },
+      {
+        "label": "W4",
+        "score": 74
+      },
+      {
+        "label": "W5",
+        "score": 70
+      },
+      {
+        "label": "W6",
+        "score": 70
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s70",
+    "name": "Drew Chen",
+    "grade": 11,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 75
+      },
+      {
+        "label": "W2",
+        "score": 76
+      },
+      {
+        "label": "W3",
+        "score": 72
+      },
+      {
+        "label": "W4",
+        "score": 73
+      },
+      {
+        "label": "W5",
+        "score": 69
+      },
+      {
+        "label": "W6",
+        "score": 70
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s71",
+    "name": "Emery Thomas",
+    "grade": 11,
+    "school": "Riverbend High",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 91
+      },
+      {
+        "label": "W2",
+        "score": 94
+      },
+      {
+        "label": "W3",
+        "score": 93
+      },
+      {
+        "label": "W4",
+        "score": 95
+      },
+      {
+        "label": "W5",
+        "score": 94
+      },
+      {
+        "label": "W6",
+        "score": 97
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s7",
+    "name": "Morgan Lee",
+    "grade": 12,
+    "school": "Cedar Point High",
+    "flags": [
+      {
+        "label": "College applications due soon",
+        "severity": "amber"
+      },
+      {
+        "label": "GPA stable at 3.4",
+        "severity": "green"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 88
+      },
+      {
+        "label": "W2",
+        "score": 87
+      },
+      {
+        "label": "W3",
+        "score": 89
+      },
+      {
+        "label": "W4",
+        "score": 90
+      },
+      {
+        "label": "W5",
+        "score": 88
+      },
+      {
+        "label": "W6",
+        "score": 91
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s72",
+    "name": "Casey Moore",
+    "grade": 12,
+    "school": "Cedar Point High",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      },
+      {
+        "label": "Chronic absenteeism risk flag",
+        "severity": "red"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 77
+      },
+      {
+        "label": "W2",
+        "score": 78
+      },
+      {
+        "label": "W3",
+        "score": 74
+      },
+      {
+        "label": "W4",
+        "score": 75
+      },
+      {
+        "label": "W5",
+        "score": 71
+      },
+      {
+        "label": "W6",
+        "score": 72
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s73",
+    "name": "Avery Allen",
+    "grade": 12,
+    "school": "Cedar Point High",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 86
+      },
+      {
+        "label": "W2",
+        "score": 89
+      },
+      {
+        "label": "W3",
+        "score": 88
+      },
+      {
+        "label": "W4",
+        "score": 90
+      },
+      {
+        "label": "W5",
+        "score": 89
+      },
+      {
+        "label": "W6",
+        "score": 92
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s74",
+    "name": "Harper Patel",
+    "grade": 12,
+    "school": "Cedar Point High",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      },
+      {
+        "label": "Quiz average below class median",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 79
+      },
+      {
+        "label": "W2",
+        "score": 79
+      },
+      {
+        "label": "W3",
+        "score": 75
+      },
+      {
+        "label": "W4",
+        "score": 74
+      },
+      {
+        "label": "W5",
+        "score": 70
+      },
+      {
+        "label": "W6",
+        "score": 70
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s75",
+    "name": "Reese Garcia",
+    "grade": 12,
+    "school": "Cedar Point High",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 74
+      },
+      {
+        "label": "W2",
+        "score": 75
+      },
+      {
+        "label": "W3",
+        "score": 71
+      },
+      {
+        "label": "W4",
+        "score": 72
+      },
+      {
+        "label": "W5",
+        "score": 68
+      },
+      {
+        "label": "W6",
+        "score": 69
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s76",
+    "name": "Rowan Jackson",
+    "grade": 12,
+    "school": "Cedar Point High",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 89
+      },
+      {
+        "label": "W2",
+        "score": 92
+      },
+      {
+        "label": "W3",
+        "score": 91
+      },
+      {
+        "label": "W4",
+        "score": 93
+      },
+      {
+        "label": "W5",
+        "score": 92
+      },
+      {
+        "label": "W6",
+        "score": 95
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s77",
+    "name": "Hayden Baker",
+    "grade": 12,
+    "school": "Cedar Point High",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 76
+      },
+      {
+        "label": "W2",
+        "score": 76
+      },
+      {
+        "label": "W3",
+        "score": 72
+      },
+      {
+        "label": "W4",
+        "score": 71
+      },
+      {
+        "label": "W5",
+        "score": 67
+      },
+      {
+        "label": "W6",
+        "score": 67
+      }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s78",
+    "name": "Sage Lee",
+    "grade": 12,
+    "school": "Cedar Point High",
+    "flags": [
+      {
+        "label": "Attendance trending down — multiple absences YTD",
+        "severity": "amber"
+      },
+      {
+        "label": "3 tardies in the last two weeks",
+        "severity": "amber"
+      },
+      {
+        "label": "Chronic absenteeism risk flag",
+        "severity": "red"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 76
+      },
+      {
+        "label": "W2",
+        "score": 77
+      },
+      {
+        "label": "W3",
+        "score": 73
+      },
+      {
+        "label": "W4",
+        "score": 74
+      },
+      {
+        "label": "W5",
+        "score": 70
+      },
+      {
+        "label": "W6",
+        "score": 71
+      }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s79",
+    "name": "Dallas Davis",
+    "grade": 12,
+    "school": "Cedar Point High",
+    "flags": [
+      {
+        "label": "On-track academically",
+        "severity": "green"
+      },
+      {
+        "label": "Strong participation in class",
+        "severity": "green"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 92
+      },
+      {
+        "label": "W2",
+        "score": 95
+      },
+      {
+        "label": "W3",
+        "score": 94
+      },
+      {
+        "label": "W4",
+        "score": 96
+      },
+      {
+        "label": "W5",
+        "score": 95
+      },
+      {
+        "label": "W6",
+        "score": 98
+      }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s80",
+    "name": "Kelly Clark",
+    "grade": 12,
+    "school": "Cedar Point High",
+    "flags": [
+      {
+        "label": "Math grade slipped this quarter",
+        "severity": "red"
+      },
+      {
+        "label": "Missing 2 assignments in core classes",
+        "severity": "amber"
+      },
+      {
+        "label": "Quiz average below class median",
+        "severity": "amber"
+      }
+    ],
+    "quizScores": [
+      {
+        "label": "W1",
+        "score": 79
+      },
+      {
+        "label": "W2",
+        "score": 79
+      },
+      {
+        "label": "W3",
+        "score": 75
+      },
+      {
+        "label": "W4",
+        "score": 74
+      },
+      {
+        "label": "W5",
+        "score": 70
+      },
+      {
+        "label": "W6",
+        "score": 70
+      }
     ],
     "interventionKey": "grades"
   }

@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
 import KPITile from '../../components/dashboard/KPITile';
 import TrendChart from '../../components/dashboard/TrendChart';
 import DataTable from '../../components/dashboard/DataTable';
@@ -50,14 +51,17 @@ export default function AdminAnalyticsDashboard() {
           <h1 className="page-title">Analytics & Audit</h1>
           <p className="page-subtitle">Usage monitoring and flagged content (demo mock data).</p>
         </div>
-        <ExportButton rows={filtered} filename="hcps-audit-demo.csv" />
+        <div className="admin-header-actions">
+          <Link to="/hub" className="back-btn">← All features</Link>
+          <ExportButton rows={filtered} filename="hcps-audit-demo.csv" />
+        </div>
       </div>
 
       <div className="grid-3" style={{ marginBottom: '1.25rem' }}>
-        <KPITile label="Total Interactions (30d)" value={analytics.kpis.totalInteractions30d.toLocaleString()} />
-        <KPITile label="Flagged Content Events" value={analytics.kpis.flaggedEvents} />
-        <KPITile label="Avg. Satisfaction Score" value={analytics.kpis.avgSatisfaction} hint="out of 5" />
-        <KPITile label="Active Users Today" value={analytics.kpis.activeUsersToday.toLocaleString()} />
+        <KPITile label="Total Interactions (30d)" value={analytics.kpis.totalInteractions30d.toLocaleString()} accent="navy" />
+        <KPITile label="Flagged Content Events" value={analytics.kpis.flaggedEvents} accent="warning" />
+        <KPITile label="Avg. Satisfaction Score" value={analytics.kpis.avgSatisfaction} hint="out of 5" accent="success" />
+        <KPITile label="Active Users Today" value={analytics.kpis.activeUsersToday.toLocaleString()} accent="teal" />
       </div>
 
       <TrendChart
@@ -66,6 +70,7 @@ export default function AdminAnalyticsDashboard() {
         data={analytics.usageByRole}
         xKey="role"
         yKey="interactions"
+        colorByPoint
       />
 
       <div className="filter-bar card" style={{ margin: '1.25rem 0' }}>

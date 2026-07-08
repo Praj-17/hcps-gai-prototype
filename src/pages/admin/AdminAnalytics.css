@@ -6,6 +6,13 @@
   flex-wrap: wrap;
 }
 
+.admin-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
@@ -48,22 +55,4 @@
   font-weight: 400;
 }
 
-.kpi-tile .kpi-label {
-  margin: 0;
-  font-size: 0.8rem;
-  color: var(--color-gray-600);
-  font-weight: 600;
-}
-
-.kpi-tile .kpi-value {
-  margin: 0.35rem 0 0;
-  font-size: 1.6rem;
-  font-weight: 700;
-  color: var(--color-hcps-navy-900);
-}
-
-.kpi-tile .kpi-hint {
-  margin: 0.15rem 0 0;
-  font-size: 0.75rem;
-  color: var(--color-gray-600);
-}
+/* KPI accent styles live in global.css */

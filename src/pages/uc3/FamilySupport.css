@@ -6,11 +6,41 @@
   flex-wrap: wrap;
 }
 
+.family-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.family-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.family-section h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.family-hint {
+  margin: 1rem 0 0;
+  font-size: 0.9rem;
+  color: var(--color-gray-600, #64748b);
+}
+
 .chip-wrap {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
-  margin: 1rem 0 1.25rem;
+  margin: 1rem 0 0;
+}
+
+.family-submit {
+  display: flex;
+  justify-content: flex-start;
 }
 
 .resource-list {

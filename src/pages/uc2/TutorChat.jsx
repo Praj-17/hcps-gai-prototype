@@ -66,7 +66,9 @@ export default function TutorChat() {
           <h1 className="page-title">GAI Tutor</h1>
           <p className="page-subtitle">Socratic homework help — answers are guided, not given.</p>
         </div>
-        <Link to="/planner" className="btn btn-secondary">Academic Planner →</Link>
+        <Link to="/hub" className="back-btn">
+          ← All features
+        </Link>
       </div>
       <div className="tutor-shell card">
         <AIDisclosureBanner />

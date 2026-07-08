@@ -39,10 +39,15 @@ export default function PlannerWizard() {
 
   return (
     <div className="planner-page">
-      <h1 className="page-title">Academic & Career Planner</h1>
-      <p className="page-subtitle">
-        Answer each section below — we&apos;ll suggest pathways that match your choices.
-      </p>
+      <div className="feature-page-header">
+        <div>
+          <h1 className="page-title">Academic & Career Planner</h1>
+          <p className="page-subtitle">
+            Answer each section below — we&apos;ll suggest pathways that match your choices.
+          </p>
+        </div>
+        <Link to="/hub" className="back-btn">← All features</Link>
+      </div>
 
       <div className="planner-stack">
         <section className="card planner-section" aria-labelledby="planner-strengths">
@@ -144,7 +149,7 @@ export default function PlannerWizard() {
               <button type="button" className="btn btn-secondary" onClick={reset}>
                 Start over
               </button>
-              <Link to="/tutor" className="btn btn-primary">Back to Tutor</Link>
+              <Link to="/hub" className="btn btn-primary">← All features</Link>
             </div>
           </section>
         )}

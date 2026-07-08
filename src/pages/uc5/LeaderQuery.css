@@ -1,3 +1,12 @@
+.feature-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+}
+
 .leader-shell {
   padding: 0;
   overflow: hidden;

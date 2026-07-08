@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { useAppState } from '../../context/AppStateContext';
 import family from '../../data/scripts/uc3_family.json';
 import './FamilySupport.css';
@@ -7,7 +8,6 @@ const CATEGORIES = Object.keys(family.categories);
 
 export default function FamilyIntakeWizard() {
   const { currentLanguage, setCurrentLanguage } = useAppState();
-  const [step, setStep] = useState(1);
   const [category, setCategory] = useState('');
   const [followUp, setFollowUp] = useState('');
   const [done, setDone] = useState(false);
@@ -15,88 +15,124 @@ export default function FamilyIntakeWizard() {
   const vi = family.uiTranslations.vi;
   const t = (en, key) => (currentLanguage === 'vi' ? vi[key] || en : en);
 
-  if (done) {
-    const resources = family.categories[category]?.resources || [];
-    return (
-      <div>
-        <h1 className="page-title">{t('Suggested resources', 'outputTitle')}</h1>
-        <p className="page-subtitle">{category}{followUp ? ` · ${followUp}` : ''}</p>
-        <div className="resource-list">
-          {resources.map((r) => (
-            <article key={r.title} className="card resource-card">
-              <span className={`badge ${r.type === 'division' ? 'badge-navy' : 'badge-green'}`}>
-                {r.type === 'division' ? 'Division-based' : 'Strategy'}
-              </span>
-              <h3>{r.title}</h3>
-              <p>{r.blurb}</p>
-            </article>
-          ))}
-        </div>
-        <button type="button" className="btn btn-secondary" style={{ marginTop: '1rem' }} onClick={() => { setDone(false); setStep(1); }}>
-          Start over
-        </button>
-      </div>
-    );
-  }
+  const followUps = category ? family.categories[category]?.followUps || [] : [];
+  const canSubmit = Boolean(category && followUp);
+
+  const reset = () => {
+    setDone(false);
+    setCategory('');
+    setFollowUp('');
+  };
+
+  const showResources = () => {
+    if (!canSubmit) return;
+    setDone(true);
+  };
+
+  const selectCategory = (c) => {
+    setCategory(c);
+    setFollowUp('');
+    setDone(false);
+  };
+
+  const resources = done ? family.categories[category]?.resources || [] : [];
 
   return (
     <div>
       <div className="family-lang-hint">
-        <h1 className="page-title">{t('Family Support', 'title')}</h1>
-        <button
-          type="button"
-          className="btn btn-secondary"
-          onClick={() => setCurrentLanguage(currentLanguage === 'vi' ? 'en' : 'vi')}
-        >
-          {currentLanguage === 'vi' ? 'English' : 'Tiếng Việt (demo)'}
-        </button>
+        <div>
+          <h1 className="page-title">{t('Family Support', 'title')}</h1>
+        </div>
+        <div className="family-header-actions">
+          <Link to="/hub" className="back-btn">← All features</Link>
+          <button
+            type="button"
+            className="btn btn-secondary"
+            onClick={() => setCurrentLanguage(currentLanguage === 'vi' ? 'en' : 'vi')}
+          >
+            {currentLanguage === 'vi' ? 'English' : 'Tiếng Việt (demo)'}
+          </button>
+        </div>
       </div>
-      <p className="page-subtitle">Step {step} of 2</p>
-      <div className="progress-bar"><span style={{ width: `${(step / 2) * 100}%` }} /></div>
+      <p className="page-subtitle">
+        Answer each section below — suggested resources appear at the end.
+      </p>
 
-      <div className="card">
-        {step === 1 && (
-          <>
-            <h2>{t('What kind of support are you looking for?', 'step1')}</h2>
+      <div className="family-stack">
+        <section className="card family-section" aria-labelledby="family-category">
+          <h2 id="family-category">{t('What kind of support are you looking for?', 'step1')}</h2>
+          <div className="chip-wrap">
+            {CATEGORIES.map((c) => (
+              <button
+                key={c}
+                type="button"
+                className={`chip ${category === c ? 'active' : ''}`}
+                onClick={() => selectCategory(c)}
+              >
+                {c}
+              </button>
+            ))}
+          </div>
+        </section>
+
+        <section className="card family-section" aria-labelledby="family-followup">
+          <h2 id="family-followup">{t('Tell us a bit more', 'step2')}</h2>
+          {!category ? (
+            <p className="family-hint">Select a support type above to see follow-up options.</p>
+          ) : (
             <div className="chip-wrap">
-              {CATEGORIES.map((c) => (
-                <button
-                  key={c}
-                  type="button"
-                  className={`chip ${category === c ? 'active' : ''}`}
-                  onClick={() => setCategory(c)}
-                >
-                  {c}
-                </button>
-              ))}
-            </div>
-            <button type="button" className="btn btn-primary" disabled={!category} onClick={() => setStep(2)}>
-              Continue
-            </button>
-          </>
-        )}
-        {step === 2 && (
-          <>
-            <h2>{t('Tell us a bit more', 'step2')}</h2>
-            <div className="chip-wrap">
-              {(family.categories[category]?.followUps || []).map((f) => (
+              {followUps.map((f) => (
                 <button
                   key={f}
                   type="button"
                   className={`chip ${followUp === f ? 'active' : ''}`}
-                  onClick={() => setFollowUp(f)}
+                  onClick={() => {
+                    setFollowUp(f);
+                    setDone(false);
+                  }}
                 >
                   {f}
                 </button>
               ))}
             </div>
-            <div style={{ display: 'flex', gap: '0.75rem' }}>
-              <button type="button" className="btn btn-secondary" onClick={() => setStep(1)}>Back</button>
-              <button type="button" className="btn btn-primary" disabled={!followUp} onClick={() => setDone(true)}>
-                {t('See resources', 'submit')}
-              </button>
+          )}
+        </section>
+
+        <div className="family-submit">
+          <button
+            type="button"
+            className="btn btn-primary"
+            disabled={!canSubmit}
+            onClick={showResources}
+          >
+            {t('See resources', 'submit')}
+          </button>
+        </div>
+
+        {done && (
+          <section className="family-results" aria-labelledby="family-results-heading">
+            <h2 id="family-results-heading" className="page-title" style={{ fontSize: '1.25rem' }}>
+              {t('Suggested resources', 'outputTitle')}
+            </h2>
+            <p className="page-subtitle">
+              {category}
+              {followUp ? ` · ${followUp}` : ''}
+            </p>
+            <div className="resource-list">
+              {resources.map((r) => (
+                <article key={r.title} className="card resource-card">
+                  <span className={`badge ${r.type === 'division' ? 'badge-navy' : 'badge-green'}`}>
+                    {r.type === 'division' ? 'Division-based' : 'Strategy'}
+                  </span>
+                  <h3>{r.title}</h3>
+                  <p>{r.blurb}</p>
+                </article>
+              ))}
             </div>
-          </>
+            <button type="button" className="btn btn-secondary" style={{ marginTop: '1rem' }} onClick={reset}>
+              Start over
+            </button>
+          </section>
         )}
       </div>
     </div>

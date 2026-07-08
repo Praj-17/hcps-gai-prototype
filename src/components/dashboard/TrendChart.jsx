@@ -9,7 +9,31 @@ import {
   CartesianGrid,
   Tooltip,
   Legend,
+  Cell,
 } from 'recharts';
+
+/** HCPS brand + semantic accents from the technical plan tokens. */
+export const CHART_COLORS = {
+  navy: '#004080',
+  navyMid: '#1A5F9E',
+  teal: '#007A87',
+  ai: '#3D6FA3',
+  success: '#1E7B4D',
+  warning: '#B5651D',
+  danger: '#B3261E',
+  slate: '#5C6570',
+};
+
+const MULTI = [
+  CHART_COLORS.navy,
+  CHART_COLORS.teal,
+  CHART_COLORS.warning,
+  CHART_COLORS.success,
+  CHART_COLORS.ai,
+  CHART_COLORS.danger,
+  CHART_COLORS.navyMid,
+  CHART_COLORS.slate,
+];
 
 export default function TrendChart({
   data,
@@ -19,9 +43,11 @@ export default function TrendChart({
   yKeys,
   title,
   height = 260,
+  colors,
+  colorByPoint = false,
 }) {
   const keys = yKeys || (yKey ? [yKey] : ['value']);
-  const colors = ['#004080', '#007A87', '#1A5F9E', '#B5651D'];
+  const palette = colors?.length ? colors : MULTI;
 
   return (
     <div className="card">
@@ -35,7 +61,15 @@ export default function TrendChart({
             <Tooltip />
             <Legend />
             {keys.map((k, i) => (
-              <Line key={k} type="monotone" dataKey={k} stroke={colors[i % colors.length]} strokeWidth={2} />
+              <Line
+                key={k}
+                type="monotone"
+                dataKey={k}
+                stroke={palette[i % palette.length]}
+                strokeWidth={2.5}
+                dot={{ fill: palette[i % palette.length], r: 3 }}
+                activeDot={{ r: 5 }}
+              />
             ))}
           </LineChart>
         ) : (
@@ -46,7 +80,17 @@ export default function TrendChart({
             <Tooltip />
             <Legend />
             {keys.map((k, i) => (
-              <Bar key={k} dataKey={k} fill={colors[i % colors.length]} radius={[4, 4, 0, 0]} />
+              <Bar
+                key={k}
+                dataKey={k}
+                fill={palette[i % palette.length]}
+                radius={[4, 4, 0, 0]}
+              >
+                {colorByPoint &&
+                  data.map((_, idx) => (
+                    <Cell key={`${k}-${idx}`} fill={palette[idx % palette.length]} />
+                  ))}
+              </Bar>
             ))}
           </BarChart>
         )}

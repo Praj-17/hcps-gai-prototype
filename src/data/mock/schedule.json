@@ -1,10 +1,10 @@
 {
   "meta": {
-    "school": "Riverbend High (demo)",
+    "school": "Riverbend High",
     "students": 1680,
     "teachers": 167,
     "classes": 800,
-    "note": "40 representative sections for the demo grid — not the full 800."
+    "note": "40 representative sections for the schedule grid — not the full 800."
   },
   "sections": [
     { "id": "sec01", "course": "Algebra I", "teacher": "Ms. Carter", "period": 1, "room": "B102", "enrolled": 28, "conflict": false },
@@ -74,5 +74,35 @@
     { "month": "Apr", "count": 47 },
     { "month": "May", "count": 48 },
     { "month": "Jun", "count": 48 }
+  ],
+  "periodLoad": [
+    { "period": "P1", "sections": 6, "seats": 160 },
+    { "period": "P2", "sections": 6, "seats": 148 },
+    { "period": "P3", "sections": 5, "seats": 155 },
+    { "period": "P4", "sections": 6, "seats": 149 },
+    { "period": "P5", "sections": 6, "seats": 142 },
+    { "period": "P6", "sections": 6, "seats": 151 },
+    { "period": "P7", "sections": 1, "seats": 40 }
+  ],
+  "roomUtilization": [
+    { "building": "A Wing", "utilized": 78 },
+    { "building": "B Wing", "utilized": 86 },
+    { "building": "C Labs", "utilized": 91 },
+    { "building": "D Social", "utilized": 72 },
+    { "building": "E World Lang", "utilized": 68 },
+    { "building": "CTE / Gym", "utilized": 84 }
+  ],
+  "capacityBands": [
+    { "band": "Under 20", "count": 8 },
+    { "band": "20–24", "count": 12 },
+    { "band": "25–29", "count": 14 },
+    { "band": "30–34", "count": 4 },
+    { "band": "35+", "count": 2 }
+  ],
+  "attendanceByGrade": [
+    { "grade": "9", "rate": 93.2 },
+    { "grade": "10", "rate": 91.8 },
+    { "grade": "11", "rate": 92.5 },
+    { "grade": "12", "rate": 90.4 }
   ]
 }

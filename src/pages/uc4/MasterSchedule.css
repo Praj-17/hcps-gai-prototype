@@ -12,6 +12,27 @@
   flex-wrap: wrap;
 }
 
+.sched-toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+  padding: 0.85rem 1rem;
+}
+
+.sched-toolbar-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.sched-toolbar .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
 .conflict-banner {
   display: flex;
   align-items: center;
@@ -23,6 +44,11 @@
   font-weight: 600;
   font-size: 0.9rem;
   margin: 1rem 0;
+}
+
+.conflict-banner.resolved {
+  background: #DCFCE7;
+  color: #166534;
 }
 
 .slot-row {
@@ -43,6 +69,84 @@
   min-width: 180px;
 }
 
+.sched-filter {
+  margin-bottom: 1rem;
+}
+
+.sched-filter-label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-hcps-navy-900);
+  margin-bottom: 0.5rem;
+}
+
+.sched-filter .chip-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
 .data-table tr.conflict {
   cursor: grab;
+}
+
+.sched-edit-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.85rem;
+}
+
+.sched-edit-panel {
+  margin-bottom: 1rem;
+}
+
+.sched-edit-panel h2 {
+  margin: 0 0 0.85rem;
+  font-size: 1.1rem;
+}
+
+.sched-edit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.75rem;
+}
+
+.sched-edit-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-hcps-navy-900);
+}
+
+.sched-edit-grid input[type='text'],
+.sched-edit-grid input[type='number'],
+.sched-edit-grid input:not([type]) {
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius-md);
+  font-family: inherit;
+  font-weight: 400;
+}
+
+.sched-edit-wide {
+  grid-column: 1 / -1;
+}
+
+.sched-check {
+  flex-direction: row !important;
+  align-items: center;
+  gap: 0.5rem !important;
+  margin-top: 1.4rem;
+}
+
+.sched-edit-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
 }
