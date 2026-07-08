@@ -92,6 +92,15 @@ def pick_role(page, label: str):
     page.wait_for_load_state("networkidle")
 
 
+def open_feature(page, title_pattern: str):
+    """Open a feature from the hub when a role has multiple features."""
+    page.wait_for_timeout(350)
+    if "/hub" in page.url:
+        card = page.locator("a.feature-card").filter(has_text=re.compile(title_pattern, re.I))
+        card.first.click()
+        page.wait_for_load_state("networkidle")
+
+
 def switch_role(page):
     dismiss_overlays(page)
     link = page.get_by_role("link", name="Switch Role")
@@ -154,6 +163,7 @@ def run():
             console_errors = []
             page.goto(BASE + "/", wait_until="networkidle")
             pick_role(page, "Community Member")
+            page.wait_for_url(re.compile(r"/homepage"), timeout=8000)
             assert "/homepage" in page.url, f"expected /homepage, got {page.url}"
             page.get_by_role("button", name=re.compile(r"Ask HCPS", re.I)).click()
             page.get_by_role("dialog", name=re.compile(r"HCPS chatbot", re.I)).wait_for()
@@ -220,6 +230,7 @@ def run():
             console_errors = []
             switch_role(page)
             pick_role(page, "Student")
+            open_feature(page, r"GAI Tutor")
             assert "/tutor" in page.url
             page.get_by_role("button", name="Solve 2x + 5 = 15").click()
             bubble = page.locator(".chat-bubble.ai").filter(has_text=re.compile(r"first step|isolate", re.I))
@@ -274,6 +285,7 @@ def run():
             console_errors = []
             switch_role(page)
             pick_role(page, "Teacher / Staff")
+            page.wait_for_url(re.compile(r"/staff/insights"), timeout=8000)
             assert "/staff/insights" in page.url
             page.get_by_placeholder(re.compile(r"Alex Rivera", re.I)).fill("Alex")
             page.get_by_role("button", name=re.compile(r"Alex Rivera", re.I)).click()
@@ -292,6 +304,7 @@ def run():
             console_errors = []
             switch_role(page)
             pick_role(page, "Parent / Guardian")
+            open_feature(page, r"Family Support")
             assert "/family/support" in page.url
             page.get_by_role("button", name=re.compile(r"Tieng Viet|Tiếng Việt", re.I)).click()
             page.get_by_role("heading", name=re.compile(r"Hỗ trợ gia đình|Ho tro gia dinh", re.I)).wait_for()
@@ -312,6 +325,7 @@ def run():
             console_errors = []
             switch_role(page)
             pick_role(page, "Building Administrator")
+            open_feature(page, r"Master Schedule")
             assert "/schedule" in page.url
             page.get_by_role("button", name=re.compile(r"Auto-Generate Draft Schedule", re.I)).click()
             page.locator(".conflict-banner").wait_for()
@@ -349,6 +363,7 @@ def run():
             console_errors = []
             switch_role(page)
             pick_role(page, "Division Leader")
+            open_feature(page, r"Division Decision Support")
             assert "/leader/query" in page.url
             page.get_by_label("Select language").select_option("en")
             page.wait_for_timeout(200)

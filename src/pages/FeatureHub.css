@@ -1,0 +1,58 @@
+.feature-hub {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.25rem;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s;
+}
+
+.feature-card:hover {
+  border-color: var(--color-hcps-teal-500, #007a87);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 51, 102, 0.08);
+}
+
+.feature-card-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md, 8px);
+  background: rgba(0, 122, 135, 0.1);
+  color: var(--color-hcps-teal-700, #006670);
+}
+
+.feature-card h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: var(--color-hcps-navy-900, #003366);
+}
+
+.feature-card p {
+  margin: 0;
+  flex: 1;
+  font-size: 0.9rem;
+  color: var(--color-gray-600, #64748b);
+  line-height: 1.45;
+}
+
+.feature-card-cta {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-hcps-navy-700, #004080);
+}

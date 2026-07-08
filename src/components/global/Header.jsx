@@ -8,11 +8,11 @@ import './Header.css';
 const AI_PATHS = ['/homepage', '/tutor', '/planner', '/family/support', '/leader/query', '/staff/insights'];
 
 export default function Header() {
-  const { currentRole, ROLE_LABELS, ROLE_HOME, setResponsibleAIPanelOpen } = useAppState();
+  const { currentRole, ROLE_LABELS, setResponsibleAIPanelOpen } = useAppState();
   const location = useLocation();
   const showLang = AI_PATHS.some((p) => location.pathname.startsWith(p));
   const showAnalytics = currentRole === 'buildingAdmin' || currentRole === 'divisionLeader';
-  const homePath = ROLE_HOME[currentRole] || '/';
+  const homePath = '/hub';
 
   return (
     <header className="app-header">

@@ -2,6 +2,7 @@ import { Navigate, Outlet, useLocation } from 'react-router-dom';
 import AppShell from './components/global/AppShell';
 import { useAppState } from './context/AppStateContext';
 import LandingSelect from './pages/LandingSelect';
+import FeatureHub from './pages/FeatureHub';
 import HCPSMockHomepage from './pages/uc1/HCPSMockHomepage';
 import TutorChat from './pages/uc2/TutorChat';
 import PlannerWizard from './pages/uc2/PlannerWizard';
@@ -45,6 +46,14 @@ export const appRoutes = [
   {
     element: <ShellLayout />,
     children: [
+      {
+        path: '/hub',
+        element: (
+          <RequireRole>
+            <FeatureHub />
+          </RequireRole>
+        ),
+      },
       {
         path: '/homepage',
         element: (

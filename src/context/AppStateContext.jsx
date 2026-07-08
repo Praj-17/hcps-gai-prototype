@@ -3,12 +3,12 @@ import { createContext, useContext, useMemo, useState, useCallback } from 'react
 const AppStateContext = createContext(null);
 
 const ROLE_HOME = {
-  community: '/homepage',
-  student: '/tutor',
-  parent: '/family/support',
-  teacher: '/staff/insights',
-  buildingAdmin: '/schedule',
-  divisionLeader: '/leader/query',
+  community: '/hub',
+  student: '/hub',
+  parent: '/hub',
+  teacher: '/hub',
+  buildingAdmin: '/hub',
+  divisionLeader: '/hub',
 };
 
 const ROLE_LABELS = {

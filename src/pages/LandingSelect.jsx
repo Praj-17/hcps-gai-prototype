@@ -23,12 +23,12 @@ const ROLES = [
 ];
 
 export default function LandingSelect() {
-  const { setRole, ROLE_HOME } = useAppState();
+  const { setRole } = useAppState();
   const navigate = useNavigate();
 
   const pick = (roleId) => {
     setRole(roleId);
-    navigate(ROLE_HOME[roleId] || '/homepage');
+    navigate('/hub');
   };
 
   return (
