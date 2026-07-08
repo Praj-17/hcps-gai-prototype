@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "school": "Riverbend High (demo)",
+    "students": 1680,
+    "teachers": 167,
+    "classes": 800,
+    "note": "40 representative sections for the demo grid — not the full 800."
+  },
+  "sections": [
+    { "id": "sec01", "course": "Algebra I", "teacher": "Ms. Carter", "period": 1, "room": "B102", "enrolled": 28, "conflict": false },
+    { "id": "sec02", "course": "Algebra I", "teacher": "Ms. Carter", "period": 1, "room": "B104", "enrolled": 26, "conflict": true, "conflictReason": "Teacher double-booked Period 1" },
+    { "id": "sec03", "course": "Geometry", "teacher": "Mr. Nguyen", "period": 2, "room": "B110", "enrolled": 30, "conflict": false },
+    { "id": "sec04", "course": "Biology", "teacher": "Dr. Patel", "period": 2, "room": "C201", "enrolled": 24, "conflict": false },
+    { "id": "sec05", "course": "Biology", "teacher": "Dr. Patel", "period": 3, "room": "C201", "enrolled": 27, "conflict": false },
+    { "id": "sec06", "course": "English 9", "teacher": "Ms. Brooks", "period": 3, "room": "A12", "enrolled": 29, "conflict": false },
+    { "id": "sec07", "course": "English 10", "teacher": "Mr. Santos", "period": 4, "room": "A14", "enrolled": 25, "conflict": false },
+    { "id": "sec08", "course": "World History", "teacher": "Ms. Ellis", "period": 4, "room": "D05", "enrolled": 31, "conflict": false },
+    { "id": "sec09", "course": "Chemistry", "teacher": "Mr. Kim", "period": 5, "room": "C210", "enrolled": 22, "conflict": false },
+    { "id": "sec10", "course": "Physics", "teacher": "Dr. Wright", "period": 5, "room": "C212", "enrolled": 20, "conflict": false },
+    { "id": "sec11", "course": "Spanish I", "teacher": "Sra. Ortega", "period": 6, "room": "E01", "enrolled": 28, "conflict": false },
+    { "id": "sec12", "course": "Spanish II", "teacher": "Sra. Ortega", "period": 6, "room": "E03", "enrolled": 24, "conflict": true, "conflictReason": "Teacher double-booked Period 6" },
+    { "id": "sec13", "course": "PE 9", "teacher": "Coach Miles", "period": 1, "room": "Gym A", "enrolled": 32, "conflict": false },
+    { "id": "sec14", "course": "Art I", "teacher": "Ms. Lam", "period": 2, "room": "F10", "enrolled": 22, "conflict": false },
+    { "id": "sec15", "course": "Band", "teacher": "Mr. Hayes", "period": 3, "room": "Band Hall", "enrolled": 40, "conflict": false },
+    { "id": "sec16", "course": "AP Biology", "teacher": "Dr. Patel", "period": 4, "room": "C203", "enrolled": 18, "conflict": false },
+    { "id": "sec17", "course": "AP Calculus", "teacher": "Ms. Carter", "period": 5, "room": "B108", "enrolled": 16, "conflict": false },
+    { "id": "sec18", "course": "US History", "teacher": "Mr. Diaz", "period": 6, "room": "D08", "enrolled": 27, "conflict": false },
+    { "id": "sec19", "course": "Health", "teacher": "Coach Miles", "period": 2, "room": "Gym B", "enrolled": 26, "conflict": false },
+    { "id": "sec20", "course": "Computer Science", "teacher": "Ms. Quinn", "period": 3, "room": "Lab 1", "enrolled": 24, "conflict": false },
+    { "id": "sec21", "course": "Earth Science", "teacher": "Mr. Kim", "period": 1, "room": "C208", "enrolled": 28, "conflict": false },
+    { "id": "sec22", "course": "Algebra II", "teacher": "Mr. Nguyen", "period": 4, "room": "B112", "enrolled": 25, "conflict": false },
+    { "id": "sec23", "course": "English 11", "teacher": "Ms. Brooks", "period": 5, "room": "A16", "enrolled": 27, "conflict": false },
+    { "id": "sec24", "course": "English 12", "teacher": "Mr. Santos", "period": 6, "room": "A18", "enrolled": 23, "conflict": false },
+    { "id": "sec25", "course": "French I", "teacher": "Mme Dupont", "period": 1, "room": "E05", "enrolled": 20, "conflict": false },
+    { "id": "sec26", "course": "Choir", "teacher": "Ms. Vale", "period": 2, "room": "Choir Room", "enrolled": 35, "conflict": false },
+    { "id": "sec27", "course": "Economics", "teacher": "Mr. Diaz", "period": 3, "room": "D10", "enrolled": 29, "conflict": false },
+    { "id": "sec28", "course": "Psychology", "teacher": "Ms. Ellis", "period": 5, "room": "D12", "enrolled": 26, "conflict": false },
+    { "id": "sec29", "course": "Welding I", "teacher": "Mr. Grant", "period": 1, "room": "CTE Shop", "enrolled": 16, "conflict": false },
+    { "id": "sec30", "course": "Nursing Assistant", "teacher": "Ms. Reid", "period": 4, "room": "CTE Health", "enrolled": 18, "conflict": false },
+    { "id": "sec31", "course": "Journalism", "teacher": "Ms. Quinn", "period": 6, "room": "Media Center", "enrolled": 21, "conflict": false },
+    { "id": "sec32", "course": "Drama", "teacher": "Ms. Vale", "period": 4, "room": "Black Box", "enrolled": 22, "conflict": false },
+    { "id": "sec33", "course": "Statistics", "teacher": "Mr. Nguyen", "period": 5, "room": "B114", "enrolled": 19, "conflict": false },
+    { "id": "sec34", "course": "Environmental Sci", "teacher": "Dr. Wright", "period": 6, "room": "C214", "enrolled": 24, "conflict": false },
+    { "id": "sec35", "course": "PE 10", "teacher": "Coach Miles", "period": 3, "room": "Gym A", "enrolled": 30, "conflict": false },
+    { "id": "sec36", "course": "Art II", "teacher": "Ms. Lam", "period": 5, "room": "F10", "enrolled": 18, "conflict": false },
+    { "id": "sec37", "course": "Government", "teacher": "Mr. Diaz", "period": 1, "room": "D14", "enrolled": 28, "conflict": false },
+    { "id": "sec38", "course": "AP English Lit", "teacher": "Ms. Brooks", "period": 2, "room": "A20", "enrolled": 17, "conflict": false },
+    { "id": "sec39", "course": "Cybersecurity I", "teacher": "Ms. Quinn", "period": 4, "room": "Lab 2", "enrolled": 20, "conflict": false },
+    { "id": "sec40", "course": "Study Hall", "teacher": "Staff Rotation", "period": 7, "room": "Cafeteria", "enrolled": 40, "conflict": false }
+  ],
+  "emptySlots": [
+    { "period": 7, "room": "B104", "label": "Open Period 7 / B104" },
+    { "period": 7, "room": "E03", "label": "Open Period 7 / E03" },
+    { "period": 2, "room": "B102", "label": "Open Period 2 / B102" }
+  ],
+  "kpis": {
+    "enrollment": 1680,
+    "sectionsAtCapacity": 12,
+    "avgClassSize": 25.4,
+    "atRiskFlagged": 48
+  },
+  "enrollmentByDept": [
+    { "dept": "Math", "sections": 48 },
+    { "dept": "English", "sections": 52 },
+    { "dept": "Science", "sections": 44 },
+    { "dept": "Social Studies", "sections": 40 },
+    { "dept": "CTE", "sections": 36 },
+    { "dept": "Electives", "sections": 60 }
+  ],
+  "atRiskTrend": [
+    { "month": "Jan", "count": 40 },
+    { "month": "Feb", "count": 42 },
+    { "month": "Mar", "count": 45 },
+    { "month": "Apr", "count": 47 },
+    { "month": "May", "count": 48 },
+    { "month": "Jun", "count": 48 }
+  ]
+}

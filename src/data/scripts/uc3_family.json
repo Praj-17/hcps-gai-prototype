@@ -1,0 +1,98 @@
+{
+  "categories": {
+    "Academic": {
+      "followUps": ["Homework help", "Reading support", "Math anxiety", "Organization"],
+      "resources": [
+        {
+          "title": "HCPS Family Resource Center — schedule a meeting",
+          "type": "division",
+          "blurb": "One-on-one guidance for academic support strategies (demo)."
+        },
+        {
+          "title": "Peer tutoring at your school",
+          "type": "division",
+          "blurb": "Ask the counseling office about after-school peer tutors."
+        },
+        {
+          "title": "Study skills checklist (general strategy)",
+          "type": "strategy",
+          "blurb": "15-minute nightly review + planned breaks."
+        },
+        {
+          "title": "Public library homework clubs",
+          "type": "strategy",
+          "blurb": "Free afternoon homework support at county libraries."
+        }
+      ]
+    },
+    "Behavioral": {
+      "followUps": ["Focus", "Peer conflict", "Anxiety at school", "Home routines"],
+      "resources": [
+        {
+          "title": "School counselor consultation",
+          "type": "division",
+          "blurb": "Request a confidential check-in through the front office."
+        },
+        {
+          "title": "Social-emotional learning tip sheet",
+          "type": "strategy",
+          "blurb": "Calm-down cascade and expected behavior conversation starters."
+        },
+        {
+          "title": "HCPS Family Resource Center",
+          "type": "division",
+          "blurb": "Connect with family engagement specialists (demo)."
+        }
+      ]
+    },
+    "Special Education": {
+      "followUps": ["IEP questions", "504 plan", "Accommodations", "Transition"],
+      "resources": [
+        {
+          "title": "Exceptional Education family liaison",
+          "type": "division",
+          "blurb": "Contact your school's special education coordinator (demo)."
+        },
+        {
+          "title": "Understanding IEPs — parent guide",
+          "type": "strategy",
+          "blurb": "What questions to bring to your next IEP meeting."
+        },
+        {
+          "title": "Procedural safeguards overview",
+          "type": "division",
+          "blurb": "Division packet explaining parent rights (demo link)."
+        }
+      ]
+    },
+    "Other": {
+      "followUps": ["Enrollment", "Transportation", "Food insecurity", "General question"],
+      "resources": [
+        {
+          "title": "HCPS Family Resource Center",
+          "type": "division",
+          "blurb": "Start here for most non-academic family needs."
+        },
+        {
+          "title": "School front office",
+          "type": "division",
+          "blurb": "Your school can route you to the right staff member."
+        },
+        {
+          "title": "Community resource directory",
+          "type": "strategy",
+          "blurb": "Local food, health, and after-school listings (demo)."
+        }
+      ]
+    }
+  },
+  "uiTranslations": {
+    "vi": {
+      "title": "Hỗ trợ gia đình",
+      "step1": "Bạn đang tìm loại hỗ trợ nào?",
+      "step2": "Cho chúng tôi biết thêm một chút",
+      "submit": "Xem tài nguyên",
+      "outputTitle": "Tài nguyên được đề xuất"
+    }
+  }
+}

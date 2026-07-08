@@ -1,0 +1,224 @@
+[
+  {
+    "id": "s1",
+    "name": "Alex Rivera",
+    "grade": 8,
+    "school": "Lakeside Middle (demo)",
+    "flags": [
+      { "label": "Attendance trending down — 3 absences in last 2 weeks", "severity": "amber" },
+      { "label": "Math grade dropped from B to C", "severity": "red" }
+    ],
+    "quizScores": [
+      { "label": "W1", "score": 88 },
+      { "label": "W2", "score": 84 },
+      { "label": "W3", "score": 80 },
+      { "label": "W4", "score": 76 },
+      { "label": "W5", "score": 74 },
+      { "label": "W6", "score": 72 }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s2",
+    "name": "Jordan Kim",
+    "grade": 10,
+    "school": "Riverbend High (demo)",
+    "flags": [
+      { "label": "On-track for graduation", "severity": "green" },
+      { "label": "ELA strengths — consider AP Language", "severity": "amber" }
+    ],
+    "quizScores": [
+      { "label": "W1", "score": 90 },
+      { "label": "W2", "score": 91 },
+      { "label": "W3", "score": 89 },
+      { "label": "W4", "score": 93 },
+      { "label": "W5", "score": 92 },
+      { "label": "W6", "score": 94 }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s3",
+    "name": "Sam Patel",
+    "grade": 7,
+    "school": "Oakridge Middle (demo)",
+    "flags": [
+      { "label": "Attendance trending down — 4 absences in last 3 weeks", "severity": "red" },
+      { "label": "Science quiz average slipped", "severity": "amber" }
+    ],
+    "quizScores": [
+      { "label": "W1", "score": 82 },
+      { "label": "W2", "score": 80 },
+      { "label": "W3", "score": 78 },
+      { "label": "W4", "score": 75 },
+      { "label": "W5", "score": 73 },
+      { "label": "W6", "score": 70 }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s4",
+    "name": "Taylor Brooks",
+    "grade": 9,
+    "school": "Cedar Point High (demo)",
+    "flags": [
+      { "label": "Steady progress in Algebra I", "severity": "green" }
+    ],
+    "quizScores": [
+      { "label": "W1", "score": 78 },
+      { "label": "W2", "score": 80 },
+      { "label": "W3", "score": 81 },
+      { "label": "W4", "score": 83 },
+      { "label": "W5", "score": 85 },
+      { "label": "W6", "score": 86 }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s5",
+    "name": "Casey Nguyen",
+    "grade": 11,
+    "school": "Riverbend High (demo)",
+    "flags": [
+      { "label": "Missing 2 lab reports", "severity": "amber" },
+      { "label": "AP Physics on track", "severity": "green" }
+    ],
+    "quizScores": [
+      { "label": "W1", "score": 86 },
+      { "label": "W2", "score": 84 },
+      { "label": "W3", "score": 85 },
+      { "label": "W4", "score": 83 },
+      { "label": "W5", "score": 82 },
+      { "label": "W6", "score": 84 }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s6",
+    "name": "Riley Thompson",
+    "grade": 6,
+    "school": "Lakeside Middle (demo)",
+    "flags": [
+      { "label": "Reading fluency improving", "severity": "green" }
+    ],
+    "quizScores": [
+      { "label": "W1", "score": 70 },
+      { "label": "W2", "score": 72 },
+      { "label": "W3", "score": 74 },
+      { "label": "W4", "score": 76 },
+      { "label": "W5", "score": 78 },
+      { "label": "W6", "score": 80 }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s7",
+    "name": "Morgan Lee",
+    "grade": 12,
+    "school": "Cedar Point High (demo)",
+    "flags": [
+      { "label": "College applications due soon", "severity": "amber" },
+      { "label": "GPA stable at 3.4", "severity": "green" }
+    ],
+    "quizScores": [
+      { "label": "W1", "score": 88 },
+      { "label": "W2", "score": 87 },
+      { "label": "W3", "score": 89 },
+      { "label": "W4", "score": 90 },
+      { "label": "W5", "score": 88 },
+      { "label": "W6", "score": 91 }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s8",
+    "name": "Avery Santos",
+    "grade": 8,
+    "school": "Oakridge Middle (demo)",
+    "flags": [
+      { "label": "Math grade dropped from B to C-", "severity": "red" },
+      { "label": "2 discipline referrals this month", "severity": "amber" }
+    ],
+    "quizScores": [
+      { "label": "W1", "score": 85 },
+      { "label": "W2", "score": 80 },
+      { "label": "W3", "score": 76 },
+      { "label": "W4", "score": 72 },
+      { "label": "W5", "score": 70 },
+      { "label": "W6", "score": 68 }
+    ],
+    "interventionKey": "grades"
+  },
+  {
+    "id": "s9",
+    "name": "Quinn Ellis",
+    "grade": 5,
+    "school": "Maple Grove Elementary (demo)",
+    "flags": [
+      { "label": "Strong in math screening", "severity": "green" }
+    ],
+    "quizScores": [
+      { "label": "W1", "score": 92 },
+      { "label": "W2", "score": 90 },
+      { "label": "W3", "score": 93 },
+      { "label": "W4", "score": 91 },
+      { "label": "W5", "score": 94 },
+      { "label": "W6", "score": 95 }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s10",
+    "name": "Jamie Ortiz",
+    "grade": 9,
+    "school": "Riverbend High (demo)",
+    "flags": [
+      { "label": "Attendance trending down — 5 absences YTD", "severity": "amber" }
+    ],
+    "quizScores": [
+      { "label": "W1", "score": 75 },
+      { "label": "W2", "score": 74 },
+      { "label": "W3", "score": 76 },
+      { "label": "W4", "score": 73 },
+      { "label": "W5", "score": 72 },
+      { "label": "W6", "score": 71 }
+    ],
+    "interventionKey": "attendance"
+  },
+  {
+    "id": "s11",
+    "name": "Harper Diaz",
+    "grade": 10,
+    "school": "Cedar Point High (demo)",
+    "flags": [
+      { "label": "CTE pathway: Health Sciences interest", "severity": "green" }
+    ],
+    "quizScores": [
+      { "label": "W1", "score": 84 },
+      { "label": "W2", "score": 85 },
+      { "label": "W3", "score": 86 },
+      { "label": "W4", "score": 85 },
+      { "label": "W5", "score": 87 },
+      { "label": "W6", "score": 88 }
+    ],
+    "interventionKey": "default"
+  },
+  {
+    "id": "s12",
+    "name": "Cameron Wright",
+    "grade": 7,
+    "school": "Lakeside Middle (demo)",
+    "flags": [
+      { "label": "ELA writing conference recommended", "severity": "amber" }
+    ],
+    "quizScores": [
+      { "label": "W1", "score": 79 },
+      { "label": "W2", "score": 81 },
+      { "label": "W3", "score": 80 },
+      { "label": "W4", "score": 82 },
+      { "label": "W5", "score": 81 },
+      { "label": "W6", "score": 83 }
+    ],
+    "interventionKey": "grades"
+  }
+]

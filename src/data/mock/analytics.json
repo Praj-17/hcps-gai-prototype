@@ -1,0 +1,16 @@
+{
+  "kpis": {
+    "totalInteractions30d": 18420,
+    "flaggedEvents": 37,
+    "avgSatisfaction": 4.2,
+    "activeUsersToday": 1264
+  },
+  "usageByRole": [
+    { "role": "Community", "interactions": 4200 },
+    { "role": "Student", "interactions": 6100 },
+    { "role": "Parent", "interactions": 3800 },
+    { "role": "Teacher", "interactions": 2400 },
+    { "role": "Building Admin", "interactions": 1120 },
+    { "role": "Division Leader", "interactions": 800 }
+  ]
+}

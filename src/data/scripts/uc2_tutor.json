@@ -1,0 +1,225 @@
+{
+  "welcome": {
+    "id": "tutor-welcome",
+    "text": "Hi! I'm your study coach. Ask a homework question and I'll guide you step by step — I won't just hand you the answer. Try Math, Science, or ELA.",
+    "translations": {
+      "es": "¡Hola! Soy tu tutor de estudio. Haz una pregunta de tarea y te guiaré paso a paso — no te daré la respuesta directamente. Prueba Matemáticas, Ciencias o ELA.",
+      "ar": "مرحبًا! أنا مدربك الدراسي. اطرح سؤالًا عن الواجب وسأرشدك خطوة بخطوة — لن أعطيك الإجابة مباشرة. جرّب الرياضيات أو العلوم أو اللغة الإنجليزية.",
+      "prs": "سلام! من مربی درسی شما هستم. سؤال تکلیف بپرسید و من قدم به قدم راهنمایی می‌کنم — جواب را مستقیم نمی‌دهم. ریاضی، ساینس یا ELA را امتحان کنید.",
+      "pt": "Olá! Sou seu tutor de estudos. Faça uma pergunta sobre a lição e eu vou guiá-lo passo a passo — não darei a resposta diretamente. Experimente Matemática, Ciências ou ELA.",
+      "vi": "Xin chào! Tôi là huấn luyện viên học tập của bạn. Hãy đặt câu hỏi bài tập và tôi sẽ hướng dẫn từng bước — tôi sẽ không đưa đáp án trực tiếp. Hãy thử Toán, Khoa học hoặc ELA."
+    },
+    "sourceTag": "internal",
+    "sourceExcerpt": "Tutor welcome — Socratic mode (demo).",
+    "lastUpdated": "2026-06-01"
+  },
+  "fallbackText": "Let's work through this together. Pick a subject above, or ask a homework question and I'll guide you step by step — I won't just give the answer.",
+  "fallbackTranslations": {
+    "es": "Trabajemos juntos. Elige una materia arriba, o haz una pregunta de tarea y te guiaré paso a paso — no te daré la respuesta.",
+    "ar": "لنعمل معًا. اختر مادة أعلاه، أو اطرح سؤالًا عن الواجب وسأرشدك خطوة بخطوة — لن أعطيك الإجابة.",
+    "prs": "بیا با هم پیش برویم. یک مضمون را انتخاب کنید یا سؤال تکلیف بپرسید — جواب را مستقیم نمی‌دهم.",
+    "pt": "Vamos trabalhar juntos. Escolha uma matéria acima ou faça uma pergunta — não darei a resposta diretamente.",
+    "vi": "Hãy cùng làm bài. Chọn môn học ở trên, hoặc đặt câu hỏi bài tập — tôi sẽ không đưa đáp án trực tiếp."
+  },
+  "localizedChips": [
+    { "id": "solve-linear", "en": "Solve 2x + 5 = 15", "es": "Resolver 2x + 5 = 15", "ar": "حل 2x + 5 = 15", "prs": "حل 2x + 5 = 15", "pt": "Resolver 2x + 5 = 15", "vi": "Giải 2x + 5 = 15" },
+    { "id": "try-math", "en": "Try Math", "es": "Probar Matemáticas", "ar": "جرّب الرياضيات", "prs": "ریاضی را امتحان کنید", "pt": "Experimentar Matemática", "vi": "Thử Toán" },
+    { "id": "try-science", "en": "Try Science", "es": "Probar Ciencias", "ar": "جرّب العلوم", "prs": "ساینس را امتحان کنید", "pt": "Experimentar Ciências", "vi": "Thử Khoa học" },
+    { "id": "try-ela", "en": "Try ELA", "es": "Probar ELA", "ar": "جرّب اللغة الإنجليزية", "prs": "ELA را امتحان کنید", "pt": "Experimentar ELA", "vi": "Thử ELA" }
+  ],
+  "conversations": [
+    {
+      "id": "math-linear",
+      "triggers": ["math", "equation", "solve", "linear", "2x", "isolate"],
+      "turns": [
+        {
+          "triggers": ["math", "equation", "solve", "2x + 5 = 15", "linear"],
+          "aiResponse": {
+            "id": "tutor-m1",
+            "text": "Great question! Let's solve 2x + 5 = 15 together. What's the first step you'd take to isolate x? Hint: we usually undo addition or subtraction first.",
+            "translations": {
+              "es": "¡Buena pregunta! Resolvamos 2x + 5 = 15 juntos. ¿Cuál es el primer paso para aislar x? Pista: normalmente deshacemos la suma o resta primero.",
+              "ar": "سؤال رائع! لنحل 2x + 5 = 15 معًا. ما الخطوة الأولى لعزل x؟ تلميح: عادةً نلغي الجمع أو الطرح أولًا.",
+              "prs": "سؤال خوب! بیایید 2x + 5 = 15 را با هم حل کنیم. اولین قدم برای جدا کردن x چیست؟",
+              "pt": "Ótima pergunta! Vamos resolver 2x + 5 = 15 juntos. Qual é o primeiro passo para isolar x?",
+              "vi": "Câu hỏi hay! Hãy cùng giải 2x + 5 = 15. Bước đầu tiên để tách x là gì? Gợi ý: thường bỏ phép cộng hoặc trừ trước."
+            },
+            "localizedSuggestedReplies": [
+              { "id": "m1-a", "en": "Subtract 5 from both sides", "es": "Restar 5 de ambos lados", "ar": "اطرح 5 من الطرفين", "prs": "۵ را از هر دو طرف کم کنید", "pt": "Subtrair 5 dos dois lados", "vi": "Trừ 5 hai vế" },
+              { "id": "m1-b", "en": "Divide by 2 first", "es": "Dividir por 2 primero", "ar": "اقسم على 2 أولًا", "prs": "اول بر ۲ تقسیم کنید", "pt": "Dividir por 2 primeiro", "vi": "Chia cho 2 trước" },
+              { "id": "m1-c", "en": "I'm not sure", "es": "No estoy seguro", "ar": "لست متأكدًا", "prs": "مطمئن نیستم", "pt": "Não tenho certeza", "vi": "Tôi không chắc" }
+            ],
+            "sourceTag": "internal",
+            "sourceExcerpt": "Tutor pedagogy: Socratic scaffolding for linear equations (demo).",
+            "lastUpdated": "2026-06-01"
+          }
+        },
+        {
+          "triggers": ["subtract 5", "subtract", "minus 5"],
+          "aiResponse": {
+            "id": "tutor-m2",
+            "text": "Perfect — subtracting 5 from both sides gives 2x = 10. Now what would you do next to get x by itself?",
+            "translations": {
+              "es": "Perfecto — restar 5 de ambos lados da 2x = 10. ¿Qué harías ahora para dejar x solo?",
+              "ar": "ممتاز — طرح 5 من الطرفين يعطي 2x = 10. ماذا تفعل بعد ذلك لعزل x؟",
+              "prs": "عالی — کم کردن ۵ از هر دو طرف می‌شود 2x = 10. حالا برای جدا کردن x چه می‌کنید؟",
+              "pt": "Perfeito — subtrair 5 dos dois lados dá 2x = 10. O que você faria agora para isolar x?",
+              "vi": "Đúng rồi — trừ 5 hai vế được 2x = 10. Bước tiếp theo để tách x là gì?"
+            },
+            "localizedSuggestedReplies": [
+              { "id": "m2-a", "en": "Divide both sides by 2", "es": "Dividir ambos lados por 2", "ar": "اقسم الطرفين على 2", "prs": "هر دو طرف را بر ۲ تقسیم کنید", "pt": "Dividir ambos os lados por 2", "vi": "Chia hai vế cho 2" },
+              { "id": "m2-b", "en": "Add 2", "es": "Sumar 2", "ar": "أضف 2", "prs": "۲ اضافه کنید", "pt": "Adicionar 2", "vi": "Cộng 2" },
+              { "id": "m2-c", "en": "Multiply by 2", "es": "Multiplicar por 2", "ar": "اضرب في 2", "prs": "در ۲ ضرب کنید", "pt": "Multiplicar por 2", "vi": "Nhân với 2" }
+            ],
+            "sourceTag": "internal",
+            "sourceExcerpt": "Tutor pedagogy: affirm correct step, prompt next.",
+            "lastUpdated": "2026-06-01"
+          }
+        },
+        {
+          "triggers": ["divide", "divide both", "/ 2"],
+          "aiResponse": {
+            "id": "tutor-m3",
+            "text": "Yes! Dividing both sides by 2 gives x = 5. You solved it yourself — nice work! Want to try another subject, or a harder equation?",
+            "translations": {
+              "es": "¡Sí! Dividir ambos lados por 2 da x = 5. ¡Lo resolviste tú mismo — buen trabajo! ¿Quieres probar otra materia?",
+              "ar": "نعم! قسمة الطرفين على 2 تعطي x = 5. لقد حللته بنفسك — عمل رائع!",
+              "prs": "بله! تقسیم هر دو طرف بر ۲ می‌شود x = 5. خودتان حل کردید — آفرین!",
+              "pt": "Sim! Dividir ambos os lados por 2 dá x = 5. Você resolveu sozinho — ótimo trabalho!",
+              "vi": "Đúng! Chia hai vế cho 2 được x = 5. Bạn đã tự giải — làm tốt lắm!"
+            },
+            "localizedSuggestedReplies": [
+              { "id": "m3-a", "en": "Try Science", "es": "Probar Ciencias", "ar": "جرّب العلوم", "prs": "ساینس را امتحان کنید", "pt": "Experimentar Ciências", "vi": "Thử Khoa học" },
+              { "id": "m3-b", "en": "Try ELA", "es": "Probar ELA", "ar": "جرّب اللغة الإنجليزية", "prs": "ELA را امتحان کنید", "pt": "Experimentar ELA", "vi": "Thử ELA" },
+              { "id": "m3-c", "en": "Another math problem", "es": "Otro problema de matemáticas", "ar": "مسألة رياضيات أخرى", "prs": "مسئله ریاضی دیگر", "pt": "Outro problema de matemática", "vi": "Bài toán khác" }
+            ],
+            "sourceTag": "internal",
+            "sourceExcerpt": "Tutor pedagogy: celebrate student-arrived answer.",
+            "lastUpdated": "2026-06-01"
+          }
+        },
+        {
+          "triggers": ["not sure", "i'm not sure", "help"],
+          "aiResponse": {
+            "id": "tutor-m-hint",
+            "text": "No worries — when a term is added (like +5), we subtract that same number from both sides to cancel it. What do you get after subtracting 5 from both sides of 2x + 5 = 15?",
+            "translations": {
+              "es": "No te preocupes — cuando hay un término sumado (como +5), restamos ese número de ambos lados. ¿Qué obtienes al restar 5 de 2x + 5 = 15?",
+              "ar": "لا بأس — عندما يُضاف حد (مثل +5)، نطرحه من الطرفين. ماذا تحصل بعد طرح 5 من 2x + 5 = 15؟",
+              "prs": "نگران نباشید — وقتی عددی جمع شده (مثل +۵)، آن را از هر دو طرف کم می‌کنیم. بعد از کم کردن ۵ چه می‌شود؟",
+              "pt": "Sem problemas — quando um termo é somado (como +5), subtraímos dos dois lados. O que você obtém?",
+              "vi": "Đừng lo — khi có số được cộng (như +5), ta trừ số đó ở hai vế. Sau khi trừ 5 bạn được gì?"
+            },
+            "localizedSuggestedReplies": [
+              { "id": "mh-a", "en": "2x = 10", "es": "2x = 10", "ar": "2x = 10", "prs": "2x = 10", "pt": "2x = 10", "vi": "2x = 10" },
+              { "id": "mh-b", "en": "2x = 20", "es": "2x = 20", "ar": "2x = 20", "prs": "2x = 20", "pt": "2x = 20", "vi": "2x = 20" },
+              { "id": "mh-c", "en": "x = 5", "es": "x = 5", "ar": "x = 5", "prs": "x = 5", "pt": "x = 5", "vi": "x = 5" }
+            ],
+            "sourceTag": "internal",
+            "sourceExcerpt": "Tutor pedagogy: hint without giving final answer.",
+            "lastUpdated": "2026-06-01"
+          }
+        }
+      ]
+    },
+    {
+      "id": "science-photosynthesis",
+      "triggers": ["science", "photosynthesis", "plants", "chlorophyll"],
+      "turns": [
+        {
+          "triggers": ["science", "photosynthesis", "plants"],
+          "aiResponse": {
+            "id": "tutor-s1",
+            "text": "Let's explore photosynthesis. Plants take in light, water, and carbon dioxide. What do you think is the main product they make for energy?",
+            "translations": {
+              "es": "Exploremos la fotosíntesis. Las plantas absorben luz, agua y dióxido de carbono. ¿Cuál crees que es el producto principal que producen para obtener energía?",
+              "ar": "لنستكشف التمثيل الضوئي. النباتات تمتص الضوء والماء وثاني أكسيد الكربون. ما المنتج الرئيسي للطاقة؟",
+              "prs": "بیایید فتوسنتز را بررسی کنیم. نباتات نور، آب و دی‌اکسید کربن می‌گیرند. محصول اصلی انرژی چیست؟",
+              "pt": "Vamos explorar a fotossíntese. As plantas absorvem luz, água e dióxido de carbono. Qual é o principal produto de energia?",
+              "vi": "Hãy tìm hiểu quang hợp. Cây hấp thụ ánh sáng, nước và CO₂. Sản phẩm chính tạo năng lượng là gì?"
+            },
+            "localizedSuggestedReplies": [
+              { "id": "s1-a", "en": "Glucose (sugar)", "es": "Glucosa (azúcar)", "ar": "الجلوكوز (سكر)", "prs": "گلوکز (قند)", "pt": "Glicose (açúcar)", "vi": "Glucose (đường)" },
+              { "id": "s1-b", "en": "Oxygen only", "es": "Solo oxígeno", "ar": "الأكسجين فقط", "prs": "فقط اکسیژن", "pt": "Apenas oxigênio", "vi": "Chỉ oxy" },
+              { "id": "s1-c", "en": "Nitrogen", "es": "Nitrógeno", "ar": "النيتروجين", "prs": "نیتروژن", "pt": "Nitrogênio", "vi": "Nitơ" }
+            ],
+            "sourceTag": "internal",
+            "sourceExcerpt": "Science tutor: guided question on photosynthesis.",
+            "lastUpdated": "2026-06-01"
+          }
+        },
+        {
+          "triggers": ["glucose", "sugar"],
+          "aiResponse": {
+            "id": "tutor-s2",
+            "text": "Exactly — glucose is the energy-rich sugar they produce, and oxygen is released as a byproduct. You've got the core idea. Want to try Math or ELA next?",
+            "translations": {
+              "es": "Exacto — la glucosa es el azúcar rico en energía que producen, y el oxígeno se libera como subproducto. ¡Tienes la idea central! ¿Quieres probar Matemáticas o ELA?",
+              "ar": "بالضبط — الجلوكوز هو السكر الغني بالطاقة، ويُطلق الأكسجين كمنتج ثانوي. لقد فهمت الفكرة الأساسية!",
+              "prs": "درست — گلوکز قند پرانرژی است و اکسیژن به عنوان محصول جانبی آزاد می‌شود. ایده اصلی را فهمیدید!",
+              "pt": "Exatamente — a glicose é o açúcar rico em energia, e o oxigênio é liberado como subproduto. Você entendeu a ideia central!",
+              "vi": "Chính xác — glucose là đường giàu năng lượng, oxy được giải phóng như sản phẩm phụ. Bạn đã nắm ý chính!"
+            },
+            "localizedSuggestedReplies": [
+              { "id": "s2-a", "en": "Try Math", "es": "Probar Matemáticas", "ar": "جرّب الرياضيات", "prs": "ریاضی را امتحان کنید", "pt": "Experimentar Matemática", "vi": "Thử Toán" },
+              { "id": "s2-b", "en": "Try ELA", "es": "Probar ELA", "ar": "جرّب اللغة الإنجليزية", "prs": "ELA را امتحان کنید", "pt": "Experimentar ELA", "vi": "Thử ELA" }
+            ],
+            "sourceTag": "internal",
+            "sourceExcerpt": "Science tutor: confirm student-led conclusion.",
+            "lastUpdated": "2026-06-01"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ela-theme",
+      "triggers": ["ela", "theme", "essay", "literature", "english"],
+      "turns": [
+        {
+          "triggers": ["ela", "theme", "essay", "english"],
+          "aiResponse": {
+            "id": "tutor-e1",
+            "text": "When you're finding theme in a story, it helps to ask: what lesson does the main character learn? What's one change you noticed in the character from beginning to end?",
+            "translations": {
+              "es": "Al encontrar el tema en una historia, ayuda preguntar: ¿qué lección aprende el personaje principal? ¿Qué cambio notaste del principio al final?",
+              "ar": "عند إيجاد الموضوع في قصة، اسأل: ما الدرس الذي يتعلمه البطل؟ ما التغيير الذي لاحظته؟",
+              "prs": "برای یافتن موضوع داستان بپرسید: شخصیت اصلی چه درسی می‌گیرد؟ چه تغییری دیدید؟",
+              "pt": "Ao encontrar o tema de uma história, pergunte: qual lição o personagem principal aprende? Que mudança você notou?",
+              "vi": "Khi tìm chủ đề, hãy hỏi: nhân vật chính học được bài học gì? Bạn thấy thay đổi gì từ đầu đến cuối?"
+            },
+            "localizedSuggestedReplies": [
+              { "id": "e1-a", "en": "They learned to trust others", "es": "Aprendieron a confiar en otros", "ar": "تعلموا الثقة بالآخرين", "prs": "یاد گرفتند به دیگران اعتماد کنند", "pt": "Aprenderam a confiar nos outros", "vi": "Học cách tin tưởng người khác" },
+              { "id": "e1-b", "en": "The setting changed", "es": "El escenario cambió", "ar": "تغير المكان", "prs": "صحنه تغییر کرد", "pt": "O cenário mudou", "vi": "Bối cảnh thay đổi" },
+              { "id": "e1-c", "en": "I'm stuck on evidence", "es": "No sé qué evidencia usar", "ar": "أنا عالق في الأدلة", "prs": "در مدرک گیر کرده‌ام", "pt": "Estou preso nas evidências", "vi": "Tôi bí bằng chứng" }
+            ],
+            "sourceTag": "internal",
+            "sourceExcerpt": "ELA tutor: Socratic approach to theme.",
+            "lastUpdated": "2026-06-01"
+          }
+        },
+        {
+          "triggers": ["trust", "learned", "stuck", "evidence"],
+          "aiResponse": {
+            "id": "tutor-e2",
+            "text": "Strong start. Now pick one scene that shows that change — a quote or action — and explain how it connects to the lesson. That's your theme paragraph. Want help outlining the next sentence?",
+            "translations": {
+              "es": "Buen comienzo. Ahora elige una escena que muestre ese cambio — una cita o acción — y explica cómo se conecta con la lección. ¿Quieres ayuda para el siguiente párrafo?",
+              "ar": "بداية قوية. اختر مشهدًا يظهر هذا التغيير — اقتباسًا أو فعلًا — واشرح علاقته بالدرس.",
+              "prs": "شروع خوبی بود. یک صحنه که آن تغییر را نشان می‌دهد انتخاب کنید و توضیح دهید.",
+              "pt": "Bom começo. Escolha uma cena que mostre essa mudança e explique como se conecta à lição.",
+              "vi": "Khởi đầu tốt. Chọn một cảnh thể hiện sự thay đổi và giải thích mối liên hệ với bài học."
+            },
+            "localizedSuggestedReplies": [
+              { "id": "e2-a", "en": "Try Math", "es": "Probar Matemáticas", "ar": "جرّب الرياضيات", "prs": "ریاضی را امتحان کنید", "pt": "Experimentar Matemática", "vi": "Thử Toán" },
+              { "id": "e2-b", "en": "Try Science", "es": "Probar Ciencias", "ar": "جرّب العلوم", "prs": "ساینس را امتحان کنید", "pt": "Experimentar Ciências", "vi": "Thử Khoa học" },
+              { "id": "e2-c", "en": "Yes, outline help", "es": "Sí, ayuda con el esquema", "ar": "نعم، ساعدني في المخطط", "prs": "بله، کمک در طرح کلی", "pt": "Sim, ajuda com o esboço", "vi": "Có, giúp phác thảo" }
+            ],
+            "sourceTag": "internal",
+            "sourceExcerpt": "ELA tutor: scaffold evidence without writing the essay.",
+            "lastUpdated": "2026-06-01"
+          }
+        }
+      ]
+    }
+  ]
+}

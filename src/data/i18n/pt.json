@@ -1,0 +1,19 @@
+{
+  "appName": "Protótipo GAI HCPS",
+  "switchRole": "Trocar função",
+  "home": "Início",
+  "analytics": "Análise e auditoria",
+  "responsibleAI": "IA responsável",
+  "send": "Enviar",
+  "language": "Idioma",
+  "aiDisclosure": "Você está conversando com um assistente de IA, não com um funcionário da HCPS.",
+  "chatPlaceholder": "Digite uma mensagem…",
+  "tutorPlaceholder": "Faça uma pergunta sobre a lição…",
+  "leaderPlaceholder": "Pergunte sobre dados da divisão…",
+  "escalationTitle": "Gostaria de falar com alguém?",
+  "escalationBody": "Podemos conectá-lo com a equipe da HCPS.",
+  "escalationSend": "Enviar",
+  "escalationContinue": "Continuar conversando",
+  "escalationToast": "Enviado ao suporte da HCPS. Um membro da equipe responderá em 1 dia útil.",
+  "contactSchool": "Entre em contato com sua escola"
+}

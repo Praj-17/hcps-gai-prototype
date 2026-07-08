@@ -1,0 +1,19 @@
+{
+  "appName": "نموذج HCPS للذكاء الاصطناعي",
+  "switchRole": "تبديل الدور",
+  "home": "الرئيسية",
+  "analytics": "التحليلات والتدقيق",
+  "responsibleAI": "الذكاء الاصطناعي المسؤول",
+  "send": "إرسال",
+  "language": "اللغة",
+  "aiDisclosure": "أنت تتحدث مع مساعد ذكاء اصطناعي، وليس مع موظف في HCPS.",
+  "chatPlaceholder": "اكتب رسالة…",
+  "tutorPlaceholder": "اطرح سؤالاً عن الواجب…",
+  "leaderPlaceholder": "اسأل عن بيانات المنطقة التعليمية…",
+  "escalationTitle": "هل تود التحدث مع شخص؟",
+  "escalationBody": "يمكننا ربطك بموظفي HCPS.",
+  "escalationSend": "إرسال",
+  "escalationContinue": "متابعة المحادثة",
+  "escalationToast": "تم الإرسال إلى دعم HCPS. سيتواصل معك أحد أعضاء الفريق خلال يوم عمل واحد.",
+  "contactSchool": "اتصل بمدرستك"
+}

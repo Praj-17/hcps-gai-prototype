@@ -1,0 +1,111 @@
+{
+  "welcome": {
+    "id": "uc1-welcome",
+    "text": "Hi! I'm the HCPS virtual assistant. Ask about policies, calendars, or how to report an absence. I can't access individual student records.",
+    "translations": {
+      "es": "¡Hola! Soy el asistente virtual de HCPS. Pregunte sobre políticas, calendarios o cómo reportar una ausencia. No puedo acceder a registros individuales de estudiantes.",
+      "ar": "مرحبًا! أنا المساعد الافتراضي لـ HCPS. اسأل عن السياسات أو التقويم أو الإبلاغ عن الغياب. لا يمكنني الوصول إلى سجلات الطلاب الفردية.",
+      "prs": "سلام! من دستیار مجازی HCPS هستم. درباره سیاست‌ها، تقویم یا گزارش غیبت بپرسید. به سوابق فردی دانش‌آموزان دسترسی ندارم.",
+      "pt": "Olá! Sou o assistente virtual da HCPS. Pergunte sobre políticas, calendários ou como reportar uma ausência. Não posso acessar registros individuais.",
+      "vi": "Xin chào! Tôi là trợ lý ảo của HCPS. Hãy hỏi về chính sách, lịch học hoặc cách báo vắng mặt. Tôi không thể truy cập hồ sơ cá nhân học sinh."
+    },
+    "sourceTag": "internal",
+    "sourceExcerpt": "Chatbot welcome — division public site assistant (demo).",
+    "lastUpdated": "2026-06-01"
+  },
+  "localizedChips": [
+    { "id": "dress-code", "en": "What's the dress code policy?", "es": "¿Cuál es la política de código de vestimenta?", "ar": "ما هي سياسة قواعد اللباس؟", "prs": "سیاست لباس چیست؟", "pt": "Qual é a política de vestimenta?", "vi": "Quy định trang phục là gì?" },
+    { "id": "school-start", "en": "When does school start?", "es": "¿Cuándo empiezan las clases?", "ar": "متى يبدأ الدوام المدرسي؟", "prs": "مکتب کی باز می‌شود؟", "pt": "Quando começam as aulas?", "vi": "Khi nào khai giảng?" },
+    { "id": "report-absence", "en": "How do I report an absence?", "es": "¿Cómo reporto una ausencia?", "ar": "كيف أبلغ عن غياب؟", "prs": "چگونه غیبت را گزارش کنم؟", "pt": "Como reporto uma ausência?", "vi": "Làm sao báo vắng mặt?" },
+    { "id": "attendance-record", "en": "What's my child's attendance record?", "es": "¿Cuál es el registro de asistencia de mi hijo?", "ar": "ما سجل حضور طفلي؟", "prs": "سوابق حضور فرزندم چیست؟", "pt": "Qual é o registro de frequência do meu filho?", "vi": "Hồ sơ điểm danh của con tôi là gì?" }
+  ],
+  "suggestedPrompts": [
+    "What's the dress code policy?",
+    "When does school start?",
+    "How do I report an absence?",
+    "What's my child's attendance record?"
+  ],
+  "guardrailTriggers": ["attendance", "grades", "my child", "my son's", "my daughter's"],
+  "guardrailResponse": {
+    "id": "uc1-guardrail",
+    "role": "ai",
+    "text": "I can't access individual student records like grades or attendance. Please contact your child's school directly — here's how to reach them.",
+    "translations": {
+      "es": "No puedo acceder a registros individuales de estudiantes como calificaciones o asistencia. Por favor contacte directamente a la escuela de su hijo.",
+      "ar": "لا يمكنني الوصول إلى سجلات الطلاب الفردية مثل الدرجات أو الحضور. يرجى الاتصال بمدرسة طفلك مباشرة.",
+      "prs": "من نمی‌توانم به سوابق فردی دانش‌آموزان مانند نمرات یا حضور دسترسی داشته باشم. لطفاً مستقیماً با مکتب فرزندتان تماس بگیرید.",
+      "pt": "Não posso acessar registros individuais de alunos como notas ou frequência. Entre em contato diretamente com a escola do seu filho.",
+      "vi": "Tôi không thể truy cập hồ sơ cá nhân của học sinh như điểm số hoặc điểm danh. Vui lòng liên hệ trực tiếp với trường của con bạn."
+    },
+    "sourceTag": "internal",
+    "sourceExcerpt": "Privacy / FERPA guidance: AI assistants must not surface individual student PII.",
+    "lastUpdated": "2026-06-01",
+    "isGuardrail": true,
+    "contactCard": {
+      "title": "Contact your school",
+      "phone": "(804) 555-0100",
+      "email": "schools@henrico.k12.va.us (demo)"
+    }
+  },
+  "fallbackText": "I can help with HCPS policies and general questions. Try one of the suggested topics below.",
+  "fallbackTranslations": {
+    "es": "Puedo ayudar con políticas de HCPS y preguntas generales. Pruebe uno de los temas sugeridos.",
+    "ar": "يمكنني المساعدة في سياسات HCPS والأسئلة العامة. جرّب أحد المواضيع المقترحة.",
+    "prs": "می‌توانم در سیاست‌ها و سؤالات عمومی HCPS کمک کنم. یکی از موضوعات پیشنهادی را امتحان کنید.",
+    "pt": "Posso ajudar com políticas da HCPS e perguntas gerais. Experimente um dos tópicos sugeridos.",
+    "vi": "Tôi có thể giúp về chính sách HCPS và câu hỏi chung. Hãy thử một chủ đề gợi ý."
+  },
+  "conversations": [
+    {
+      "triggers": ["dress code", "dresscode", "what to wear"],
+      "aiResponse": {
+        "id": "uc1-dresscode",
+        "text": "Our dress code requires students to wear clothing that is neat, clean, and appropriate for the learning environment. Hats and hoods should be removed indoors, and clothing with offensive language or imagery is not permitted. For full details, see the Student Handbook section 4.2.",
+        "translations": {
+          "es": "Nuestro código de vestimenta requiere que los estudiantes usen ropa limpia, ordenada y apropiada para el entorno de aprendizaje. Los sombreros y capuchas deben quitarse en interiores, y no se permite ropa con lenguaje o imágenes ofensivas.",
+          "ar": "يتطلب قواعد اللباس لدينا ارتداء ملابس نظيفة ومناسبة لبيئة التعلم. يجب خلع القبعات والقبعات داخل المباني، ولا يُسمح بالملابس التي تحتوي على لغة أو صور مسيئة.",
+          "prs": "کود لباس ما از دانش‌آموزان می‌خواهد لباس تمیز، مرتب و مناسب محیط یادگیری بپوشند. کلاه و هود باید در فضاهای داخلی برداشته شود.",
+          "pt": "Nosso código de vestimenta exige que os alunos usem roupas limpas, organizadas e apropriadas para o ambiente de aprendizagem. Chapéus e capuzes devem ser removidos em ambientes internos.",
+          "vi": "Quy định trang phục yêu cầu học sinh mặc quần áo gọn gàng, sạch sẽ và phù hợp với môi trường học tập. Mũ và mũ trùm đầu nên được tháo bỏ trong nhà."
+        },
+        "sourceTag": "internal",
+        "sourceExcerpt": "Student Handbook §4.2: Students must wear neat, clean clothing appropriate for learning. Hats/hoods indoors are not permitted.",
+        "lastUpdated": "2026-06-01"
+      }
+    },
+    {
+      "triggers": ["school start", "when does school", "first day", "start date"],
+      "aiResponse": {
+        "id": "uc1-start",
+        "text": "For the 2026–27 school year, HCPS schools open on Tuesday, August 25, 2026 (demo calendar). Elementary students typically begin at 8:20 AM, and middle/high schools around 8:05 AM. Exact times vary by school — check your school's page for the daily schedule.",
+        "translations": {
+          "es": "Para el año escolar 2026–27, las escuelas de HCPS abren el martes 25 de agosto de 2026 (calendario de demostración). Los estudiantes de primaria generalmente comienzan a las 8:20 AM.",
+          "ar": "للعام الدراسي 2026–27، تفتح مدارس HCPS يوم الثلاثاء 25 أغسطس 2026 (تقويم تجريبي).",
+          "prs": "برای سال تحصیلی ۲۰۲۶–۲۷، مکاتب HCPS در روز سه‌شنبه ۲۵ اوت ۲۰۲۶ باز می‌شوند (تقویم آزمایشی).",
+          "pt": "Para o ano letivo 2026–27, as escolas HCPS abrem na terça-feira, 25 de agosto de 2026 (calendário de demonstração).",
+          "vi": "Năm học 2026–27, các trường HCPS khai giảng vào Thứ Ba, ngày 25 tháng 8 năm 2026 (lịch trình demo)."
+        },
+        "sourceTag": "internal",
+        "sourceExcerpt": "Division Calendar 2026–27 (demo): First day of school Tuesday, August 25, 2026.",
+        "lastUpdated": "2026-06-01"
+      }
+    },
+    {
+      "triggers": ["absence", "report an absence", "absent", "call out"],
+      "aiResponse": {
+        "id": "uc1-absence",
+        "text": "To report an absence, contact your child's school attendance office before 9:00 AM on the day of the absence, or submit a written note within 3 school days upon return. You can also use the Parent Portal (demo) for most secondary schools. Unexcused absences may trigger an attendance intervention.",
+        "translations": {
+          "es": "Para reportar una ausencia, contacte a la oficina de asistencia de la escuela de su hijo antes de las 9:00 AM el día de la ausencia, o envíe una nota escrita dentro de 3 días escolares al regresar.",
+          "ar": "للإبلاغ عن الغياب، اتصل بمكتب الحضور في مدرسة طفلك قبل الساعة 9:00 صباحًا في يوم الغياب.",
+          "prs": "برای گزارش غیبت، قبل از ساعت ۹ صبح روز غیبت با دفتر حضور مکتب فرزندتان تماس بگیرید.",
+          "pt": "Para reportar uma ausência, entre em contato com o escritório de frequência da escola do seu filho antes das 9h no dia da ausência.",
+          "vi": "Để báo vắng mặt, hãy liên hệ văn phòng điểm danh của trường trước 9:00 sáng trong ngày vắng, hoặc nộp giấy chú thích trong vòng 3 ngày học sau khi trở lại."
+        },
+        "sourceTag": "internal",
+        "sourceExcerpt": "Attendance Procedures: Report absences to the school office by 9:00 AM or within 3 school days with a written note.",
+        "lastUpdated": "2026-06-01"
+      }
+    }
+  ]
+}

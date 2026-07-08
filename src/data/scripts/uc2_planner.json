@@ -1,0 +1,64 @@
+{
+  "outcomes": [
+    {
+      "id": "health-4yr",
+      "strengths": ["Science", "Math"],
+      "path": "4-year college",
+      "careers": ["Health"],
+      "summary": {
+        "title": "Health Sciences Pathway",
+        "courses": ["AP Biology", "Anatomy & Physiology", "Health Science CTE Intro"],
+        "cluster": "Health Science",
+        "nextActions": [
+          "Talk to your counselor about AP Biology for next year",
+          "Explore the CTE Health Sciences pathway fair in the fall"
+        ]
+      }
+    },
+    {
+      "id": "tech-community",
+      "strengths": ["Math", "Technology"],
+      "path": "community college",
+      "careers": ["Tech"],
+      "summary": {
+        "title": "IT & Computing Pathway",
+        "courses": ["Computer Science Foundations", "Cybersecurity I", "Dual-enrollment IT"],
+        "cluster": "Information Technology",
+        "nextActions": [
+          "Ask about dual enrollment at the local community college",
+          "Join the Coding Club or Robotics team"
+        ]
+      }
+    },
+    {
+      "id": "trades",
+      "strengths": ["Shop", "Math"],
+      "path": "trade/technical",
+      "careers": ["Skilled Trades"],
+      "summary": {
+        "title": "Skilled Trades Pathway",
+        "courses": ["CTE Construction", "Welding I", "Workplace Readiness"],
+        "cluster": "Architecture & Construction",
+        "nextActions": [
+          "Visit the career & technical center open house",
+          "Talk to your counselor about apprenticeship options"
+        ]
+      }
+    },
+    {
+      "id": "default",
+      "strengths": [],
+      "path": "undecided",
+      "careers": [],
+      "summary": {
+        "title": "Exploration Plan",
+        "courses": ["Career Investigation", "Elective of interest", "Counselor check-in"],
+        "cluster": "Career Exploration",
+        "nextActions": [
+          "Schedule a meeting with your school counselor",
+          "Try one elective that matches a career you're curious about"
+        ]
+      }
+    }
+  ]
+}

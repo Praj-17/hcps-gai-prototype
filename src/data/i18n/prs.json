@@ -1,0 +1,19 @@
+{
+  "appName": "نمونه اولیه HCPS GAI",
+  "switchRole": "تعویض نقش",
+  "home": "خانه",
+  "analytics": "تحلیل و حسابرسی",
+  "responsibleAI": "هوش مصنوعی مسئولانه",
+  "send": "ارسال",
+  "language": "زبان",
+  "aiDisclosure": "شما با یک دستیار هوش مصنوعی صحبت می‌کنید، نه با کارمند HCPS.",
+  "chatPlaceholder": "پیام بنویسید…",
+  "tutorPlaceholder": "سؤال تکلیف بپرسید…",
+  "leaderPlaceholder": "درباره داده‌های بخش بپرسید…",
+  "escalationTitle": "آیا می‌خواهید با کسی صحبت کنید؟",
+  "escalationBody": "می‌توانیم شما را با کارکنان HCPS وصل کنیم.",
+  "escalationSend": "ارسال",
+  "escalationContinue": "ادامه گفتگو",
+  "escalationToast": "به پشتیبانی HCPS ارسال شد. یکی از اعضای تیم ظرف ۱ روز کاری پیگیری می‌کند.",
+  "contactSchool": "با مکتب خود تماس بگیرید"
+}

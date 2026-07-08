@@ -1,0 +1,69 @@
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-end;
+}
+
+.filter-bar label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-hcps-navy-900);
+}
+
+.filter-bar select {
+  color-scheme: light;
+  color: var(--color-hcps-navy-900);
+  background-color: var(--color-white);
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-weight: 400;
+  min-width: 140px;
+  cursor: pointer;
+}
+
+.filter-bar select option {
+  color: var(--color-hcps-navy-900);
+  background-color: var(--color-white);
+}
+
+.filter-note {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--color-gray-600);
+  font-weight: 400;
+}
+
+.kpi-tile .kpi-label {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--color-gray-600);
+  font-weight: 600;
+}
+
+.kpi-tile .kpi-value {
+  margin: 0.35rem 0 0;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--color-hcps-navy-900);
+}
+
+.kpi-tile .kpi-hint {
+  margin: 0.15rem 0 0;
+  font-size: 0.75rem;
+  color: var(--color-gray-600);
+}

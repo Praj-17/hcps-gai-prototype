@@ -1,0 +1,52 @@
+.esc-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(26, 35, 50, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 950;
+  padding: 1rem;
+}
+
+.esc-modal {
+  width: min(520px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.esc-modal h2 {
+  margin-bottom: 0.35rem;
+}
+
+.esc-composer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.esc-composer label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-hcps-navy-900);
+}
+
+.esc-composer input,
+.esc-composer textarea {
+  font-family: inherit;
+  font-weight: 400;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius-md);
+  background: var(--color-gray-50);
+}
+
+.esc-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}

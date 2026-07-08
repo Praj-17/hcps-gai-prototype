@@ -1,0 +1,145 @@
+{
+  "welcome": {
+    "id": "uc5-welcome",
+    "text": "Ask a question about division data. I can help with root-cause analysis and strategic recommendations (demo).",
+    "translations": {
+      "es": "Haga una pregunta sobre los datos de la división. Puedo ayudar con análisis de causa raíz y recomendaciones estratégicas (demo).",
+      "ar": "اطرح سؤالًا عن بيانات المنطقة التعليمية. يمكنني المساعدة في تحليل السبب الجذري والتوصيات الاستراتيجية (تجريبي).",
+      "prs": "درباره داده‌های بخش سؤال بپرسید. می‌توانم در تحلیل علت اصلی کمک کنم (نمونه).",
+      "pt": "Faça uma pergunta sobre os dados da divisão. Posso ajudar com análise de causa raiz (demo).",
+      "vi": "Đặt câu hỏi về dữ liệu quận. Tôi có thể hỗ trợ phân tích nguyên nhân gốc (demo)."
+    },
+    "sourceTag": "internal",
+    "sourceExcerpt": "Division leader analytics assistant welcome.",
+    "lastUpdated": "2026-06-01"
+  },
+  "fallbackText": "Ask a question about division performance data. Try a suggested prompt to see a full root-cause analysis.",
+  "fallbackTranslations": {
+    "es": "Haga una pregunta sobre el rendimiento de la división. Pruebe una sugerencia para ver un análisis completo.",
+    "ar": "اطرح سؤالًا عن أداء المنطقة التعليمية. جرّب أحد الاقتراحات لرؤية تحليل كامل.",
+    "prs": "درباره عملکرد بخش سؤال بپرسید. یکی از پیشنهادها را امتحان کنید.",
+    "pt": "Pergunte sobre o desempenho da divisão. Experimente uma sugestão.",
+    "vi": "Hỏi về hiệu suất quận. Hãy thử một gợi ý để xem phân tích đầy đủ."
+  },
+  "localizedChips": [
+    { "id": "math-decline", "en": "Why are 8th-grade math scores declining?", "es": "¿Por qué están bajando las calificaciones de matemáticas de 8.º grado?", "ar": "لماذا تتراجع درجات الرياضيات للصف الثامن؟", "prs": "چرا نمرات ریاضی صنف هشتم کاهش یافته؟", "pt": "Por que as notas de matemática do 8º ano estão caindo?", "vi": "Tại sao điểm toán lớp 8 đang giảm?" },
+    { "id": "attendance-gaps", "en": "Where are attendance gaps the largest?", "es": "¿Dónde son mayores las brechas de asistencia?", "ar": "أين أكبر فجوات الحضور؟", "prs": "بزرگ‌ترین شکاف‌های حضور کجاست؟", "pt": "Onde estão as maiores lacunas de frequência?", "vi": "Khoảng cách điểm danh lớn nhất ở đâu?" }
+  ],
+  "conversations": [
+    {
+      "triggers": ["8th-grade", "8th grade", "math scores", "declining", "math score"],
+      "aiResponse": {
+        "id": "uc5-clarify",
+        "text": "I can dig into 8th-grade math performance. Would you like me to focus on a specific school, or division-wide?",
+        "translations": {
+          "es": "Puedo analizar el rendimiento en matemáticas de 8.º grado. ¿Quiere que me enfoque en una escuela específica o en toda la división?",
+          "ar": "يمكنني تحليل أداء الرياضيات للصف الثامن. هل تريد التركيز على مدرسة محددة أم على مستوى المنطقة؟",
+          "prs": "می‌توانم عملکرد ریاضی صنف هشتم را بررسی کنم. روی یک مکتب خاص یا کل بخش تمرکز کنم؟",
+          "pt": "Posso analisar o desempenho em matemática do 8º ano. Focar em uma escola ou em toda a divisão?",
+          "vi": "Tôi có thể phân tích điểm toán lớp 8. Bạn muốn tập trung vào một trường hay toàn quận?"
+        },
+        "localizedSuggestedReplies": [
+          { "id": "c1-a", "en": "Division-wide", "es": "Toda la división", "ar": "على مستوى المنطقة", "prs": "کل بخش", "pt": "Toda a divisão", "vi": "Toàn quận" },
+          { "id": "c1-b", "en": "Focus on one school", "es": "Enfocarse en una escuela", "ar": "التركيز على مدرسة واحدة", "prs": "تمرکز روی یک مکتب", "pt": "Focar em uma escola", "vi": "Tập trung một trường" }
+        ],
+        "sourceTag": "internal",
+        "sourceExcerpt": "Division analytics assistant: clarify scope before synthesizing (demo).",
+        "lastUpdated": "2026-06-01",
+        "isClarifying": true
+      }
+    },
+    {
+      "triggers": ["division-wide", "division wide", "all schools"],
+      "aiResponse": {
+        "id": "uc5-rootcause",
+        "text": "Division-wide, 8th-grade math proficiency has declined about 4 percentage points over the last two grading periods (demo data). The largest drops cluster in schools that also show rising chronic absenteeism and fewer completed adaptive practice modules.",
+        "translations": {
+          "es": "A nivel de división, la competencia en matemáticas de 8.º grado ha bajado unos 4 puntos porcentuales en los últimos dos períodos (datos demo). Las mayores caídas se concentran en escuelas con mayor ausentismo crónico.",
+          "ar": "على مستوى المنطقة، انخفضت كفاءة الرياضيات للصف الثامن بنحو 4 نقاط مئوية (بيانات تجريبية). أكبر الانخفاضات في مدارس ذات غياب مزمن مرتفع.",
+          "prs": "در سطح بخش، مهارت ریاضی صنف هشتم حدود ۴ درصد کاهش یافته (داده نمونه). بیشترین کاهش در مکاتبی با غیبت مزمن بالاست.",
+          "pt": "Em toda a divisão, a proficiência em matemática do 8º ano caiu cerca de 4 pontos percentuais (dados demo).",
+          "vi": "Trên toàn quận, trình độ toán lớp 8 giảm khoảng 4 điểm phần trăm (dữ liệu demo). Các trường có vắng học mạn tính cao giảm nhiều nhất."
+        },
+        "sourceTag": "internal",
+        "sourceExcerpt": "Synthesized from PowerSchool enrollments, local assessments, and VDOE SOL trend mock.",
+        "lastUpdated": "2026-06-01",
+        "isRootCause": true,
+        "narrative": [
+          "Across the division, average 8th-grade math proficiency moved from 72% to 68% over four grading periods (synthetic demo figures).",
+          "Schools with the steepest declines also show a 6-point rise in chronic absenteeism among 8th graders and lower completion of intervention practice sets.",
+          "Recommended focus areas: targeted attendance outreach for middle grades, ensuring intervention blocks are staffed consistently, and reviewing pacing of Algebra readiness units."
+        ],
+        "narrativeTranslations": {
+          "es": [
+            "En toda la división, la competencia promedio en matemáticas de 8.º grado pasó de 72% a 68% en cuatro períodos (cifras demo).",
+            "Las escuelas con mayores caídas también muestran un aumento de 6 puntos en ausentismo crónico entre estudiantes de 8.º grado.",
+            "Áreas recomendadas: alcance de asistencia dirigido, personal de intervención constante y revisión del ritmo de preparación para álgebra."
+          ],
+          "vi": [
+            "Trên toàn quận, trình độ toán lớp 8 trung bình giảm từ 72% xuống 68% qua bốn kỳ (số liệu demo).",
+            "Các trường giảm mạnh nhất cũng ghi nhận tăng 6 điểm vắng học mạn tính ở học sinh lớp 8.",
+            "Khuyến nghị: tiếp cận điểm danh có mục tiêu, đảm bảo nhân sự can thiệp ổn định và xem xét tiến độ chuẩn bị đại số."
+          ]
+        },
+        "factors": [
+          { "label": "Chronic absenteeism (8th grade)", "weight": 34, "translations": { "es": "Ausentismo crónico (8.º grado)", "vi": "Vắng học mạn tính (lớp 8)" } },
+          { "label": "Incomplete intervention practice", "weight": 28, "translations": { "es": "Práctica de intervención incompleta", "vi": "Thực hành can thiệp chưa hoàn thành" } },
+          { "label": "Pacing gap before Algebra readiness", "weight": 22, "translations": { "es": "Brecha de ritmo antes de álgebra", "vi": "Khoảng cách tiến độ trước đại số" } },
+          { "label": "Teacher vacancy days (math)", "weight": 16, "translations": { "es": "Días de vacantes docentes (matemáticas)", "vi": "Ngày thiếu giáo viên (toán)" } }
+        ],
+        "chart": [
+          { "period": "Q1", "score": 72 },
+          { "period": "Q2", "score": 71 },
+          { "period": "Q3", "score": 69 },
+          { "period": "Q4", "score": 68 }
+        ],
+        "sources": [
+          { "id": "powerschool", "label": "PowerSchool", "description": "Mock enrollment, course, and attendance extracts (flat-file style demo)." },
+          { "id": "vdoe", "label": "VDOE SOL Results", "description": "Synthetic SOL trend series for illustration only — not real VDOE data." },
+          { "id": "local", "label": "Local Assessments", "description": "Mock benchmark and adaptive practice completion rates." }
+        ]
+      }
+    },
+    {
+      "triggers": ["one school", "specific school", "focus on one"],
+      "aiResponse": {
+        "id": "uc5-school",
+        "text": "For a school-level cut, pick any middle school on the analysis dashboard after this demo. In this prototype we'll continue with the division-wide root-cause view so you can see the full narrative and contributing factors.",
+        "translations": {
+          "es": "Para un corte a nivel escolar, elija cualquier escuela intermedia en el panel de análisis. En este prototipo continuaremos con la vista de toda la división.",
+          "ar": "للتحليل على مستوى المدرسة، اختر أي مدرسة متوسطة في لوحة التحليل. في هذا النموذج سنواصل بعرض المنطقة بأكملها.",
+          "prs": "برای سطح مکتب، هر مکتب متوسطه را در داشبورد انتخاب کنید. در این نمونه با نمای کل بخش ادامه می‌دهیم.",
+          "pt": "Para análise por escola, escolha qualquer escola no painel. Neste protótipo continuaremos com a visão de toda a divisão.",
+          "vi": "Để phân tích theo trường, chọn trường THCS trên bảng điều khiển. Trong bản demo này chúng ta tiếp tục với toàn quận."
+        },
+        "localizedSuggestedReplies": [
+          { "id": "sch-a", "en": "Division-wide", "es": "Toda la división", "ar": "على مستوى المنطقة", "prs": "کل بخش", "pt": "Toda a divisão", "vi": "Toàn quận" }
+        ],
+        "sourceTag": "internal",
+        "sourceExcerpt": "Demo routes school-specific asks back to division narrative.",
+        "lastUpdated": "2026-06-01"
+      }
+    },
+    {
+      "triggers": ["attendance gaps", "attendance"],
+      "aiResponse": {
+        "id": "uc5-attendance",
+        "text": "The largest attendance gaps (demo) appear in grades 7–9, with chronic absenteeism about 5 points higher at three middle schools. Shall I open a division-wide math performance analysis that correlates attendance with outcomes?",
+        "translations": {
+          "es": "Las mayores brechas de asistencia (demo) aparecen en los grados 7–9, con ausentismo crónico unos 5 puntos más alto en tres escuelas intermedias. ¿Abro un análisis de matemáticas a nivel de división?",
+          "ar": "أكبر فجوات الحضور (تجريبي) في الصفوف 7–9، مع غياب مزمن أعلى بحوالي 5 نقاط في ثلاث مدارس. هل أفتح تحليلًا للرياضيات على مستوى المنطقة؟",
+          "prs": "بزرگ‌ترین شکاف‌های حضور (نمونه) در صنوف ۷–۹ است. تحلیل ریاضی کل بخش را باز کنم؟",
+          "pt": "As maiores lacunas de frequência (demo) aparecem nos anos 7–9. Abro análise de matemática em toda a divisão?",
+          "vi": "Khoảng cách điểm danh lớn nhất (demo) ở lớp 7–9, vắng học mạn tính cao hơn khoảng 5 điểm ở ba trường THCS. Mở phân tích toán toàn quận?"
+        },
+        "localizedSuggestedReplies": [
+          { "id": "att-a", "en": "Yes — division-wide math", "es": "Sí — matemáticas de toda la división", "ar": "نعم — رياضيات المنطقة", "prs": "بله — ریاضی کل بخش", "pt": "Sim — matemática da divisão", "vi": "Có — toán toàn quận" },
+          { "id": "att-b", "en": "Why are 8th-grade math scores declining?", "es": "¿Por qué bajan las calificaciones de matemáticas de 8.º grado?", "ar": "لماذا تتراجع درجات الرياضيات للصف الثامن؟", "prs": "چرا نمرات ریاضی صنف هشتم کاهش یافته؟", "pt": "Por que as notas de matemática do 8º ano estão caindo?", "vi": "Tại sao điểm toán lớp 8 đang giảm?" }
+        ],
+        "sourceTag": "internal",
+        "sourceExcerpt": "Attendance analytics demo query.",
+        "lastUpdated": "2026-06-01"
+      }
+    }
+  ]
+}

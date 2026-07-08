@@ -1,0 +1,19 @@
+{
+  "interventions": {
+    "attendance": [
+      "Schedule a check-in with the student this week",
+      "Refer to the attendance support counselor",
+      "Share resource: Building Consistent Routines guide"
+    ],
+    "grades": [
+      "Schedule a check-in with student",
+      "Refer to peer tutoring program",
+      "Share resource: Study skills guide"
+    ],
+    "default": [
+      "Schedule a check-in with student",
+      "Refer to peer tutoring program",
+      "Share resource: Family engagement tip sheet"
+    ]
+  }
+}

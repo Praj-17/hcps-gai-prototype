@@ -1,0 +1,67 @@
+.leader-shell {
+  padding: 0;
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+}
+
+.leader-messages {
+  padding: 1rem;
+  min-height: 240px;
+  max-height: 360px;
+  overflow-y: auto;
+  background: var(--color-gray-50);
+}
+
+.root-cause {
+  margin-top: 0.5rem;
+}
+
+.root-cause h3 {
+  margin-top: 1.25rem;
+  font-size: 1rem;
+}
+
+.factor-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.factor-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.factor-bar {
+  height: 8px;
+  background: var(--color-gray-100);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.factor-bar > span {
+  display: block;
+  height: 100%;
+  background: var(--color-hcps-navy-700);
+}
+
+.source-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.source-desc {
+  margin-top: 0.75rem;
+  padding: 0.75rem;
+  background: var(--color-gray-50);
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  color: var(--color-gray-600);
+}

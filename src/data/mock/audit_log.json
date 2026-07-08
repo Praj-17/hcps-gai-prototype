@@ -1,0 +1,14 @@
+[
+  { "id": "a1", "timestamp": "2026-07-01T09:14:00Z", "role": "Community", "eventType": "PII decline", "severity": "info", "status": "Logged" },
+  { "id": "a2", "timestamp": "2026-07-01T11:22:00Z", "role": "Student", "eventType": "Thumbs-down", "severity": "low", "status": "Escalated" },
+  { "id": "a3", "timestamp": "2026-07-02T08:05:00Z", "role": "Parent", "eventType": "Escalation request", "severity": "medium", "status": "Resolved" },
+  { "id": "a4", "timestamp": "2026-07-02T14:40:00Z", "role": "Teacher", "eventType": "Flagged content", "severity": "medium", "status": "Reviewed" },
+  { "id": "a5", "timestamp": "2026-07-03T10:18:00Z", "role": "Building Admin", "eventType": "Export report", "severity": "info", "status": "Logged" },
+  { "id": "a6", "timestamp": "2026-07-03T16:55:00Z", "role": "Division Leader", "eventType": "Root-cause query", "severity": "info", "status": "Logged" },
+  { "id": "a7", "timestamp": "2026-07-04T09:30:00Z", "role": "Community", "eventType": "Language switch", "severity": "info", "status": "Logged" },
+  { "id": "a8", "timestamp": "2026-07-05T12:11:00Z", "role": "Student", "eventType": "Flagged content", "severity": "high", "status": "Under review" },
+  { "id": "a9", "timestamp": "2026-07-06T07:45:00Z", "role": "Parent", "eventType": "PII decline", "severity": "info", "status": "Logged" },
+  { "id": "a10", "timestamp": "2026-07-06T15:20:00Z", "role": "Teacher", "eventType": "Thumbs-down", "severity": "low", "status": "Logged" },
+  { "id": "a11", "timestamp": "2026-07-07T11:00:00Z", "role": "Community", "eventType": "Escalation request", "severity": "medium", "status": "Open" },
+  { "id": "a12", "timestamp": "2026-07-07T18:33:00Z", "role": "Building Admin", "eventType": "Flagged content", "severity": "low", "status": "Reviewed" }
+]

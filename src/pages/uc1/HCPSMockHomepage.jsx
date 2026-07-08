@@ -1,0 +1,140 @@
+import { useState, useRef, useEffect, useMemo } from 'react';
+import { MessageCircle, X } from 'lucide-react';
+import PlaceholderSeal from '../../components/global/PlaceholderSeal';
+import AIDisclosureBanner from '../../components/global/AIDisclosureBanner';
+import ChatBubble from '../../components/global/ChatBubble';
+import ChatInput from '../../components/global/ChatInput';
+import TypingIndicator from '../../components/global/TypingIndicator';
+import { useAppState } from '../../context/AppStateContext';
+import { findResponse, getReplyChips, isRtl } from '../../utils/scriptEngine';
+import { uiString } from '../../utils/i18n';
+import { mockLatency } from '../../utils/mockLatency';
+import script from '../../data/scripts/uc1_chatbot.json';
+import './HCPSMockHomepage.css';
+
+const SCREEN_ID = 'uc1';
+
+export default function HCPSMockHomepage() {
+  const { currentLanguage, chatHistory, appendMessage, setScreenHistory } = useAppState();
+  const [open, setOpen] = useState(false);
+  const [typing, setTyping] = useState(false);
+  const messages = chatHistory[SCREEN_ID] || [];
+  const endRef = useRef(null);
+
+  const lastAi = useMemo(
+    () => [...messages].reverse().find((m) => m.role === 'ai'),
+    [messages]
+  );
+
+  const [chips, setChips] = useState(() => getReplyChips(script, null));
+
+  useEffect(() => {
+    endRef.current?.scrollIntoView({ behavior: 'smooth' });
+  }, [messages, typing]);
+
+  useEffect(() => {
+    if (open && messages.length === 0 && script.welcome) {
+      setScreenHistory(SCREEN_ID, [{ ...script.welcome, role: 'ai' }]);
+    }
+  }, [open, messages.length, setScreenHistory]);
+
+  useEffect(() => {
+    setChips(getReplyChips(script, lastAi));
+  }, [currentLanguage, lastAi]);
+
+  const handleSend = async ({ text, translations, chipId }) => {
+    appendMessage(SCREEN_ID, {
+      id: `u-${Date.now()}`,
+      role: 'user',
+      text,
+      translations: translations || {},
+      chipId,
+    });
+    setTyping(true);
+    try {
+      await mockLatency();
+      const response = findResponse(script, text);
+      appendMessage(SCREEN_ID, { ...response, id: response.id || `ai-${Date.now()}` });
+      setChips(getReplyChips(script, response));
+    } finally {
+      setTyping(false);
+    }
+  };
+
+  const transcript = messages.map((m) => `${m.role.toUpperCase()}: ${m.text}`).join('\n');
+
+  return (
+    <div className="mock-home">
+      <section className="hero">
+        <div className="hero-content">
+          <PlaceholderSeal size={64} />
+          <div>
+            <h1 className="page-title" style={{ color: 'white' }}>Henrico County Public Schools</h1>
+            <p style={{ color: 'rgba(255,255,255,0.9)', margin: 0 }}>
+              Journey to 2030 — every student life-ready (prototype homepage)
+            </p>
+          </div>
+        </div>
+        <nav className="hero-nav" aria-label="Site sections">
+          <a href="#about">About</a>
+          <a href="#schools">Schools</a>
+          <a href="#families">Families</a>
+          <a href="#calendar">Calendar</a>
+        </nav>
+      </section>
+
+      <section className="home-cards grid-3">
+        <article className="card">
+          <h3>Families</h3>
+          <p>Enrollment, transportation, and engagement resources.</p>
+        </article>
+        <article className="card">
+          <h3>Students</h3>
+          <p>Academics, athletics, and career pathways.</p>
+        </article>
+        <article className="card">
+          <h3>Ask HCPS</h3>
+          <p>Use the chat button for policy questions — powered by the demo GAI assistant.</p>
+        </article>
+      </section>
+
+      <button
+        type="button"
+        className="chat-launcher"
+        aria-label="Ask HCPS"
+        onClick={() => setOpen(true)}
+      >
+        <MessageCircle size={22} /> Ask HCPS
+      </button>
+
+      {open && (
+        <div className="chat-widget" role="dialog" aria-label="HCPS chatbot" dir={isRtl(currentLanguage) ? 'rtl' : 'ltr'}>
+          <div className="chat-widget-header">
+            <strong>Ask HCPS</strong>
+            <button type="button" className="btn-ghost" aria-label="Close chat" onClick={() => setOpen(false)} style={{ color: 'white' }}>
+              <X size={18} />
+            </button>
+          </div>
+          <AIDisclosureBanner />
+          <div className="chat-messages" aria-live="polite">
+            {messages.map((m) => (
+              <ChatBubble key={m.id} message={m} />
+            ))}
+            {typing && <TypingIndicator />}
+            <div ref={endRef} />
+          </div>
+          <div className="chat-widget-input">
+            <ChatInput
+              onSend={handleSend}
+              suggestedPrompts={chips}
+              disabled={typing}
+              language={currentLanguage}
+              placeholder={uiString('chatPlaceholder', currentLanguage)}
+            />
+          </div>
+          <span hidden data-transcript={transcript} />
+        </div>
+      )}
+    </div>
+  );
+}

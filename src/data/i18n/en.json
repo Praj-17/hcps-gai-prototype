@@ -1,0 +1,19 @@
+{
+  "appName": "HCPS GAI Prototype",
+  "switchRole": "Switch Role",
+  "home": "Home",
+  "analytics": "Analytics & Audit",
+  "responsibleAI": "Responsible AI",
+  "send": "Send",
+  "language": "Language",
+  "aiDisclosure": "You're chatting with an AI assistant, not an HCPS staff member.",
+  "chatPlaceholder": "Type a message…",
+  "tutorPlaceholder": "Ask a homework question…",
+  "leaderPlaceholder": "Ask about division data…",
+  "escalationTitle": "Would you like to speak with someone?",
+  "escalationBody": "We can connect you with HCPS staff.",
+  "escalationSend": "Send",
+  "escalationContinue": "Continue chatting",
+  "escalationToast": "Sent to HCPS support. A team member will follow up within 1 business day.",
+  "contactSchool": "Contact your school"
+}

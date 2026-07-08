@@ -1,0 +1,90 @@
+.mock-home {
+  margin: -1.5rem -1.25rem 0;
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--color-hcps-navy-900), var(--color-hcps-navy-500));
+  color: white;
+  padding: 2.5rem 1.5rem 1.5rem;
+}
+
+.hero-content {
+  max-width: 1200px;
+  margin: 0 auto 1.25rem;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.hero-nav {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.hero-nav a {
+  color: white;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.home-cards {
+  max-width: 1200px;
+  margin: 1.5rem auto;
+  padding: 0 1.25rem 4rem;
+}
+
+.chat-launcher {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 80;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--color-hcps-teal-500);
+  color: white;
+  border: none;
+  border-radius: 999px;
+  padding: 0.85rem 1.25rem;
+  font-weight: 700;
+  box-shadow: 0 8px 24px rgba(0, 122, 135, 0.35);
+}
+
+.chat-widget {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 5rem;
+  width: min(400px, calc(100vw - 2rem));
+  height: min(560px, calc(100vh - 7rem));
+  background: white;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--color-gray-300);
+}
+
+.chat-widget-header {
+  background: var(--color-hcps-navy-900);
+  color: white;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+  background: var(--color-gray-50);
+}
+
+.chat-widget-input {
+  padding: 0.75rem;
+}

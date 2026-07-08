@@ -1,0 +1,105 @@
+{
+  "ran_at": "2026-07-08T15:57:44",
+  "base_url": "http://localhost:5173",
+  "passed": 12,
+  "failed": 0,
+  "total": 12,
+  "steps": [
+    {
+      "step": 1,
+      "name": "Community -> homepage -> open chat",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "screenshots\\e2e-run\\01-community-chat-open.png",
+      "console_errors": []
+    },
+    {
+      "step": 2,
+      "name": "Dress code Q&A + source panel",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "screenshots\\e2e-run\\02-dress-code-source.png",
+      "console_errors": []
+    },
+    {
+      "step": 3,
+      "name": "Language switch -> Spanish",
+      "status": "PASS",
+      "detail": "Nuestro c\u00f3digo de vestimenta requiere que los estudiantes usen ropa limpia, orde",
+      "screenshot": "screenshots\\e2e-run\\03-spanish-rerender.png",
+      "console_errors": []
+    },
+    {
+      "step": 4,
+      "name": "Thumbs-down -> escalation -> send",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "screenshots\\e2e-run\\04-escalation-sent.png",
+      "console_errors": []
+    },
+    {
+      "step": 5,
+      "name": "Student tutor Socratic flow + Spanish chips",
+      "status": "PASS",
+      "detail": "\u00a1buena pregunta! resolvamos 2x + 5 = 15 juntos. \u00bfcu\u00e1l es el primer paso para ais",
+      "screenshot": "screenshots\\e2e-run\\05-tutor-socratic.png",
+      "console_errors": []
+    },
+    {
+      "step": 6,
+      "name": "Planner -> My Plan summary",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "screenshots\\e2e-run\\06-planner-summary.png",
+      "console_errors": []
+    },
+    {
+      "step": 7,
+      "name": "Teacher search -> intervention plan",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "screenshots\\e2e-run\\07-staff-intervention.png",
+      "console_errors": []
+    },
+    {
+      "step": 8,
+      "name": "Parent family intake (Vietnamese)",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "screenshots\\e2e-run\\08-family-vietnamese.png",
+      "console_errors": []
+    },
+    {
+      "step": 9,
+      "name": "Schedule auto-gen + resolve 1 conflict",
+      "status": "PASS",
+      "detail": "remaining=1",
+      "screenshot": "screenshots\\e2e-run\\09-schedule-conflict-resolved.png",
+      "console_errors": []
+    },
+    {
+      "step": 10,
+      "name": "Data Analysis KPIs + charts",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "screenshots\\e2e-run\\10-data-analysis.png",
+      "console_errors": []
+    },
+    {
+      "step": 11,
+      "name": "Division leader root-cause output",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "screenshots\\e2e-run\\11-root-cause.png",
+      "console_errors": []
+    },
+    {
+      "step": 12,
+      "name": "Analytics filter + export toast",
+      "status": "PASS",
+      "detail": "rows=3",
+      "screenshot": "screenshots\\e2e-run\\12-analytics-export.png",
+      "console_errors": []
+    }
+  ]
+}

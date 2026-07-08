@@ -1,0 +1,48 @@
+.lang-selector {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--color-white);
+  font-size: 0.85rem;
+}
+
+/* Light trigger + color-scheme so native option list is readable on dark header */
+.lang-selector select {
+  appearance: auto;
+  color-scheme: light;
+  background: var(--color-white);
+  color: var(--color-hcps-navy-900);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: var(--radius-sm);
+  padding: 0.35rem 1.75rem 0.35rem 0.5rem;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  min-width: 7.5rem;
+}
+
+.lang-selector select:hover {
+  border-color: var(--color-hcps-teal-500);
+}
+
+.lang-selector select:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.lang-selector select option {
+  color: var(--color-hcps-navy-900);
+  background: var(--color-white);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}

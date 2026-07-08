@@ -1,0 +1,9 @@
+.ai-disclosure {
+  background: var(--color-ai-bg);
+  color: var(--color-ai-accent);
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-bottom: 1px solid #c5d8ea;
+  text-align: center;
+}

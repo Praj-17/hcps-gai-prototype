@@ -1,0 +1,29 @@
+.feedback-widget {
+  display: inline-flex;
+  gap: 0.35rem;
+  margin-top: 0.35rem;
+}
+
+.fb-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-gray-300);
+  background: var(--color-white);
+  color: var(--color-gray-600);
+}
+
+.fb-btn.active {
+  background: var(--color-hcps-teal-100);
+  border-color: var(--color-hcps-teal-500);
+  color: var(--color-hcps-navy-900);
+}
+
+.fb-btn.active.down {
+  background: #FEE2E2;
+  border-color: var(--color-danger);
+  color: var(--color-danger);
+}

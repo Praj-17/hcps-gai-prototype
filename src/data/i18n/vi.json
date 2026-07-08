@@ -1,0 +1,19 @@
+{
+  "appName": "Nguyên mẫu GAI HCPS",
+  "switchRole": "Đổi vai trò",
+  "home": "Trang chủ",
+  "analytics": "Phân tích & Kiểm toán",
+  "responsibleAI": "AI có trách nhiệm",
+  "send": "Gửi",
+  "language": "Ngôn ngữ",
+  "aiDisclosure": "Bạn đang trò chuyện với trợ lý AI, không phải nhân viên HCPS.",
+  "chatPlaceholder": "Nhập tin nhắn…",
+  "tutorPlaceholder": "Đặt câu hỏi bài tập…",
+  "leaderPlaceholder": "Hỏi về dữ liệu của quận…",
+  "escalationTitle": "Bạn có muốn nói chuyện với ai đó không?",
+  "escalationBody": "Chúng tôi có thể kết nối bạn với nhân viên HCPS.",
+  "escalationSend": "Gửi",
+  "escalationContinue": "Tiếp tục trò chuyện",
+  "escalationToast": "Đã gửi đến bộ phận hỗ trợ HCPS. Một thành viên sẽ liên hệ trong 1 ngày làm việc.",
+  "contactSchool": "Liên hệ trường của bạn"
+}
