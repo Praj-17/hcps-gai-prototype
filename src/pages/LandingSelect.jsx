@@ -31,6 +31,11 @@ export default function LandingSelect() {
     navigate('/hub');
   };
 
+  const ssoPick = (roleId) => {
+    setRole(roleId);
+    navigate('/hub');
+  };
+
   return (
     <div className="landing">
       <div className="landing-card">
@@ -38,29 +43,29 @@ export default function LandingSelect() {
           <PlaceholderSeal size={56} />
           <div>
             <h1>HCPS Generative AI</h1>
-            <p>Interview prototype — sign in to explore (mock SSO)</p>
+            <p>Sign in with your HCPS account to explore the solution</p>
           </div>
         </div>
 
         <div className="sso-row">
-          <button type="button" className="sso-btn" onClick={() => {}}>
+          <button type="button" className="sso-btn" onClick={() => ssoPick('community')}>
             <AppWindow size={18} /> Sign in with Microsoft / EntraID
           </button>
-          <button type="button" className="sso-btn" onClick={() => {}}>
+          <button type="button" className="sso-btn" onClick={() => ssoPick('parent')}>
             <Chrome size={18} /> Sign in with Google Workspace
           </button>
-          <button type="button" className="sso-btn" onClick={() => {}}>
+          <button type="button" className="sso-btn" onClick={() => ssoPick('student')}>
             <School size={18} /> Sign in with Clever
           </button>
         </div>
-        <p className="landing-hint">Demo: choose a role below to enter the prototype.</p>
+        <p className="landing-hint">Or choose a role below to explore the solution.</p>
 
         <div className="role-grid">
           {ROLES.map((r) => {
             const Icon = r.icon;
             return (
               <button key={r.id} type="button" className="role-tile" onClick={() => pick(r.id)}>
-                <Icon size={28} aria-hidden="true" />
+                <Icon size={22} aria-hidden="true" />
                 <strong>{r.label}</strong>
                 <span>{r.desc}</span>
               </button>

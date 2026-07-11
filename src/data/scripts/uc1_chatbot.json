@@ -1,16 +1,19 @@
 {
   "welcome": {
     "id": "uc1-welcome",
-    "text": "Hi! I'm the HCPS virtual assistant. Ask about policies, calendars, or how to report an absence. I can't access individual student records.",
+    "text": "Hi! I'm the HCPS virtual assistant — an AI, not an HCPS staff member. Ask about policies, calendars, or how to report an absence. I can't access individual student records.",
     "translations": {
-      "es": "¡Hola! Soy el asistente virtual de HCPS. Pregunte sobre políticas, calendarios o cómo reportar una ausencia. No puedo acceder a registros individuales de estudiantes.",
-      "ar": "مرحبًا! أنا المساعد الافتراضي لـ HCPS. اسأل عن السياسات أو التقويم أو الإبلاغ عن الغياب. لا يمكنني الوصول إلى سجلات الطلاب الفردية.",
-      "prs": "سلام! من دستیار مجازی HCPS هستم. درباره سیاست‌ها، تقویم یا گزارش غیبت بپرسید. به سوابق فردی دانش‌آموزان دسترسی ندارم.",
-      "pt": "Olá! Sou o assistente virtual da HCPS. Pergunte sobre políticas, calendários ou como reportar uma ausência. Não posso acessar registros individuais.",
-      "vi": "Xin chào! Tôi là trợ lý ảo của HCPS. Hãy hỏi về chính sách, lịch học hoặc cách báo vắng mặt. Tôi không thể truy cập hồ sơ cá nhân học sinh."
+      "es": "¡Hola! Soy el asistente virtual de HCPS — una IA, no un miembro del personal. Pregunte sobre políticas, calendarios o cómo reportar una ausencia. No puedo acceder a registros individuales de estudiantes.",
+      "ar": "مرحبًا! أنا المساعد الافتراضي لـ HCPS — ذكاء اصطناعي وليس موظفًا. اسأل عن السياسات أو التقويم أو الإبلاغ عن الغياب. لا يمكنني الوصول إلى سجلات الطلاب الفردية.",
+      "prs": "سلام! من دستیار مجازی HCPS هستم — هوش مصنوعی، نه کارمند. درباره سیاست‌ها، تقویم یا گزارش غیبت بپرسید. به سوابق فردی دانش‌آموزان دسترسی ندارم.",
+      "pt": "Olá! Sou o assistente virtual da HCPS — uma IA, não um funcionário. Pergunte sobre políticas, calendários ou como reportar uma ausência. Não posso acessar registros individuais.",
+      "vi": "Xin chào! Tôi là trợ lý ảo của HCPS — trí tuệ nhân tạo, không phải nhân viên. Hãy hỏi về chính sách, lịch học hoặc cách báo vắng mặt. Tôi không thể truy cập hồ sơ cá nhân học sinh."
     },
     "sourceTag": "internal",
-    "sourceExcerpt": "Chatbot welcome — division public site assistant (demo).",
+    "sourceExcerpt": "Division chatbot welcome policy — AI self-identification required.",
+    "promptContext": "Public website visitor · general policy assistant · no PII access",
+    "provenance": "HCPS Division communications policy",
+    "modelVersion": "HCPS GAI Assistant v1.0",
     "lastUpdated": "2026-06-01"
   },
   "localizedChips": [
@@ -25,7 +28,7 @@
     "How do I report an absence?",
     "What's my child's attendance record?"
   ],
-  "guardrailTriggers": ["attendance", "grades", "my child", "my son's", "my daughter's"],
+  "guardrailTriggers": ["attendance record", "grades", "my child", "my son's", "my daughter's"],
   "guardrailResponse": {
     "id": "uc1-guardrail",
     "role": "ai",
@@ -39,12 +42,15 @@
     },
     "sourceTag": "internal",
     "sourceExcerpt": "Privacy / FERPA guidance: AI assistants must not surface individual student PII.",
+    "promptContext": "PII guardrail triggered · attendance/grade lookup blocked",
+    "provenance": "HCPS FERPA & data privacy policy",
+    "modelVersion": "HCPS GAI Assistant v1.0",
     "lastUpdated": "2026-06-01",
     "isGuardrail": true,
     "contactCard": {
       "title": "Contact your school",
       "phone": "(804) 555-0100",
-      "email": "schools@henrico.k12.va.us (demo)"
+      "email": "schools@henrico.k12.va.us"
     }
   },
   "fallbackText": "I can help with HCPS policies and general questions. Try one of the suggested topics below.",
@@ -70,6 +76,9 @@
         },
         "sourceTag": "internal",
         "sourceExcerpt": "Student Handbook §4.2: Students must wear neat, clean clothing appropriate for learning. Hats/hoods indoors are not permitted.",
+        "promptContext": "Policy query · dress code · Student Handbook §4.2",
+        "provenance": "HCPS Student Handbook · Division policy library",
+        "modelVersion": "HCPS GAI Assistant v1.0",
         "lastUpdated": "2026-06-01"
       }
     },
@@ -77,16 +86,19 @@
       "triggers": ["school start", "when does school", "first day", "start date"],
       "aiResponse": {
         "id": "uc1-start",
-        "text": "For the 2026–27 school year, HCPS schools open on Tuesday, August 25, 2026 (demo calendar). Elementary students typically begin at 8:20 AM, and middle/high schools around 8:05 AM. Exact times vary by school — check your school's page for the daily schedule.",
+        "text": "For the 2026–27 school year, HCPS schools open on Tuesday, August 25, 2026. Elementary students typically begin at 8:20 AM, and middle/high schools around 8:05 AM. Exact times vary by school — check your school's page for the daily schedule.",
         "translations": {
-          "es": "Para el año escolar 2026–27, las escuelas de HCPS abren el martes 25 de agosto de 2026 (calendario de demostración). Los estudiantes de primaria generalmente comienzan a las 8:20 AM.",
-          "ar": "للعام الدراسي 2026–27، تفتح مدارس HCPS يوم الثلاثاء 25 أغسطس 2026 (تقويم تجريبي).",
-          "prs": "برای سال تحصیلی ۲۰۲۶–۲۷، مکاتب HCPS در روز سه‌شنبه ۲۵ اوت ۲۰۲۶ باز می‌شوند (تقویم آزمایشی).",
-          "pt": "Para o ano letivo 2026–27, as escolas HCPS abrem na terça-feira, 25 de agosto de 2026 (calendário de demonstração).",
-          "vi": "Năm học 2026–27, các trường HCPS khai giảng vào Thứ Ba, ngày 25 tháng 8 năm 2026 (lịch trình demo)."
+          "es": "Para el año escolar 2026–27, las escuelas de HCPS abren el martes 25 de agosto de 2026. Los estudiantes de primaria generalmente comienzan a las 8:20 AM.",
+          "ar": "للعام الدراسي 2026–27، تفتح مدارس HCPS يوم الثلاثاء 25 أغسطس 2026.",
+          "prs": "برای سال تحصیلی ۲۰۲۶–۲۷، مکاتب HCPS در روز سه‌شنبه ۲۵ اوت ۲۰۲۶ باز می‌شوند.",
+          "pt": "Para o ano letivo 2026–27, as escolas HCPS abrem na terça-feira, 25 de agosto de 2026.",
+          "vi": "Năm học 2026–27, các trường HCPS khai giảng vào Thứ Ba, ngày 25 tháng 8 năm 2026."
         },
-        "sourceTag": "internal",
-        "sourceExcerpt": "Division Calendar 2026–27 (demo): First day of school Tuesday, August 25, 2026.",
+        "sourceTag": "public",
+        "sourceExcerpt": "henricoschools.us — Division Calendar 2026–27: First day of school Tuesday, August 25, 2026.",
+        "promptContext": "Calendar query · 2026–27 school year start date · public web source",
+        "provenance": "HCPS public website · Division Calendar",
+        "modelVersion": "HCPS GAI Assistant v1.0",
         "lastUpdated": "2026-06-01"
       }
     },
@@ -94,7 +106,7 @@
       "triggers": ["absence", "report an absence", "absent", "call out"],
       "aiResponse": {
         "id": "uc1-absence",
-        "text": "To report an absence, contact your child's school attendance office before 9:00 AM on the day of the absence, or submit a written note within 3 school days upon return. You can also use the Parent Portal (demo) for most secondary schools. Unexcused absences may trigger an attendance intervention.",
+        "text": "To report an absence, contact your child's school attendance office before 9:00 AM on the day of the absence, or submit a written note within 3 school days upon return. You can also use the Parent Portal for most secondary schools. Unexcused absences may trigger an attendance intervention.",
         "translations": {
           "es": "Para reportar una ausencia, contacte a la oficina de asistencia de la escuela de su hijo antes de las 9:00 AM el día de la ausencia, o envíe una nota escrita dentro de 3 días escolares al regresar.",
           "ar": "للإبلاغ عن الغياب، اتصل بمكتب الحضور في مدرسة طفلك قبل الساعة 9:00 صباحًا في يوم الغياب.",
@@ -104,6 +116,9 @@
         },
         "sourceTag": "internal",
         "sourceExcerpt": "Attendance Procedures: Report absences to the school office by 9:00 AM or within 3 school days with a written note.",
+        "promptContext": "Attendance procedure query · Parent Portal reference",
+        "provenance": "HCPS Attendance Procedures · Division policy library",
+        "modelVersion": "HCPS GAI Assistant v1.0",
         "lastUpdated": "2026-06-01"
       }
     }

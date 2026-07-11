@@ -10,7 +10,10 @@
       "vi": "Xin chào! Tôi là huấn luyện viên học tập của bạn. Hãy đặt câu hỏi bài tập và tôi sẽ hướng dẫn từng bước — tôi sẽ không đưa đáp án trực tiếp. Hãy thử Toán, Khoa học hoặc ELA."
     },
     "sourceTag": "internal",
-    "sourceExcerpt": "Tutor welcome — Socratic mode (demo).",
+    "sourceExcerpt": "Tutor welcome — Socratic mode enabled.",
+    "promptContext": "Student homework session · Socratic tutoring · no direct answers",
+    "provenance": "HCPS tutoring pedagogy guidelines",
+    "modelVersion": "HCPS GAI Assistant v1.0",
     "lastUpdated": "2026-06-01"
   },
   "fallbackText": "Let's work through this together. Pick a subject above, or ask a homework question and I'll guide you step by step — I won't just give the answer.",
@@ -31,6 +34,16 @@
     {
       "id": "math-linear",
       "triggers": ["math", "equation", "solve", "linear", "2x", "isolate"],
+      "wrongStepResponse": {
+        "id": "tutor-wrong-step",
+        "text": "Let's take this one step at a time. Use the suggested reply chips — what would you try first to isolate x?",
+        "sourceTag": "internal",
+        "sourceExcerpt": "Socratic tutor: redirect off-sequence response.",
+        "promptContext": "Linear equation tutoring · step-sequence guard",
+        "provenance": "HCPS tutoring pedagogy guidelines",
+        "modelVersion": "HCPS GAI Assistant v1.0",
+        "lastUpdated": "2026-06-01"
+      },
       "turns": [
         {
           "triggers": ["math", "equation", "solve", "2x + 5 = 15", "linear"],
@@ -50,7 +63,27 @@
               { "id": "m1-c", "en": "I'm not sure", "es": "No estoy seguro", "ar": "لست متأكدًا", "prs": "مطمئن نیستم", "pt": "Não tenho certeza", "vi": "Tôi không chắc" }
             ],
             "sourceTag": "internal",
-            "sourceExcerpt": "Tutor pedagogy: Socratic scaffolding for linear equations (demo).",
+            "sourceExcerpt": "Tutor pedagogy: Socratic scaffolding for linear equations.",
+            "promptContext": "Math tutoring · linear equations · step 1 of 3",
+            "provenance": "HCPS tutoring pedagogy guidelines",
+            "modelVersion": "HCPS GAI Assistant v1.0",
+            "lastUpdated": "2026-06-01"
+          }
+        },
+        {
+          "isCorrection": true,
+          "triggers": ["divide by 2 first", "divide both sides by 2 first"],
+          "aiResponse": {
+            "id": "tutor-m1c",
+            "text": "Good instinct to isolate x, but we need to undo the +5 first. What happens if we subtract 5 from both sides of 2x + 5 = 15?",
+            "localizedSuggestedReplies": [
+              { "id": "m1c-a", "en": "Subtract 5 from both sides", "es": "Restar 5 de ambos lados", "ar": "اطرح 5 من الطرفين", "prs": "۵ را از هر دو طرف کم کنید", "pt": "Subtrair 5 dos dois lados", "vi": "Trừ 5 hai vế" }
+            ],
+            "sourceTag": "internal",
+            "sourceExcerpt": "Socratic correction: undo addition before division.",
+            "promptContext": "Math tutoring · wrong-order correction",
+            "provenance": "HCPS tutoring pedagogy guidelines",
+            "modelVersion": "HCPS GAI Assistant v1.0",
             "lastUpdated": "2026-06-01"
           }
         },

@@ -212,7 +212,7 @@ def run():
             assert modal.get_by_text(re.compile(r"speak with someone", re.I)).is_visible()
             # Scope to modal to avoid chat form Send button
             modal.get_by_role("button", name="Send", exact=True).click()
-            page.locator(".toast").filter(has_text=re.compile(r"Sent to HCPS support", re.I)).wait_for(timeout=4000)
+            page.locator(".toast").filter(has_text=re.compile(r"helpdesk@henrico|Sent to HCPS", re.I)).wait_for(timeout=4000)
             page.locator(".esc-overlay").wait_for(state="hidden", timeout=3000)
             # Close chat widget so it doesn't interfere with later navigation
             close_chat = page.get_by_role("button", name="Close chat")
@@ -294,7 +294,8 @@ def run():
             page.get_by_text(re.compile(r"Early-warning", re.I)).wait_for()
             page.get_by_role("button", name=re.compile(r"Generate Suggested Intervention", re.I)).click()
             page.locator("h3").filter(has_text=re.compile(r"Suggested intervention plan", re.I)).wait_for()
-            assert page.locator(".card ul li").count() >= 2
+            assert page.locator(".intervention-list li").count() >= 2
+            assert page.locator(".intervention-citation").count() >= 1
             path = shot(page, "07-staff-intervention")
             record(7, "Teacher search -> intervention plan", True, screenshot=path, errs=console_errors)
         except Exception as e:
@@ -387,23 +388,71 @@ def run():
         try:
             console_errors = []
             dismiss_overlays(page)
-            page.get_by_role("link", name="Analytics").click()
+            page.get_by_role("link", name="Analytics").first.click()
             page.wait_for_url(re.compile(r"/analytics"))
             page.get_by_text("Analytics & Audit").wait_for()
-            page.locator(".filter-bar select").nth(1).select_option(label="Community")
+            page.locator(".filter-bar select").nth(1).select_option(label="Community Member")
             page.wait_for_timeout(250)
             rows_after = page.locator(".data-table tbody tr").count()
             assert rows_after >= 1, "filtered table empty unexpectedly"
             page.get_by_role("button", name=re.compile(r"^Export$", re.I)).click()
             page.get_by_role("button", name="CSV").click()
             page.locator(".toast").filter(
-                has_text=re.compile(r"CSV downloaded|Report exported", re.I)
-            ).wait_for(timeout=4000)
+                has_text=re.compile(r"CSV", re.I)
+            ).wait_for(timeout=8000)
             path = shot(page, "12-analytics-export")
             record(12, "Analytics filter + export toast", True, detail=f"rows={rows_after}", screenshot=path, errs=console_errors)
         except Exception as e:
             path = shot(page, "12-FAIL")
             record(12, "Analytics filter + export toast", False, str(e), path, console_errors)
+
+        # Step 13 — Arabic RTL smoke
+        try:
+            console_errors = []
+            switch_role(page)
+            pick_role(page, "Community Member")
+            page.get_by_role("button", name=re.compile(r"Ask HCPS", re.I)).click()
+            page.get_by_label("Select language").select_option("ar")
+            page.wait_for_timeout(300)
+            widget = page.locator(".chat-widget")
+            assert widget.get_attribute("dir") == "rtl", widget.get_attribute("dir")
+            path = shot(page, "13-arabic-rtl")
+            record(13, "UC1 Arabic RTL layout", True, screenshot=path, errs=console_errors)
+        except Exception as e:
+            path = shot(page, "13-FAIL")
+            record(13, "UC1 Arabic RTL layout", False, str(e), path, console_errors)
+
+        # Step 14 — Review queue triage
+        try:
+            console_errors = []
+            dismiss_overlays(page)
+            switch_role(page)
+            pick_role(page, "Building Administrator")
+            page.get_by_role("link", name="Analytics").first.click()
+            page.get_by_role("tab", name=re.compile(r"Review queue", re.I)).click()
+            page.locator(".review-item").first.wait_for()
+            under_review = page.get_by_role("button", name=re.compile(r"Mark under review", re.I))
+            if under_review.count():
+                under_review.first.click()
+            path = shot(page, "14-review-queue")
+            record(14, "Admin review queue triage", True, screenshot=path, errs=console_errors)
+        except Exception as e:
+            path = shot(page, "14-FAIL")
+            record(14, "Admin review queue triage", False, str(e), path, console_errors)
+
+        # Step 15 — No banned debug strings on landing/admin
+        try:
+            console_errors = []
+            page.goto(BASE + "/", wait_until="networkidle")
+            landing_text = page.locator(".landing").inner_text().lower()
+            banned = ["interview prototype", "mock sso", "ui-only for the demo", "gai-prototype v1.0 (mock)"]
+            found = [b for b in banned if b in landing_text]
+            assert not found, f"banned strings on landing: {found}"
+            path = shot(page, "15-no-debug-strings")
+            record(15, "Landing free of debug/mock strings", True, screenshot=path, errs=console_errors)
+        except Exception as e:
+            path = shot(page, "15-FAIL")
+            record(15, "Landing free of debug/mock strings", False, str(e), path, console_errors)
 
         browser.close()
 

@@ -1,19 +1,19 @@
 {
   "interventions": {
     "attendance": [
-      "Schedule a check-in with the student this week",
-      "Refer to the attendance support counselor",
-      "Share resource: Building Consistent Routines guide"
+      { "action": "Schedule a check-in with the student this week", "citation": "Based on: HCPS MTSS Tier 2 attendance protocol" },
+      { "action": "Refer to the attendance support counselor", "citation": "Based on: HCPS Attendance Intervention Guide" },
+      { "action": "Share resource: Building Consistent Routines guide", "citation": "Based on: Division family engagement best practices" }
     ],
     "grades": [
-      "Schedule a check-in with student",
-      "Refer to peer tutoring program",
-      "Share resource: Study skills guide"
+      { "action": "Schedule a check-in with student", "citation": "Based on: HCPS MTSS academic support framework" },
+      { "action": "Refer to peer tutoring program", "citation": "Based on: HCPS research-backed tutoring initiative" },
+      { "action": "Share resource: Study skills guide", "citation": "Based on: Division curriculum & instruction resources" }
     ],
     "default": [
-      "Schedule a check-in with student",
-      "Refer to peer tutoring program",
-      "Share resource: Family engagement tip sheet"
+      { "action": "Schedule a check-in with student", "citation": "Based on: HCPS MTSS framework" },
+      { "action": "Refer to peer tutoring program", "citation": "Based on: HCPS research-backed tutoring initiative" },
+      { "action": "Share resource: Family engagement tip sheet", "citation": "Based on: Division family engagement best practices" }
     ]
   }
 }

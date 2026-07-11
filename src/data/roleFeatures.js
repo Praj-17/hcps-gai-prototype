@@ -19,6 +19,7 @@ export const ROLE_FEATURES = {
       description: 'Public website chatbot for policies, calendars, and general questions.',
       path: '/homepage',
       icon: MessageCircle,
+      useCase: 1,
     },
   ],
   student: [
@@ -28,6 +29,7 @@ export const ROLE_FEATURES = {
       description: 'Socratic homework help — guided step by step, not answer dumps.',
       path: '/tutor',
       icon: GraduationCap,
+      useCase: 2,
     },
     {
       id: 'planner',
@@ -35,6 +37,7 @@ export const ROLE_FEATURES = {
       description: 'Explore strengths, post-high-school paths, and personalized course plans.',
       path: '/planner',
       icon: Map,
+      useCase: 2,
     },
   ],
   parent: [
@@ -44,6 +47,7 @@ export const ROLE_FEATURES = {
       description: 'Guided intake for academic, attendance, and wellness resources.',
       path: '/family/support',
       icon: Users,
+      useCase: 3,
     },
     {
       id: 'chatbot',
@@ -51,15 +55,17 @@ export const ROLE_FEATURES = {
       description: 'Chat with the division assistant about policies and how to get help.',
       path: '/homepage',
       icon: MessageCircle,
+      useCase: 1,
     },
   ],
   teacher: [
     {
       id: 'insights',
       title: 'Student Insights',
-      description: 'Search the demo roster and generate suggested intervention plans.',
+      description: 'Search the student roster and generate suggested intervention plans.',
       path: '/staff/insights',
       icon: School,
+      useCase: 3,
     },
   ],
   buildingAdmin: [
@@ -69,6 +75,7 @@ export const ROLE_FEATURES = {
       description: 'Auto-generate draft schedules and resolve conflicts.',
       path: '/schedule',
       icon: Calendar,
+      useCase: 4,
     },
     {
       id: 'analysis',
@@ -76,6 +83,7 @@ export const ROLE_FEATURES = {
       description: 'Enrollment KPIs and trend charts for your building.',
       path: '/schedule/analysis',
       icon: BarChart3,
+      useCase: 4,
     },
     {
       id: 'analytics',
@@ -83,6 +91,7 @@ export const ROLE_FEATURES = {
       description: 'Usage logs, filters, and export for responsible AI oversight.',
       path: '/analytics',
       icon: Shield,
+      useCase: 4,
     },
   ],
   divisionLeader: [
@@ -92,6 +101,7 @@ export const ROLE_FEATURES = {
       description: 'Ask questions about division data and root-cause analysis.',
       path: '/leader/query',
       icon: Landmark,
+      useCase: 5,
     },
     {
       id: 'analytics',
@@ -99,6 +109,7 @@ export const ROLE_FEATURES = {
       description: 'Usage logs, filters, and export for responsible AI oversight.',
       path: '/analytics',
       icon: Shield,
+      useCase: 4,
     },
   ],
 };

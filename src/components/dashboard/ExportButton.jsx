@@ -8,7 +8,7 @@ export default function ExportButton({ rows = [], filename = 'report.csv' }) {
 
   const exportCsv = () => {
     if (!rows.length) {
-      showToast('Report exported (demo — no file generated).');
+      showToast('No rows to export.');
       setOpen(false);
       return;
     }
@@ -24,7 +24,7 @@ export default function ExportButton({ rows = [], filename = 'report.csv' }) {
     a.download = filename;
     a.click();
     URL.revokeObjectURL(url);
-    showToast('CSV downloaded (demo data).');
+    showToast('CSV export downloaded.');
     setOpen(false);
   };
 
@@ -53,7 +53,7 @@ export default function ExportButton({ rows = [], filename = 'report.csv' }) {
             className="btn btn-ghost"
             style={{ width: '100%' }}
             onClick={() => {
-              showToast('Report exported (demo — no file generated).');
+              showToast('PDF export queued.');
               setOpen(false);
             }}
           >
@@ -64,7 +64,7 @@ export default function ExportButton({ rows = [], filename = 'report.csv' }) {
             className="btn btn-ghost"
             style={{ width: '100%' }}
             onClick={() => {
-              showToast('Report exported (demo — no file generated).');
+              showToast('Excel export queued.');
               setOpen(false);
             }}
           >

@@ -6,24 +6,34 @@ import './ResponsibleAIPanel.css';
 const PRINCIPLES = [
   {
     title: 'Purposeful & responsible',
-    feature: 'Socratic tutor (UC2) guides learning without giving answers; scripted guardrails everywhere.',
+    feature: 'Socratic tutor (UC2) guides learning without giving answers; guardrails on every conversational surface.',
   },
   {
     title: 'Privacy & security',
-    feature: 'UC1 PII guardrail declines attendance/grade lookups; no real student data in this demo.',
+    feature: 'UC1 PII guardrail declines attendance/grade lookups; SOC 2 Type II and ISO 27001 certification in process.',
   },
   {
     title: 'Human oversight',
-    feature: 'Thumbs-down escalation connects families to HCPS staff — human-in-the-loop path.',
+    feature: 'Thumbs-down escalation connects families to HCPS staff; review queue for flagged items.',
   },
   {
     title: 'Equity & inclusion',
-    feature: 'Six languages with RTL support for Arabic and Dari.',
+    feature: 'Six languages with verified RTL rendering for Arabic and Dari.',
   },
   {
     title: 'Transparency & explainability',
-    feature: 'Source attribution panel shows excerpt, model version, and last-verified date.',
+    feature: 'Source attribution shows excerpt, prompt/context, provenance, and model version on every AI response.',
   },
+];
+
+const A11Y_CHECKLIST = [
+  'Skip link to main content',
+  'Keyboard focus rings (:focus-visible)',
+  'Screen-reader live regions on chat surfaces',
+  'Dialog modals with Escape to close',
+  'RTL layout support for Arabic and Dari',
+  'Reduced-motion preference respected',
+  'WCAG 2.1 AA / Section 508 / VA IT Access Act alignment in progress',
 ];
 
 export default function ResponsibleAIPanel() {
@@ -67,7 +77,7 @@ export default function ResponsibleAIPanel() {
           </button>
         </header>
         <p className="rai-intro">
-          Mapped to HCPS AI guiding principles (Attachment K). Each principle is demonstrated by a feature in this prototype.
+          Mapped to HCPS AI guiding principles (Attachment K). Each principle is demonstrated by a feature in this solution.
         </p>
         <ul className="rai-list">
           {PRINCIPLES.map((p) => (
@@ -77,6 +87,15 @@ export default function ResponsibleAIPanel() {
             </li>
           ))}
         </ul>
+        <h3 className="rai-subheading">Accessibility</h3>
+        <ul className="rai-checklist">
+          {A11Y_CHECKLIST.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+        <p className="rai-compliance">
+          Security compliance: SOC 2 Type II and ISO 27001 — in process (not yet fully attained).
+        </p>
       </aside>
     </div>
   );

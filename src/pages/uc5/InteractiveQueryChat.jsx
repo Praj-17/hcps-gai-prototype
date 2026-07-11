@@ -1,6 +1,7 @@
 import { useState, useRef, useEffect, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import AIDisclosureBanner from '../../components/global/AIDisclosureBanner';
+import UseCaseBadge from '../../components/global/UseCaseBadge';
 import ChatBubble from '../../components/global/ChatBubble';
 import ChatInput from '../../components/global/ChatInput';
 import TypingIndicator from '../../components/global/TypingIndicator';
@@ -15,7 +16,15 @@ import './LeaderQuery.css';
 const SCREEN_ID = 'uc5';
 
 export default function InteractiveQueryChat() {
-  const { currentLanguage, chatHistory, appendMessage, setScreenHistory } = useAppState();
+  const {
+    currentLanguage,
+    chatHistory,
+    appendMessage,
+    setScreenHistory,
+    logAuditEvent,
+    ROLE_LABELS,
+    currentRole,
+  } = useAppState();
   const [typing, setTyping] = useState(false);
   const [rootCause, setRootCause] = useState(null);
   const [activeSource, setActiveSource] = useState(null);
@@ -54,23 +63,36 @@ export default function InteractiveQueryChat() {
     setTyping(true);
     try {
       await mockLatency();
-      const response = findResponse(script, text);
-      appendMessage(SCREEN_ID, { ...response, id: `${response.id}-${Date.now()}` });
-      setChips(getReplyChips(script, response));
-      if (response.isRootCause) setRootCause(response);
+      const { message } = findResponse(script, text);
+      appendMessage(SCREEN_ID, { ...message, id: `${message.id}-${Date.now()}` });
+      setChips(getReplyChips(script, message));
+      if (message.isRootCause) {
+        setRootCause(message);
+        logAuditEvent({
+          role: currentRole ? ROLE_LABELS[currentRole] : 'Division Leader',
+          eventType: 'Root-cause query',
+          severity: 'low',
+          status: 'Logged',
+          detail: message.scopeLabel || 'Division-wide root-cause analysis',
+        });
+      }
     } finally {
       setTyping(false);
     }
   };
 
   const narrative = rootCause ? localizeNarrative(rootCause, currentLanguage) : [];
+  const chartTitle = rootCause?.scopeLabel
+    ? `8th-grade math proficiency — ${rootCause.scopeLabel}`
+    : '8th-grade math proficiency';
 
   return (
     <div dir={isRtl(currentLanguage) ? 'rtl' : 'ltr'}>
+      <UseCaseBadge number={5} />
       <div className="feature-page-header">
         <div>
           <h1 className="page-title">Division Decision Support</h1>
-          <p className="page-subtitle">Ask a question about division data.</p>
+          <p className="page-subtitle">Interactive querying and root-cause analysis for division leaders.</p>
         </div>
         <Link to="/hub" className="back-btn">← All features</Link>
       </div>
@@ -96,12 +118,12 @@ export default function InteractiveQueryChat() {
 
       {rootCause && (
         <section className="root-cause card" aria-labelledby="rc-heading">
-          <h2 id="rc-heading">Root-cause analysis</h2>
+          <h2 id="rc-heading">Root-cause analysis{rootCause.scopeLabel ? `: ${rootCause.scopeLabel}` : ''}</h2>
           {narrative.map((p) => (
             <p key={p}>{p}</p>
           ))}
           <TrendChart
-            title="8th-grade math proficiency (demo)"
+            title={chartTitle}
             type="line"
             data={rootCause.chart}
             xKey="period"

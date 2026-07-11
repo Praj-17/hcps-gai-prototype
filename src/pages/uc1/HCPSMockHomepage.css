@@ -78,6 +78,18 @@
   justify-content: space-between;
 }
 
+.chat-close-btn {
+  color: white;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-sm);
+  min-width: 2rem;
+  min-height: 2rem;
+}
+
+.chat-close-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
 .chat-messages {
   flex: 1;
   overflow-y: auto;

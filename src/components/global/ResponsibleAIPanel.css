@@ -64,3 +64,29 @@
   color: var(--color-gray-600);
   font-size: 0.85rem;
 }
+
+.rai-subheading {
+  font-size: 1rem;
+  margin: 1.25rem 0 0.5rem;
+  color: var(--color-hcps-navy-900);
+}
+
+.rai-checklist {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 0.85rem;
+  color: var(--color-gray-600);
+}
+
+.rai-checklist li {
+  margin-bottom: 0.35rem;
+}
+
+.rai-compliance {
+  margin-top: 1rem;
+  font-size: 0.82rem;
+  color: var(--color-gray-600);
+  padding: 0.75rem;
+  background: var(--color-gray-50);
+  border-radius: var(--radius-sm);
+}

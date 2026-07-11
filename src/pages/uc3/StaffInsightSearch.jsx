@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import TrendChart from '../../components/dashboard/TrendChart';
+import UseCaseBadge from '../../components/global/UseCaseBadge';
 import students from '../../data/mock/students.json';
 import interventions from '../../data/scripts/uc3_staff.json';
 import './StaffInsights.css';
@@ -32,6 +33,7 @@ export default function StaffInsightSearch() {
       interventions.interventions[selected.interventionKey] || interventions.interventions.default;
     return (
       <div>
+        <UseCaseBadge number={3} />
         <button type="button" className="btn btn-ghost" onClick={() => { setSelectedId(null); setPlanOpen(false); }}>
           ← Back to search
         </button>
@@ -67,11 +69,14 @@ export default function StaffInsightSearch() {
           </button>
         </div>
         {planOpen && (
-          <div className="card" style={{ marginTop: '1rem', borderLeft: '4px solid var(--color-hcps-teal-500)' }}>
+          <div className="card intervention-plan" style={{ marginTop: '1rem', borderLeft: '4px solid var(--color-hcps-teal-500)' }}>
             <h3>Suggested intervention plan</h3>
-            <ul>
+            <ul className="intervention-list">
               {actions.map((a) => (
-                <li key={a}>{a}</li>
+                <li key={a.action}>
+                  <span>{a.action}</span>
+                  <em className="intervention-citation">{a.citation}</em>
+                </li>
               ))}
             </ul>
           </div>
@@ -82,6 +87,7 @@ export default function StaffInsightSearch() {
 
   return (
     <div>
+      <UseCaseBadge number={3} />
       <div className="feature-page-header">
         <div>
           <h1 className="page-title">Student Academic Insights</h1>

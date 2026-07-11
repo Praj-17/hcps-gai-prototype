@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-label="HCPS GAI architecture">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="320">
+      <stop offset="0%" stop-color="#f8f9fa"/>
+      <stop offset="100%" stop-color="#eaf1f8"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="320" fill="url(#bg)"/>
+  <text x="450" y="28" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#003366">HCPS Generative AI  Not a Rebranded Chatbot</text>
+  <!-- boxes -->
+  <g font-family="Segoe UI, sans-serif" font-size="11" fill="#003366">
+    <rect x="20" y="60" width="110" height="52" rx="6" fill="#fff" stroke="#007A87" stroke-width="2"/>
+    <text x="75" y="82" text-anchor="middle" font-weight="600">Data Ingestion</text>
+    <text x="75" y="98" text-anchor="middle" font-size="9" fill="#5C6570">PowerSchool · Schoology</text>
+
+    <rect x="150" y="60" width="110" height="52" rx="6" fill="#fff" stroke="#007A87" stroke-width="2"/>
+    <text x="205" y="82" text-anchor="middle" font-weight="600">RAG / Knowledge</text>
+    <text x="205" y="98" text-anchor="middle" font-size="9" fill="#5C6570">Division policy library</text>
+
+    <rect x="280" y="60" width="110" height="52" rx="6" fill="#fff" stroke="#007A87" stroke-width="2"/>
+    <text x="335" y="82" text-anchor="middle" font-weight="600">Orchestration</text>
+    <text x="335" y="98" text-anchor="middle" font-size="9" fill="#5C6570">Guardrails · PII · RTL</text>
+
+    <rect x="410" y="60" width="110" height="52" rx="6" fill="#fff" stroke="#007A87" stroke-width="2"/>
+    <text x="465" y="82" text-anchor="middle" font-weight="600">Model Routing</text>
+    <text x="465" y="98" text-anchor="middle" font-size="9" fill="#5C6570">GPT-4 · Gemini · LLaMA</text>
+
+    <rect x="540" y="60" width="110" height="52" rx="6" fill="#fff" stroke="#007A87" stroke-width="2"/>
+    <text x="595" y="82" text-anchor="middle" font-weight="600">Role-Based UI</text>
+    <text x="595" y="98" text-anchor="middle" font-size="9" fill="#5C6570">6 personas · UC1UC5</text>
+
+    <rect x="670" y="60" width="110" height="52" rx="6" fill="#fff" stroke="#007A87" stroke-width="2"/>
+    <text x="725" y="82" text-anchor="middle" font-weight="600">TRiSM Monitor</text>
+    <text x="725" y="98" text-anchor="middle" font-size="9" fill="#5C6570">Audit · Review queue</text>
+
+    <rect x="800" y="60" width="80" height="52" rx="6" fill="#003366" stroke="#003366"/>
+    <text x="840" y="88" text-anchor="middle" font-weight="600" fill="#fff">Users</text>
+  </g>
+  <!-- arrows -->
+  <g stroke="#1A5F9E" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <line x1="130" y1="86" x2="148" y2="86"/>
+    <line x1="260" y1="86" x2="278" y2="86"/>
+    <line x1="390" y1="86" x2="408" y2="86"/>
+    <line x1="520" y1="86" x2="538" y2="86"/>
+    <line x1="650" y1="86" x2="668" y2="86"/>
+    <line x1="780" y1="86" x2="798" y2="86"/>
+  </g>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#1A5F9E"/>
+    </marker>
+  </defs>
+  <!-- use cases row -->
+  <text x="450" y="160" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#003366">Five Mandatory Use Cases (Attachment J)</text>
+  <g font-family="Segoe UI, sans-serif" font-size="10">
+    <rect x="40" y="175" width="150" height="36" rx="4" fill="#E6F4F5" stroke="#007A87"/>
+    <text x="115" y="197" text-anchor="middle" fill="#003366">UC1 Web Chatbot</text>
+    <rect x="210" y="175" width="150" height="36" rx="4" fill="#E6F4F5" stroke="#007A87"/>
+    <text x="285" y="197" text-anchor="middle" fill="#003366">UC2 Tutor & Planner</text>
+    <rect x="380" y="175" width="150" height="36" rx="4" fill="#E6F4F5" stroke="#007A87"/>
+    <text x="455" y="197" text-anchor="middle" fill="#003366">UC3 Student Support</text>
+    <rect x="550" y="175" width="150" height="36" rx="4" fill="#E6F4F5" stroke="#007A87"/>
+    <text x="625" y="197" text-anchor="middle" fill="#003366">UC4 Schedule & Analytics</text>
+    <rect x="720" y="175" width="150" height="36" rx="4" fill="#E6F4F5" stroke="#007A87"/>
+    <text x="795" y="197" text-anchor="middle" fill="#003366">UC5 Division Leaders</text>
+  </g>
+  <text x="450" y="260" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10" fill="#5C6570">Model-agnostic · consumption-only PowerSchool integration · human-in-the-loop review</text>
+</svg>

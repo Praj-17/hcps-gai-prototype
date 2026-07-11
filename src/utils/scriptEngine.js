@@ -1,6 +1,6 @@
 /**
  * Matches user input against suggested prompts and guardrail triggers.
- * Returns a scripted message object or a polite fallback.
+ * Supports multi-turn conversation state for Socratic tutoring flows.
  */
 
 import { normalizeChips } from './i18n';
@@ -20,58 +20,73 @@ function asAiMessage(aiResponse, fallbackId) {
   };
 }
 
-/** Collect all trigger strings including localized chip variants. */
-function allTriggers(script) {
-  const triggers = new Set();
-  const add = (t) => {
-    if (t) triggers.add(normalize(t));
-  };
-
-  (script.guardrailTriggers || []).forEach(add);
-  (script.suggestedPrompts || []).forEach((p) => {
-    if (typeof p === 'string') add(p);
-    else normalizeChips([p]).forEach((c) => {
-      add(c.en);
-      ['es', 'ar', 'prs', 'pt', 'vi'].forEach((lang) => add(c[lang]));
-    });
-  });
-  (script.localizedChips || []).forEach((c) => {
-    normalizeChips([c]).forEach((chip) => {
-      add(chip.en);
-      ['es', 'ar', 'prs', 'pt', 'vi'].forEach((lang) => add(chip[lang]));
-    });
-  });
-
-  (script.conversations || []).forEach((convo) => {
-    (convo.triggers || []).forEach(add);
-    (convo.turns || []).forEach((turn) => {
-      (turn.triggers || []).forEach(add);
-      const replies = turn.aiResponse?.localizedSuggestedReplies || [];
-      normalizeChips(replies).forEach((chip) => {
-        add(chip.en);
-        ['es', 'ar', 'prs', 'pt', 'vi'].forEach((lang) => add(chip[lang]));
-      });
-      (turn.aiResponse?.suggestedReplies || []).forEach(add);
-    });
-    const replies = convo.aiResponse?.localizedSuggestedReplies || [];
-    normalizeChips(replies).forEach((chip) => {
-      add(chip.en);
-      ['es', 'ar', 'prs', 'pt', 'vi'].forEach((lang) => add(chip[lang]));
-    });
-  });
-
-  return triggers;
-}
-
 function inputMatches(input, triggerList) {
-  return triggerList.some((t) => input.includes(normalize(t)));
+  return (triggerList || []).some((t) => input.includes(normalize(t)));
 }
 
-export function findResponse(script, userText) {
+function enrichMessage(msg) {
+  if (!msg) return msg;
+  return {
+    ...msg,
+    modelVersion: msg.modelVersion || 'HCPS GAI Assistant v1.0',
+    promptContext: msg.promptContext || 'Division knowledge base query with role-scoped context',
+    provenance: msg.provenance || 'HCPS curated content library',
+  };
+}
+
+function findMultiTurn(convo, input, state) {
+  const turns = convo.turns || [];
+  if (!turns.length) return null;
+
+  const convoId = convo.id || convo.triggers?.[0];
+
+  if (state?.convoId === convoId && state.turnIndex != null) {
+    const correction = turns.find(
+      (t) => t.isCorrection && inputMatches(input, t.triggers || [])
+    );
+    if (correction) {
+      return {
+        message: enrichMessage(asAiMessage(correction.aiResponse)),
+        newState: { convoId, turnIndex: state.turnIndex },
+      };
+    }
+
+    const nextIdx = state.turnIndex + 1;
+    const nextTurn = turns[nextIdx];
+    if (nextTurn && inputMatches(input, nextTurn.triggers || [])) {
+      return {
+        message: enrichMessage(asAiMessage(nextTurn.aiResponse)),
+        newState: { convoId, turnIndex: nextIdx },
+      };
+    }
+
+    if (convo.wrongStepResponse) {
+      return {
+        message: enrichMessage(asAiMessage(convo.wrongStepResponse)),
+        newState: { convoId, turnIndex: state.turnIndex },
+      };
+    }
+    return null;
+  }
+
+  const entryHit =
+    inputMatches(input, convo.triggers || []) ||
+    inputMatches(input, turns[0]?.triggers || []);
+
+  if (entryHit) {
+    return {
+      message: enrichMessage(asAiMessage(turns[0].aiResponse)),
+      newState: { convoId, turnIndex: 0 },
+    };
+  }
+  return null;
+}
+
+export function findResponse(script, userText, conversationState = null) {
   const input = normalize(userText);
 
   if (script.guardrailTriggers?.some((t) => input.includes(normalize(t)))) {
-    return script.guardrailResponse || {
+    const guardrail = script.guardrailResponse || {
       id: `guardrail-${Date.now()}`,
       role: 'ai',
       text: "I can't access individual student records like grades or attendance. Please contact your child's school directly.",
@@ -81,27 +96,38 @@ export function findResponse(script, userText) {
       translations: {},
       isGuardrail: true,
     };
+    return {
+      message: enrichMessage({ ...guardrail, role: 'ai' }),
+      conversationState: null,
+    };
   }
 
   if (script.conversations) {
+    if (conversationState?.convoId) {
+      const active = script.conversations.find(
+        (c) => (c.id || c.triggers?.[0]) === conversationState.convoId
+      );
+      if (active?.turns?.length) {
+        const hit = findMultiTurn(active, input, conversationState);
+        if (hit) return hit;
+      }
+    }
+
     for (const convo of script.conversations) {
       if (convo.turns?.length) {
-        const step = convo.turns.find((t) => inputMatches(input, t.triggers || []));
-        if (step) {
-          const msg = asAiMessage(step.aiResponse);
-          if (msg) return msg;
-        }
-        const convoHit = inputMatches(input, convo.triggers || []);
-        if (convoHit && convo.turns[0]?.aiResponse) {
-          const msg = asAiMessage(convo.turns[0].aiResponse);
-          if (msg) return msg;
-        }
+        const hit = findMultiTurn(convo, input, conversationState);
+        if (hit) return hit;
         continue;
       }
 
       if (inputMatches(input, convo.triggers || [])) {
         const msg = asAiMessage(convo.aiResponse);
-        if (msg) return msg;
+        if (msg) {
+          return {
+            message: enrichMessage(msg),
+            conversationState: null,
+          };
+        }
       }
     }
   }
@@ -115,11 +141,14 @@ export function findResponse(script, userText) {
     if (langs.some((l) => normalize(chip[l]) === input || input.includes(normalize(chip[l] || '')))) {
       for (const convo of script.conversations || []) {
         if (convo.turns?.length && inputMatches(chip.en, convo.triggers || [])) {
-          const msg = asAiMessage(convo.turns[0].aiResponse);
-          if (msg) return msg;
+          const hit = findMultiTurn(convo, chip.en, conversationState);
+          if (hit) return hit;
         }
         if (inputMatches(chip.en, convo.triggers || []) && convo.aiResponse) {
-          return asAiMessage(convo.aiResponse);
+          return {
+            message: enrichMessage(asAiMessage(convo.aiResponse)),
+            conversationState: null,
+          };
         }
       }
     }
@@ -127,7 +156,7 @@ export function findResponse(script, userText) {
 
   if (script.messages) {
     const prompts = script.suggestedPrompts || [];
-    const suggested = prompts.find((p, idx) => {
+    const suggested = prompts.find((p) => {
       if (typeof p === 'string') {
         return normalize(p) === input || input.includes(normalize(p).slice(0, 20));
       }
@@ -136,35 +165,37 @@ export function findResponse(script, userText) {
     if (suggested) {
       const idx = prompts.indexOf(suggested);
       const msg = script.messages[Math.min(idx, script.messages.length - 1)];
-      if (msg) return { ...msg, role: 'ai' };
+      if (msg) {
+        return {
+          message: enrichMessage({ ...msg, role: 'ai' }),
+          conversationState: null,
+        };
+      }
     }
   }
 
   return {
-    id: `fallback-${Date.now()}`,
-    role: 'ai',
-    text: script.fallbackText
-      || "I can help with HCPS policies and general questions. Try one of the suggested topics below.",
-    translations: script.fallbackTranslations || {},
-    sourceTag: 'internal',
-    sourceExcerpt: 'Demo fallback response — no matching script found.',
-    lastUpdated: '2026-06-01',
-    isFallback: true,
+    message: enrichMessage({
+      id: `fallback-${Date.now()}`,
+      role: 'ai',
+      text: script.fallbackText
+        || "I can help with HCPS policies and general questions. Try one of the suggested topics below.",
+      translations: script.fallbackTranslations || {},
+      sourceTag: 'internal',
+      sourceExcerpt: 'General assistant fallback — no matching knowledge base entry.',
+      promptContext: 'No matching intent — general assistant mode',
+      provenance: 'HCPS public knowledge base',
+      lastUpdated: '2026-06-01',
+      isFallback: true,
+    }),
+    conversationState: conversationState?.convoId ? conversationState : null,
   };
-}
-
-/** @deprecated use localizeMessage from i18n.js */
-export function getLocalizedText(message, language) {
-  if (!message) return '';
-  if (language === 'en' || !message.translations) return message.text;
-  return message.translations[language] || message.text;
 }
 
 export function isRtl(language) {
   return language === 'ar' || language === 'prs';
 }
 
-/** Reply chips for the latest AI message or script defaults. */
 export function getReplyChips(script, lastAiMessage) {
   if (lastAiMessage?.localizedSuggestedReplies?.length) {
     return lastAiMessage.localizedSuggestedReplies;

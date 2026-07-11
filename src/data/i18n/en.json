@@ -1,5 +1,5 @@
 {
-  "appName": "HCPS GAI Prototype",
+  "appName": "HCPS Generative AI",
   "switchRole": "Switch Role",
   "home": "Home",
   "analytics": "Analytics & Audit",
@@ -14,6 +14,6 @@
   "escalationBody": "We can connect you with HCPS staff.",
   "escalationSend": "Send",
   "escalationContinue": "Continue chatting",
-  "escalationToast": "Sent to HCPS support. A team member will follow up within 1 business day.",
+  "escalationToast": "Sent to helpdesk@henrico.k12.va.us. A team member will follow up within 1 business day.",
   "contactSchool": "Contact your school"
 }

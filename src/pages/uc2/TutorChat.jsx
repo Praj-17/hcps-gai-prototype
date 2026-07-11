@@ -1,6 +1,8 @@
 import { useState, useRef, useEffect, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import AIDisclosureBanner from '../../components/global/AIDisclosureBanner';
+import SocraticBanner from '../../components/global/SocraticBanner';
+import UseCaseBadge from '../../components/global/UseCaseBadge';
 import ChatBubble from '../../components/global/ChatBubble';
 import ChatInput from '../../components/global/ChatInput';
 import TypingIndicator from '../../components/global/TypingIndicator';
@@ -14,7 +16,17 @@ import './TutorChat.css';
 const SCREEN_ID = 'uc2-tutor';
 
 export default function TutorChat() {
-  const { currentLanguage, chatHistory, appendMessage, setScreenHistory } = useAppState();
+  const {
+    currentLanguage,
+    chatHistory,
+    conversationState,
+    appendMessage,
+    setScreenHistory,
+    setScreenConversationState,
+    logAuditEvent,
+    ROLE_LABELS,
+    currentRole,
+  } = useAppState();
   const [typing, setTyping] = useState(false);
   const messages = chatHistory[SCREEN_ID] || [];
   const endRef = useRef(null);
@@ -51,9 +63,21 @@ export default function TutorChat() {
     setTyping(true);
     try {
       await mockLatency();
-      const response = findResponse(script, text);
-      appendMessage(SCREEN_ID, { ...response, id: `${response.id}-${Date.now()}` });
-      setExtraChips(getReplyChips(script, response));
+      const { message, conversationState: newState } = findResponse(
+        script,
+        text,
+        conversationState[SCREEN_ID]
+      );
+      setScreenConversationState(SCREEN_ID, newState);
+      appendMessage(SCREEN_ID, { ...message, id: `${message.id}-${Date.now()}` });
+      setExtraChips(getReplyChips(script, message));
+      logAuditEvent({
+        role: currentRole ? ROLE_LABELS[currentRole] : 'Student',
+        eventType: 'Tutor interaction',
+        severity: 'low',
+        status: 'Logged',
+        detail: `Socratic tutor turn: ${chipId || text.slice(0, 40)}`,
+      });
     } finally {
       setTyping(false);
     }
@@ -61,6 +85,7 @@ export default function TutorChat() {
 
   return (
     <div className="tutor-page" dir={isRtl(currentLanguage) ? 'rtl' : 'ltr'}>
+      <UseCaseBadge number={2} />
       <div className="tutor-header-row">
         <div>
           <h1 className="page-title">GAI Tutor</h1>
@@ -71,6 +96,7 @@ export default function TutorChat() {
         </Link>
       </div>
       <div className="tutor-shell card">
+        <SocraticBanner />
         <AIDisclosureBanner />
         <div className="chat-messages tutor-messages" aria-live="polite">
           {messages.map((m) => (

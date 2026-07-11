@@ -1,0 +1,65 @@
+.model-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 30, 60, 0.45);
+  z-index: 1200;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.model-panel {
+  width: min(380px, 100%);
+  height: 100%;
+  margin: 0;
+  border-radius: 0;
+  padding: 1.25rem;
+  overflow-y: auto;
+}
+
+.model-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.model-title-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.model-title-row h2 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.model-intro {
+  font-size: 0.85rem;
+  color: var(--color-gray-600);
+  margin-bottom: 1rem;
+}
+
+.model-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.model-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--color-gray-200);
+  cursor: pointer;
+}
+
+.model-option strong {
+  display: block;
+}
+
+.model-vendor {
+  font-size: 0.78rem;
+  color: var(--color-gray-600);
+}

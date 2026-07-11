@@ -1,6 +1,8 @@
 import { useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AlertTriangle, CheckCircle2, Download, FileSpreadsheet, FileText, Pencil, Upload } from 'lucide-react';
+import UseCaseBadge from '../../components/global/UseCaseBadge';
+import ConnectedSourcesStrip from '../../components/global/ConnectedSourcesStrip';
 import scheduleData from '../../data/mock/schedule.json';
 import { useAppState } from '../../context/AppStateContext';
 import {
@@ -162,6 +164,8 @@ export default function MasterScheduleBuilder() {
 
   return (
     <div>
+      <UseCaseBadge number={4} />
+      <ConnectedSourcesStrip />
       <div className="sched-header">
         <div>
           <h1 className="page-title">Master Schedule Builder</h1>

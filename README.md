@@ -1,6 +1,6 @@
-# HCPS Generative AI — Interview Prototype
+# HCPS Generative AI Solution
 
-Front-end-only React demo for BayInfotech / HCPS RFP #25-2831-4ARA oral interview (July 20, 2026).
+Front-end React demo for BayInfotech / HCPS RFP #25-2831-4ARA oral interview (July 20, 2026).
 
 ## Run locally
 
@@ -12,23 +12,31 @@ npm run dev
 
 Open the URL Vite prints (usually `http://localhost:5173`).
 
+## Demo walkthrough
+
+See **[DEMO_WALKTHROUGH.md](./DEMO_WALKTHROUGH.md)** for the live demo script in Attachment J order (UC1 → UC5).
+
+See **[INTERVIEW_CHECKLIST.md](./INTERVIEW_CHECKLIST.md)** for pricing reconciliation and pre-interview gates.
+
+Architecture one-pager: **[public/hcps-gai-architecture.svg](./public/hcps-gai-architecture.svg)**
+
 ## What's included
 
-- Role switcher (mock SSO) for 6 roles
-- UC1: Website chatbot (policy Q&A, language switch, PII guardrail, escalation)
+- Role switcher with SSO-style sign-in for 6 roles
+- UC1: Website chatbot (multilingual, source attribution, PII guardrail, escalation)
 - UC2: Socratic tutor + academic planner
-- UC3: Staff student insights + family intake wizard
-- UC4: Master schedule auto-generate + conflict drag-and-drop + analysis charts
+- UC3: Staff insights with cited interventions + family intake wizard
+- UC4: Master schedule + data analysis + connected sources strip
 - UC5: Division leader root-cause query
-- G6: Analytics & audit dashboard
-- G7: Responsible AI panel (HCPS Attachment K principles)
+- Analytics & audit dashboard with human review queue
+- Responsible AI panel (Attachment K) + model routing settings
 - Scripted JSON only — no backend, no live LLM, no real student data
 
-## Build
+## Build & test
 
 ```bash
 npm run build
-npm run preview
+npm run test:e2e   # requires dev server on :5173
 ```
 
 ## Spec

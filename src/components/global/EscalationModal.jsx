@@ -20,7 +20,7 @@ export default function EscalationModal({ transcript = '' }) {
 
   if (!escalationOpen) return null;
 
-  const body = transcript || 'Conversation transcript (demo).';
+  const body = transcript || 'Conversation transcript attached.';
 
   return (
     <div className="esc-overlay" role="presentation">

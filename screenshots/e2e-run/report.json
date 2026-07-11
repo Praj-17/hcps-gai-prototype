@@ -1,9 +1,9 @@
 {
-  "ran_at": "2026-07-08T19:49:08",
+  "ran_at": "2026-07-11T22:58:37",
   "base_url": "http://localhost:5173",
-  "passed": 12,
+  "passed": 15,
   "failed": 0,
-  "total": 12,
+  "total": 15,
   "steps": [
     {
       "step": 1,
@@ -97,8 +97,32 @@
       "step": 12,
       "name": "Analytics filter + export toast",
       "status": "PASS",
-      "detail": "rows=3",
+      "detail": "rows=1",
       "screenshot": "screenshots\\e2e-run\\12-analytics-export.png",
+      "console_errors": []
+    },
+    {
+      "step": 13,
+      "name": "UC1 Arabic RTL layout",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "screenshots\\e2e-run\\13-arabic-rtl.png",
+      "console_errors": []
+    },
+    {
+      "step": 14,
+      "name": "Admin review queue triage",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "screenshots\\e2e-run\\14-review-queue.png",
+      "console_errors": []
+    },
+    {
+      "step": 15,
+      "name": "Landing free of debug/mock strings",
+      "status": "PASS",
+      "detail": "",
+      "screenshot": "screenshots\\e2e-run\\15-no-debug-strings.png",
       "console_errors": []
     }
   ]

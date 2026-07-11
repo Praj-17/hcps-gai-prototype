@@ -1,0 +1,38 @@
+.connected-sources {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  background: var(--color-gray-50);
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-md);
+}
+
+.connected-sources-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-gray-600);
+  margin-bottom: 0.5rem;
+}
+
+.connected-sources-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.connected-source-chip {
+  font-size: 0.78rem;
+  padding: 0.2rem 0.55rem;
+  background: white;
+  border: 1px solid var(--color-hcps-navy-200);
+  border-radius: 999px;
+  color: var(--color-hcps-navy-700);
+}
+
+.connected-sources-note {
+  margin: 0.5rem 0 0;
+  font-size: 0.78rem;
+  color: var(--color-gray-600);
+}

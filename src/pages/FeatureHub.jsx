@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { Link, Navigate, useNavigate } from 'react-router-dom';
+import UseCaseBadge from '../components/global/UseCaseBadge';
 import { useAppState } from '../context/AppStateContext';
 import { getFeaturesForRole } from '../data/roleFeatures';
 import './FeatureHub.css';
@@ -24,7 +25,7 @@ export default function FeatureHub() {
     return (
       <div className="feature-hub">
         <h1 className="page-title">No features available</h1>
-        <p className="page-subtitle">Switch role to explore another persona in the demo.</p>
+        <p className="page-subtitle">Switch role to explore another persona.</p>
         <Link to="/" className="btn btn-primary">Switch Role</Link>
       </div>
     );
@@ -44,6 +45,7 @@ export default function FeatureHub() {
           const Icon = feature.icon;
           return (
             <Link key={feature.id} to={feature.path} className="feature-card card">
+              {feature.useCase && <UseCaseBadge number={feature.useCase} compact />}
               <div className="feature-card-icon" aria-hidden="true">
                 <Icon size={28} />
               </div>

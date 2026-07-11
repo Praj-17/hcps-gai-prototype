@@ -1,6 +1,7 @@
 import { useState, useRef, useEffect, useMemo } from 'react';
 import { MessageCircle, X } from 'lucide-react';
 import PlaceholderSeal from '../../components/global/PlaceholderSeal';
+import UseCaseBadge from '../../components/global/UseCaseBadge';
 import AIDisclosureBanner from '../../components/global/AIDisclosureBanner';
 import ChatBubble from '../../components/global/ChatBubble';
 import ChatInput from '../../components/global/ChatInput';
@@ -15,7 +16,15 @@ import './HCPSMockHomepage.css';
 const SCREEN_ID = 'uc1';
 
 export default function HCPSMockHomepage() {
-  const { currentLanguage, chatHistory, appendMessage, setScreenHistory } = useAppState();
+  const {
+    currentLanguage,
+    chatHistory,
+    appendMessage,
+    setScreenHistory,
+    logAuditEvent,
+    ROLE_LABELS,
+    currentRole,
+  } = useAppState();
   const [open, setOpen] = useState(false);
   const [typing, setTyping] = useState(false);
   const messages = chatHistory[SCREEN_ID] || [];
@@ -53,9 +62,18 @@ export default function HCPSMockHomepage() {
     setTyping(true);
     try {
       await mockLatency();
-      const response = findResponse(script, text);
-      appendMessage(SCREEN_ID, { ...response, id: response.id || `ai-${Date.now()}` });
-      setChips(getReplyChips(script, response));
+      const { message } = findResponse(script, text);
+      appendMessage(SCREEN_ID, { ...message, id: message.id || `ai-${Date.now()}` });
+      setChips(getReplyChips(script, message));
+      if (message.isGuardrail) {
+        logAuditEvent({
+          role: currentRole ? ROLE_LABELS[currentRole] : 'Community Member',
+          eventType: 'PII decline',
+          severity: 'medium',
+          status: 'Logged',
+          detail: 'Guardrail blocked PII lookup request',
+        });
+      }
     } finally {
       setTyping(false);
     }
@@ -65,13 +83,14 @@ export default function HCPSMockHomepage() {
 
   return (
     <div className="mock-home">
+      <UseCaseBadge number={1} />
       <section className="hero">
         <div className="hero-content">
           <PlaceholderSeal size={64} />
           <div>
             <h1 className="page-title" style={{ color: 'white' }}>Henrico County Public Schools</h1>
             <p style={{ color: 'rgba(255,255,255,0.9)', margin: 0 }}>
-              Journey to 2030 — every student life-ready (prototype homepage)
+              Journey to 2030 — every student life-ready
             </p>
           </div>
         </div>
@@ -94,7 +113,7 @@ export default function HCPSMockHomepage() {
         </article>
         <article className="card">
           <h3>Ask HCPS</h3>
-          <p>Use the chat button for policy questions — powered by the demo GAI assistant.</p>
+          <p>Use the chat button for policy questions — powered by the HCPS GAI assistant.</p>
         </article>
       </section>
 
@@ -111,7 +130,7 @@ export default function HCPSMockHomepage() {
         <div className="chat-widget" role="dialog" aria-label="HCPS chatbot" dir={isRtl(currentLanguage) ? 'rtl' : 'ltr'}>
           <div className="chat-widget-header">
             <strong>Ask HCPS</strong>
-            <button type="button" className="btn-ghost" aria-label="Close chat" onClick={() => setOpen(false)} style={{ color: 'white' }}>
+            <button type="button" className="btn-ghost chat-close-btn" aria-label="Close chat" onClick={() => setOpen(false)}>
               <X size={18} />
             </button>
           </div>

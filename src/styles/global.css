@@ -315,3 +315,68 @@ img, svg {
   border-top: 3px solid var(--color-ai-accent);
 }
 .kpi-tile.kpi-accent-ai .kpi-value { color: var(--color-ai-accent); }
+
+@media (max-width: 768px) {
+  .app-main {
+    padding: 1rem 0.75rem;
+  }
+
+  .header-inner {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .header-nav {
+    order: 3;
+    width: 100%;
+  }
+
+  .header-btn-label {
+    display: none;
+  }
+
+  .feature-page-header,
+  .admin-header,
+  .sched-header,
+  .analysis-header {
+    flex-direction: column;
+  }
+
+  .chat-widget {
+    right: 0.5rem;
+    left: 0.5rem;
+    width: auto;
+    bottom: 4.5rem;
+    height: min(70vh, 520px);
+  }
+
+  .chat-launcher {
+    right: 1rem;
+    bottom: 1rem;
+  }
+
+  .root-cause {
+    padding: 1rem;
+  }
+
+  .landing-card {
+    padding: 1.25rem;
+  }
+
+  .role-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+[dir="rtl"] .source-panel,
+[dir="rtl"] .feedback-widget {
+  text-align: right;
+}
+
+[dir="rtl"] .chat-bubble-row.user {
+  justify-content: flex-start;
+}
+
+[dir="rtl"] .chat-bubble-row.ai {
+  justify-content: flex-end;
+}

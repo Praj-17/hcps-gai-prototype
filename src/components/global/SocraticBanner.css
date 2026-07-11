@@ -1,0 +1,14 @@
+.socratic-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0.75rem;
+  background: var(--color-hcps-teal-100);
+  border-bottom: 1px solid var(--color-hcps-teal-300);
+  font-size: 0.82rem;
+  color: var(--color-hcps-navy-700);
+}
+
+.socratic-banner strong {
+  font-weight: 600;
+}

@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
+import UseCaseBadge from '../../components/global/UseCaseBadge';
 import { matchPlans } from '../../utils/plannerEngine';
 import './PlannerWizard.css';
 
@@ -39,6 +40,7 @@ export default function PlannerWizard() {
 
   return (
     <div className="planner-page">
+      <UseCaseBadge number={2} />
       <div className="feature-page-header">
         <div>
           <h1 className="page-title">Academic & Career Planner</h1>

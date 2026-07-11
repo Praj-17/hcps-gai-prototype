@@ -1,0 +1,19 @@
+.use-case-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--color-hcps-navy-700);
+  background: var(--color-hcps-teal-100);
+  border: 1px solid var(--color-hcps-teal-300);
+  border-radius: 4px;
+  padding: 0.2rem 0.55rem;
+  margin-bottom: 0.5rem;
+}
+
+.use-case-badge--compact {
+  font-size: 0.65rem;
+  padding: 0.15rem 0.4rem;
+  margin-bottom: 0;
+}

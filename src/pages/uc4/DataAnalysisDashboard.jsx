@@ -3,6 +3,8 @@ import { ArrowLeft } from 'lucide-react';
 import { useMemo } from 'react';
 import KPITile from '../../components/dashboard/KPITile';
 import TrendChart, { CHART_COLORS } from '../../components/dashboard/TrendChart';
+import UseCaseBadge from '../../components/global/UseCaseBadge';
+import ConnectedSourcesStrip from '../../components/global/ConnectedSourcesStrip';
 import scheduleData from '../../data/mock/schedule.json';
 import './DataAnalysis.css';
 
@@ -34,6 +36,8 @@ export default function DataAnalysisDashboard() {
 
   return (
     <div className="analysis-page">
+      <UseCaseBadge number={4} />
+      <ConnectedSourcesStrip />
       <div className="analysis-header">
         <div>
           <h1 className="page-title">Schedule Data Analysis</h1>

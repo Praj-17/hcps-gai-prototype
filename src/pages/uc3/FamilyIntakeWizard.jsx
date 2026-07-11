@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import UseCaseBadge from '../../components/global/UseCaseBadge';
 import { useAppState } from '../../context/AppStateContext';
 import family from '../../data/scripts/uc3_family.json';
 import './FamilySupport.css';
@@ -39,6 +40,7 @@ export default function FamilyIntakeWizard() {
 
   return (
     <div>
+      <UseCaseBadge number={3} />
       <div className="family-lang-hint">
         <div>
           <h1 className="page-title">{t('Family Support', 'title')}</h1>
@@ -50,7 +52,7 @@ export default function FamilyIntakeWizard() {
             className="btn btn-secondary"
             onClick={() => setCurrentLanguage(currentLanguage === 'vi' ? 'en' : 'vi')}
           >
-            {currentLanguage === 'vi' ? 'English' : 'Tiếng Việt (demo)'}
+            {currentLanguage === 'vi' ? 'English' : 'Tiếng Việt'}
           </button>
         </div>
       </div>
