@@ -48,6 +48,8 @@ export default function HCPSMockHomepage() {
     [messages]
   );
 
+  const lastAiMessageId = lastAi?.id;
+
   const [chips, setChips] = useState(() => getReplyChips(script, null));
 
   useEffect(() => {
@@ -158,7 +160,11 @@ export default function HCPSMockHomepage() {
           <AIDisclosureBanner />
           <div className="chat-messages" aria-live="polite">
             {messages.map((m) => (
-              <ChatBubble key={m.id} message={m} />
+              <ChatBubble
+                key={m.id}
+                message={m}
+                isLatestAiMessage={m.role === 'ai' && m.id === lastAiMessageId}
+              />
             ))}
             {typing && <TypingIndicator />}
             <div ref={endRef} />

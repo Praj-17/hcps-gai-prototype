@@ -34,6 +34,7 @@
   color: var(--color-gray-900);
   border: 1px solid #c5d8ea;
   border-bottom-left-radius: 4px;
+  position: relative;
 }
 
 .contact-card {
@@ -87,7 +88,22 @@
   color: var(--color-gray-600);
 }
 
-.copy-response-btn:hover {
+@media (hover: hover) {
+  .copy-response-btn {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s ease;
+  }
+
+  .chat-bubble.ai:hover .copy-response-btn,
+  .chat-bubble.ai:focus-within .copy-response-btn {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+.copy-response-btn:hover,
+.copy-response-btn:focus-visible {
   border-color: var(--color-hcps-navy-500);
   color: var(--color-hcps-navy-700);
 }

@@ -1,4 +1,4 @@
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { ChevronRight } from 'lucide-react';
 import { useAppState } from '../../context/AppStateContext';
 import { getFeaturesForRole } from '../../data/roleFeatures';
@@ -18,11 +18,17 @@ const PATH_LABELS = {
 };
 
 export default function Breadcrumbs() {
-  const { currentRole, ROLE_LABELS } = useAppState();
+  const { currentRole, ROLE_LABELS, clearRole } = useAppState();
   const location = useLocation();
+  const navigate = useNavigate();
   const pathname = location.pathname;
 
   if (!currentRole || pathname === '/') return null;
+
+  const goSwitchRole = () => {
+    clearRole();
+    navigate('/');
+  };
 
   const features = getFeaturesForRole(currentRole);
   const feature = features.find(
@@ -30,7 +36,7 @@ export default function Breadcrumbs() {
   );
 
   const crumbs = [
-    { label: ROLE_LABELS[currentRole], to: '/hub' },
+    { label: ROLE_LABELS[currentRole], switchRole: true },
   ];
 
   if (pathname === '/hub') {
@@ -58,7 +64,11 @@ export default function Breadcrumbs() {
             {idx > 0 && (
               <ChevronRight size={14} className="breadcrumbs-sep" aria-hidden="true" />
             )}
-            {crumb.to ? (
+            {crumb.switchRole ? (
+              <button type="button" className="breadcrumbs-role-btn" onClick={goSwitchRole}>
+                {crumb.label}
+              </button>
+            ) : crumb.to ? (
               <Link to={crumb.to}>{crumb.label}</Link>
             ) : (
               <span aria-current="page">{crumb.label}</span>

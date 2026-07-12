@@ -36,6 +36,8 @@ export default function InteractiveQueryChat() {
     [messages]
   );
 
+  const lastAiMessageId = lastAi?.id;
+
   const [chips, setChips] = useState(() => getReplyChips(script, null));
 
   useEffect(() => {
@@ -100,7 +102,11 @@ export default function InteractiveQueryChat() {
         <AIDisclosureBanner />
         <div className="chat-messages leader-messages" aria-live="polite">
           {messages.map((m) => (
-            <ChatBubble key={m.id} message={m} />
+            <ChatBubble
+              key={m.id}
+              message={m}
+              isLatestAiMessage={m.role === 'ai' && m.id === lastAiMessageId}
+            />
           ))}
           {typing && <TypingIndicator />}
           <div ref={endRef} />

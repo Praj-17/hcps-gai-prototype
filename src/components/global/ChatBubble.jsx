@@ -7,7 +7,7 @@ import { uiString } from '../../utils/i18n';
 import { useAppState } from '../../context/AppStateContext';
 import './ChatBubble.css';
 
-export default function ChatBubble({ message, showDecorations = true }) {
+export default function ChatBubble({ message, showDecorations = true, isLatestAiMessage = false }) {
   const { currentLanguage, showToast } = useAppState();
   const [copied, setCopied] = useState(false);
   const isAi = message.role === 'ai';
@@ -52,10 +52,12 @@ export default function ChatBubble({ message, showDecorations = true }) {
               onClick={handleCopy}
             >
               <Copy size={14} aria-hidden="true" />
-              {copied ? uiString('copied', currentLanguage) : uiString('copyResponse', currentLanguage)}
+              <span className="copy-response-label">
+                {copied ? uiString('copied', currentLanguage) : uiString('copyResponse', currentLanguage)}
+              </span>
             </button>
             <SourceAttributionPanel message={message} />
-            <FeedbackWidget messageId={message.id} />
+            <FeedbackWidget messageId={message.id} showSatisfaction={isLatestAiMessage} />
           </div>
         )}
       </div>

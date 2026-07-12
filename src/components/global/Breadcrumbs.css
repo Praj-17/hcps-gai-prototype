@@ -25,6 +25,22 @@
   font-weight: 500;
 }
 
+.breadcrumbs-role-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: var(--color-hcps-navy-500);
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.breadcrumbs-role-btn:hover {
+  color: var(--color-hcps-navy-700);
+}
+
 .breadcrumbs-item [aria-current='page'] {
   color: var(--color-hcps-navy-900);
   font-weight: 600;

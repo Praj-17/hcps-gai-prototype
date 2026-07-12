@@ -1,14 +1,5 @@
 .analysis-page {
   width: 100%;
-  max-width: none;
-  margin: 0;
-}
-
-/* Stretch past the default .app-main 1200px cap on this page */
-.app-main:has(.analysis-page) {
-  max-width: 1600px;
-  padding-left: 1rem;
-  padding-right: 1rem;
 }
 
 .analysis-header {

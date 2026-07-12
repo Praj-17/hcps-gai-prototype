@@ -9,7 +9,7 @@ const EMOJI_OPTIONS = [
   { id: 'poor', emoji: '😞', labelKey: 'satisfactionPoor' },
 ];
 
-export default function FeedbackWidget({ messageId }) {
+export default function FeedbackWidget({ messageId, showSatisfaction = false }) {
   const {
     feedbackFlags,
     satisfactionFlags,
@@ -50,21 +50,23 @@ export default function FeedbackWidget({ messageId }) {
           <ThumbsDown size={16} />
         </button>
       </div>
-      <div className="satisfaction-row" role="group" aria-label={uiString('satisfactionPrompt', currentLanguage)}>
-        <span className="satisfaction-label">{uiString('satisfactionPrompt', currentLanguage)}</span>
-        {EMOJI_OPTIONS.map((opt) => (
-          <button
-            key={opt.id}
-            type="button"
-            className={`emoji-btn ${satisfaction === opt.id ? 'active' : ''}`}
-            aria-label={uiString(opt.labelKey, currentLanguage)}
-            aria-pressed={satisfaction === opt.id}
-            onClick={() => setSatisfaction(messageId, opt.id, { role: roleLabel })}
-          >
-            {opt.emoji}
-          </button>
-        ))}
-      </div>
+      {showSatisfaction && (
+        <div className="satisfaction-row" role="group" aria-label={uiString('satisfactionPrompt', currentLanguage)}>
+          <span className="satisfaction-label">{uiString('satisfactionPrompt', currentLanguage)}</span>
+          {EMOJI_OPTIONS.map((opt) => (
+            <button
+              key={opt.id}
+              type="button"
+              className={`emoji-btn ${satisfaction === opt.id ? 'active' : ''}`}
+              aria-label={uiString(opt.labelKey, currentLanguage)}
+              aria-pressed={satisfaction === opt.id}
+              onClick={() => setSatisfaction(messageId, opt.id, { role: roleLabel })}
+            >
+              {opt.emoji}
+            </button>
+          ))}
+        </div>
+      )}
     </div>
   );
 }

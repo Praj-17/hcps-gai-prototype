@@ -1,4 +1,4 @@
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Shield, Settings } from 'lucide-react';
 import PlaceholderSeal from './PlaceholderSeal';
 import LanguageSelector from './LanguageSelector';
@@ -8,11 +8,18 @@ import './Header.css';
 const AI_PATHS = ['/homepage', '/tutor', '/planner', '/family/support', '/leader/query', '/staff/insights'];
 
 export default function Header() {
-  const { currentRole, ROLE_LABELS, setResponsibleAIPanelOpen, setModelRoutingOpen } = useAppState();
+  const { currentRole, ROLE_LABELS, setResponsibleAIPanelOpen, setModelRoutingOpen, clearRole } =
+    useAppState();
   const location = useLocation();
+  const navigate = useNavigate();
   const showLang = AI_PATHS.some((p) => location.pathname.startsWith(p));
   const showAnalytics = currentRole === 'buildingAdmin' || currentRole === 'divisionLeader';
   const homePath = '/hub';
+
+  const goSwitchRole = () => {
+    clearRole();
+    navigate('/');
+  };
 
   return (
     <header className="app-header">
@@ -25,7 +32,9 @@ export default function Header() {
           </div>
         </Link>
         <nav className="header-nav" aria-label="Primary">
-          <Link to="/">Switch Role</Link>
+          <Link to="/" onClick={() => clearRole()}>
+            Switch Role
+          </Link>
         </nav>
         <div className="header-utils">
           {showLang && <LanguageSelector />}
@@ -52,7 +61,14 @@ export default function Header() {
             </>
           )}
           {currentRole && (
-            <span className="role-badge">{ROLE_LABELS[currentRole]}</span>
+            <button
+              type="button"
+              className="role-badge"
+              onClick={goSwitchRole}
+              aria-label={`Switch role — currently ${ROLE_LABELS[currentRole]}`}
+            >
+              {ROLE_LABELS[currentRole]}
+            </button>
           )}
         </div>
       </div>

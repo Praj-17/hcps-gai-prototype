@@ -49,6 +49,8 @@ export default function TutorChat() {
     [messages]
   );
 
+  const lastAiMessageId = lastAi?.id;
+
   const [extraChips, setExtraChips] = useState(() => getReplyChips(script, null));
 
   useEffect(() => {
@@ -153,7 +155,11 @@ export default function TutorChat() {
         <AIDisclosureBanner />
         <div className="chat-messages tutor-messages" aria-live="polite">
           {messages.map((m) => (
-            <ChatBubble key={m.id} message={m} />
+            <ChatBubble
+              key={m.id}
+              message={m}
+              isLatestAiMessage={m.role === 'ai' && m.id === lastAiMessageId}
+            />
           ))}
           {typing && <TypingIndicator />}
           <div ref={endRef} />

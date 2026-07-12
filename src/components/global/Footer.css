@@ -5,9 +5,10 @@
 }
 
 .footer-inner {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 2rem 1.25rem 1.5rem;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 2rem 1.75rem 1.5rem;
 }
 
 .footer-cols {
