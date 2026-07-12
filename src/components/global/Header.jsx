@@ -25,8 +25,6 @@ export default function Header() {
           </div>
         </Link>
         <nav className="header-nav" aria-label="Primary">
-          <Link to={homePath}>Home</Link>
-          {showAnalytics && <Link to="/analytics">Analytics</Link>}
           <Link to="/">Switch Role</Link>
         </nav>
         <div className="header-utils">

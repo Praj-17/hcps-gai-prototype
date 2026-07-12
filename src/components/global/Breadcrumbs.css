@@ -1,0 +1,36 @@
+.breadcrumbs {
+  margin-bottom: 1rem;
+}
+
+.breadcrumbs-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.15rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.82rem;
+}
+
+.breadcrumbs-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  color: var(--color-gray-600);
+}
+
+.breadcrumbs-item a {
+  color: var(--color-hcps-navy-500);
+  font-weight: 500;
+}
+
+.breadcrumbs-item [aria-current='page'] {
+  color: var(--color-hcps-navy-900);
+  font-weight: 600;
+}
+
+.breadcrumbs-sep {
+  color: var(--color-gray-300);
+  flex-shrink: 0;
+}

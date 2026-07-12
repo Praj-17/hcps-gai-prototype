@@ -12,6 +12,10 @@ npm run dev
 
 Open the URL Vite prints (usually `http://localhost:5173`).
 
+## Evaluation feedback status
+
+See **[EVALUATION_STATUS.md](./EVALUATION_STATUS.md)** for a Done / Process checklist mapped to every item in `HCPS_RFP_Demo_Evaluation.md` Section 6–7.
+
 ## Demo walkthrough
 
 See **[DEMO_WALKTHROUGH.md](./DEMO_WALKTHROUGH.md)** for the live demo script in Attachment J order (UC1 → UC5).
