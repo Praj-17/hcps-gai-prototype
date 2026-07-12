@@ -16,17 +16,30 @@ export function t(map, lang) {
   return map[lang] ?? map.en ?? map.text ?? '';
 }
 
-/** Localize a chat message (user or AI). Falls back to English silently. */
-export function localizeMessage(message, lang) {
-  if (!message) return '';
+const FALLBACK_CAPTION = '(translation not available in demo)';
+
+/** Localize a chat message with fallback metadata. */
+export function localizeMessageResult(message, lang) {
+  if (!message) return { text: '', usedFallback: false };
   const base = message.text ?? '';
-  if (lang === 'en' || !lang) return base;
+  if (lang === 'en' || !lang) return { text: base, usedFallback: false };
   const translated = message.translations?.[lang];
-  if (translated) return translated;
+  if (translated) return { text: translated, usedFallback: false };
   if (import.meta.env?.DEV) {
     console.warn('[i18n] missing translation', lang, message.id ?? base.slice(0, 40));
   }
-  return base;
+  return { text: base, usedFallback: true };
+}
+
+/** Localize a chat message (user or AI). Falls back to English. */
+export function localizeMessage(message, lang) {
+  return localizeMessageResult(message, lang).text;
+}
+
+export function translationFallbackCaption(lang) {
+  if (lang === 'en' || !lang) return '';
+  const pack = UI_STRINGS[lang] || UI_STRINGS.en;
+  return pack.translationFallback ?? UI_STRINGS.en.translationFallback ?? FALLBACK_CAPTION;
 }
 
 /** Normalize chip definitions: string[] or { id, en, es, ... }[] */

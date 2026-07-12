@@ -8,12 +8,12 @@ const USE_CASES = {
   5: 'Use Case 5: Division Leader Decision Support',
 };
 
-export default function UseCaseBadge({ number, compact = false }) {
-  const label = USE_CASES[number];
+export default function UseCaseBadge({ number, compact = false, label: customLabel }) {
+  const label = customLabel ?? (number != null ? USE_CASES[number] : null);
   if (!label) return null;
   return (
     <span className={`use-case-badge ${compact ? 'use-case-badge--compact' : ''}`}>
-      {compact ? `UC${number}` : label}
+      {compact && number != null && !customLabel ? `UC${number}` : label}
     </span>
   );
 }

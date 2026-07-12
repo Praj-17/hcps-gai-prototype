@@ -40,6 +40,7 @@ export function AppStateProvider({ children }) {
   const [chatHistory, setChatHistory] = useState({});
   const [conversationState, setConversationState] = useState({});
   const [feedbackFlags, setFeedbackFlags] = useState({});
+  const [satisfactionFlags, setSatisfactionFlags] = useState({});
   const [escalationOpen, setEscalationOpen] = useState(false);
   const [responsibleAIPanelOpen, setResponsibleAIPanelOpen] = useState(false);
   const [modelRoutingOpen, setModelRoutingOpen] = useState(false);
@@ -98,6 +99,17 @@ export function AppStateProvider({ children }) {
     setConversationState((prev) => ({ ...prev, [screenId]: state }));
   }, []);
 
+  const setSatisfaction = useCallback((messageId, value, meta = {}) => {
+    setSatisfactionFlags((prev) => ({ ...prev, [messageId]: value }));
+    logAuditEvent({
+      role: meta.role || 'Unknown',
+      eventType: 'Satisfaction prompt',
+      severity: 'info',
+      status: 'Logged',
+      detail: `Emoji satisfaction: ${value}`,
+    });
+  }, [logAuditEvent]);
+
   const setFeedback = useCallback((messageId, value, meta = {}) => {
     setFeedbackFlags((prev) => ({ ...prev, [messageId]: value }));
     if (value === 'down') {
@@ -130,6 +142,7 @@ export function AppStateProvider({ children }) {
       chatHistory,
       conversationState,
       feedbackFlags,
+      satisfactionFlags,
       escalationOpen,
       responsibleAIPanelOpen,
       modelRoutingOpen,
@@ -149,6 +162,7 @@ export function AppStateProvider({ children }) {
       setScreenHistory,
       setScreenConversationState,
       setFeedback,
+      setSatisfaction,
       setEscalationOpen,
       setResponsibleAIPanelOpen,
       setModelRoutingOpen,
@@ -163,6 +177,7 @@ export function AppStateProvider({ children }) {
       chatHistory,
       conversationState,
       feedbackFlags,
+      satisfactionFlags,
       escalationOpen,
       responsibleAIPanelOpen,
       modelRoutingOpen,
@@ -178,6 +193,7 @@ export function AppStateProvider({ children }) {
       setScreenHistory,
       setScreenConversationState,
       setFeedback,
+      setSatisfaction,
       showToast,
       logAuditEvent,
       updateTriageStatus,

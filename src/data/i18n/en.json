@@ -15,5 +15,20 @@
   "escalationSend": "Send",
   "escalationContinue": "Continue chatting",
   "escalationToast": "Sent to helpdesk@henrico.k12.va.us. A team member will follow up within 1 business day.",
-  "contactSchool": "Contact your school"
+  "contactSchool": "Contact your school",
+  "copyResponse": "Copy",
+  "copied": "Copied",
+  "copySuccess": "Response copied to clipboard.",
+  "copyFailed": "Could not copy — please select text manually.",
+  "translationFallback": "(translation not available in demo)",
+  "satisfactionPrompt": "How satisfied are you?",
+  "satisfactionGreat": "Very satisfied",
+  "satisfactionOkay": "Neutral",
+  "satisfactionPoor": "Not satisfied",
+  "gradeBandTitle": "What grade are you in?",
+  "gradeBandElementary": "Elementary (K–5)",
+  "gradeBandMiddle": "Middle (6–8)",
+  "gradeBandHigh": "High (9–12)",
+  "gradeBandContinue": "Start tutoring",
+  "printPlan": "Print plan"
 }

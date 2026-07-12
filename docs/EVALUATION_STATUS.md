@@ -64,3 +64,5 @@ Mapped 1:1 to [HCPS_RFP_Demo_Evaluation.md](./HCPS_RFP_Demo_Evaluation.md) Secti
 | 7 Consistency | 2 / 3 | 1 (30ms talk track) |
 
 **Only open gate before July 20:** pricing reconciliation with the proposal team.
+
+**Interview code backlog:** see [`../docs/INTERVIEW_IMPLEMENTATION_BACKLOG.md`](../docs/INTERVIEW_IMPLEMENTATION_BACKLOG.md) — P0–P2 items implemented July 12, 2026.

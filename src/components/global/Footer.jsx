@@ -36,6 +36,9 @@ export default function Footer() {
           <div>
             <strong>Henrico County Public Schools</strong>
             <p>© 2026 Henrico County Public Schools — Generative AI Solution</p>
+            <p className="footer-disclaimer">
+              Prototype for evaluation purposes only — not an official HCPS system.
+            </p>
           </div>
         </div>
       </div>

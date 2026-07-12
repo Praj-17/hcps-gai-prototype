@@ -7,6 +7,12 @@ import './FamilySupport.css';
 
 const CATEGORIES = Object.keys(family.categories);
 
+function pickLocalized(item, lang, field = 'en') {
+  if (typeof item === 'string') return item;
+  if (lang === 'vi' && item.vi) return item.vi;
+  return item.en ?? item[field] ?? '';
+}
+
 export default function FamilyIntakeWizard() {
   const { currentLanguage, setCurrentLanguage } = useAppState();
   const [category, setCategory] = useState('');
@@ -16,7 +22,8 @@ export default function FamilyIntakeWizard() {
   const vi = family.uiTranslations.vi;
   const t = (en, key) => (currentLanguage === 'vi' ? vi[key] || en : en);
 
-  const followUps = category ? family.categories[category]?.followUps || [] : [];
+  const categoryData = category ? family.categories[category] : null;
+  const followUps = categoryData?.followUps || [];
   const canSubmit = Boolean(category && followUp);
 
   const reset = () => {
@@ -36,7 +43,13 @@ export default function FamilyIntakeWizard() {
     setDone(false);
   };
 
-  const resources = done ? family.categories[category]?.resources || [] : [];
+  const resources = done ? categoryData?.resources || [] : [];
+
+  const categoryLabel = (key) => {
+    const data = family.categories[key];
+    if (currentLanguage === 'vi' && data?.labelVi) return data.labelVi;
+    return key;
+  };
 
   return (
     <div>
@@ -56,9 +69,7 @@ export default function FamilyIntakeWizard() {
           </button>
         </div>
       </div>
-      <p className="page-subtitle">
-        Answer each section below — suggested resources appear at the end.
-      </p>
+      <p className="page-subtitle">{t('Answer each section below — suggested resources appear at the end.', 'subtitle')}</p>
 
       <div className="family-stack">
         <section className="card family-section" aria-labelledby="family-category">
@@ -71,7 +82,7 @@ export default function FamilyIntakeWizard() {
                 className={`chip ${category === c ? 'active' : ''}`}
                 onClick={() => selectCategory(c)}
               >
-                {c}
+                {categoryLabel(c)}
               </button>
             ))}
           </div>
@@ -80,22 +91,26 @@ export default function FamilyIntakeWizard() {
         <section className="card family-section" aria-labelledby="family-followup">
           <h2 id="family-followup">{t('Tell us a bit more', 'step2')}</h2>
           {!category ? (
-            <p className="family-hint">Select a support type above to see follow-up options.</p>
+            <p className="family-hint">{t('Select a support type above to see follow-up options.', 'selectCategoryHint')}</p>
           ) : (
             <div className="chip-wrap">
-              {followUps.map((f) => (
-                <button
-                  key={f}
-                  type="button"
-                  className={`chip ${followUp === f ? 'active' : ''}`}
-                  onClick={() => {
-                    setFollowUp(f);
-                    setDone(false);
-                  }}
-                >
-                  {f}
-                </button>
-              ))}
+              {followUps.map((f) => {
+                const label = pickLocalized(f, currentLanguage);
+                const value = f.en ?? f;
+                return (
+                  <button
+                    key={value}
+                    type="button"
+                    className={`chip ${followUp === value ? 'active' : ''}`}
+                    onClick={() => {
+                      setFollowUp(value);
+                      setDone(false);
+                    }}
+                  >
+                    {label}
+                  </button>
+                );
+              })}
             </div>
           )}
         </section>
@@ -117,22 +132,22 @@ export default function FamilyIntakeWizard() {
               {t('Suggested resources', 'outputTitle')}
             </h2>
             <p className="page-subtitle">
-              {category}
-              {followUp ? ` · ${followUp}` : ''}
+              {categoryLabel(category)}
+              {followUp ? ` · ${pickLocalized(followUps.find((f) => (f.en ?? f) === followUp) || followUp, currentLanguage)}` : ''}
             </p>
             <div className="resource-list">
               {resources.map((r) => (
                 <article key={r.title} className="card resource-card">
                   <span className={`badge ${r.type === 'division' ? 'badge-navy' : 'badge-green'}`}>
-                    {r.type === 'division' ? 'Division-based' : 'Strategy'}
+                    {r.type === 'division' ? t('Division-based', 'divisionTag') : t('Strategy', 'strategyTag')}
                   </span>
-                  <h3>{r.title}</h3>
-                  <p>{r.blurb}</p>
+                  <h3>{currentLanguage === 'vi' && r.titleVi ? r.titleVi : r.title}</h3>
+                  <p>{currentLanguage === 'vi' && r.blurbVi ? r.blurbVi : r.blurb}</p>
                 </article>
               ))}
             </div>
             <button type="button" className="btn btn-secondary" style={{ marginTop: '1rem' }} onClick={reset}>
-              Start over
+              {t('Start over', 'startOver')}
             </button>
           </section>
         )}

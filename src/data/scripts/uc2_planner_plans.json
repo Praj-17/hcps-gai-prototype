@@ -3,6 +3,7 @@
     "id": "health-4yr",
     "title": "Health Sciences Pathway",
     "cluster": "Health Science",
+    "solAlignments": ["SOL Biology", "SOL CTE Health Science Foundations"],
     "courses": ["AP Biology", "Anatomy & Physiology", "Health Science CTE Intro"],
     "nextActions": [
       "Talk to your counselor about AP Biology for next year",
@@ -13,6 +14,7 @@
     "id": "health-community",
     "title": "Allied Health & Nursing Prep",
     "cluster": "Health Science",
+    "solAlignments": ["SOL Biology", "SOL CTE Health Science Foundations"],
     "courses": ["Health Science Foundations", "Medical Terminology", "Dual-enrollment Nursing Prep"],
     "nextActions": [
       "Ask about dual enrollment at the local community college",
@@ -23,6 +25,7 @@
     "id": "tech-4yr",
     "title": "Computer Science & Engineering Pathway",
     "cluster": "Information Technology",
+    "solAlignments": ["SOL Computer Science", "SOL Mathematics"],
     "courses": ["AP Computer Science A", "Data Structures", "Engineering Design"],
     "nextActions": [
       "Join the Coding Club or Robotics team",
@@ -33,6 +36,7 @@
     "id": "tech-community",
     "title": "IT & Computing Pathway",
     "cluster": "Information Technology",
+    "solAlignments": ["SOL Computer Science", "SOL Mathematics"],
     "courses": ["Computer Science Foundations", "Cybersecurity I", "Dual-enrollment IT"],
     "nextActions": [
       "Ask about dual enrollment at the local community college",

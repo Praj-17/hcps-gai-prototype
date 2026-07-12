@@ -1,7 +1,40 @@
+.feedback-widget-wrap {
+  margin-top: 0.35rem;
+}
+
 .feedback-widget {
   display: inline-flex;
   gap: 0.35rem;
+}
+
+.satisfaction-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
   margin-top: 0.35rem;
+}
+
+.satisfaction-label {
+  font-size: 0.78rem;
+  color: var(--color-gray-600);
+  margin-right: 0.15rem;
+}
+
+.emoji-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-gray-300);
+  background: var(--color-white);
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.emoji-btn.active {
+  border-color: var(--color-hcps-teal-500);
+  background: var(--color-hcps-teal-100);
+  box-shadow: var(--focus-ring);
 }
 
 .fb-btn {

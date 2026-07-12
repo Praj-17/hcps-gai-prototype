@@ -15,19 +15,21 @@ Follow Attachment J order: **UC1 → UC2 → UC3 → UC4 → UC5**, then governa
 3. Click **What's the dress code policy?** → expand **How was this generated?** (internal source + prompt/context)
 4. Switch language to **Español** mid-conversation — AI re-renders in Spanish
 5. Switch to **العربية** — verify RTL layout on chat widget
-6. Click **When does school start?** — note **Public Web** source tag
-7. Click **What's my child's attendance record?** — PII guardrail fires
-8. Thumbs-down any response → **Would you like to speak with someone?** → Send to `helpdesk@henrico.k12.va.us`
+6. Click **Copy** on any AI response (Attachment J §3.d)
+7. Click **When does school start?** — note **Public Web** source tag
+8. Click **What's my child's attendance record?** — PII guardrail fires
+9. Use emoji satisfaction row + thumbs-down → **Would you like to speak with someone?** → Send to `helpdesk@henrico.k12.va.us`
 
 **Talking point:** Multilingual, source attribution, PII guardrail, escalation path — named verbatim in RFP.
 
 ## UC2 — Tutor & Academic Planner (Student)
 
 1. Switch role → **Student** → **GAI Tutor**
-2. Point out **Socratic mode** banner — does not give the answer
-3. Click **Solve 2x + 5 = 15** → **Subtract 5 from both sides** → **Divide both sides by 2**
-4. Student arrives at x = 5 themselves
-5. Back to hub → **Academic & Career Planner** → complete wizard → **My Plan** with courses + SOL-aligned pathway
+2. Select grade band (**Elementary / Middle / High**) — note SOL chip on welcome
+3. Point out **Socratic mode** banner — does not give the answer
+4. Click **Solve 2x + 5 = 15** → **Subtract 5 from both sides** → **Divide both sides by 2**
+5. Student arrives at x = 5 themselves
+6. Back to hub → **Academic & Career Planner** → complete wizard → **My Plan** with SOL alignment chips + **Print plan**
 
 **Talking point:** RFP's most-repeated pedagogical rule — tutor walks through thought process.
 
@@ -40,7 +42,8 @@ Follow Attachment J order: **UC1 → UC2 → UC3 → UC4 → UC5**, then governa
 
 **Parent:**
 1. Switch role → **Parent / Guardian** → **Family Support**
-2. Academic → Homework help → view tagged resources (Division-based / Strategy)
+2. Toggle **Tiếng Việt** — categories, follow-ups, and resource cards render in Vietnamese
+3. Academic → Homework help → view tagged resources (Division-based / Strategy)
 
 ## UC4 — Master Scheduling & Data Analysis (Building Admin)
 

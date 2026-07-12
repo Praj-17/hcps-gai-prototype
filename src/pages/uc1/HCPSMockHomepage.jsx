@@ -10,6 +10,7 @@ import { useAppState } from '../../context/AppStateContext';
 import { findResponse, getReplyChips, isRtl } from '../../utils/scriptEngine';
 import { uiString } from '../../utils/i18n';
 import { mockLatency } from '../../utils/mockLatency';
+import { useFocusTrap } from '../../utils/useFocusTrap';
 import script from '../../data/scripts/uc1_chatbot.json';
 import './HCPSMockHomepage.css';
 
@@ -29,6 +30,18 @@ export default function HCPSMockHomepage() {
   const [typing, setTyping] = useState(false);
   const messages = chatHistory[SCREEN_ID] || [];
   const endRef = useRef(null);
+  const chatWidgetRef = useRef(null);
+  const launcherRef = useRef(null);
+
+  useFocusTrap(open, chatWidgetRef, () => setOpen(false));
+
+  useEffect(() => {
+    if (open) {
+      chatWidgetRef.current?.querySelector('.chat-close-btn')?.focus();
+    } else {
+      launcherRef.current?.focus();
+    }
+  }, [open]);
 
   const lastAi = useMemo(
     () => [...messages].reverse().find((m) => m.role === 'ai'),
@@ -118,6 +131,7 @@ export default function HCPSMockHomepage() {
       </section>
 
       <button
+        ref={launcherRef}
         type="button"
         className="chat-launcher"
         aria-label="Ask HCPS"
@@ -127,7 +141,14 @@ export default function HCPSMockHomepage() {
       </button>
 
       {open && (
-        <div className="chat-widget" role="dialog" aria-label="HCPS chatbot" dir={isRtl(currentLanguage) ? 'rtl' : 'ltr'}>
+        <div
+          ref={chatWidgetRef}
+          className="chat-widget"
+          role="dialog"
+          aria-modal="true"
+          aria-label="HCPS chatbot"
+          dir={isRtl(currentLanguage) ? 'rtl' : 'ltr'}
+        >
           <div className="chat-widget-header">
             <strong>Ask HCPS</strong>
             <button type="button" className="btn-ghost chat-close-btn" aria-label="Close chat" onClick={() => setOpen(false)}>

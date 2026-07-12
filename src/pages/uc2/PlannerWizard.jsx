@@ -135,6 +135,16 @@ export default function PlannerWizard() {
 
             <p className="plan-outcome-title">{activePlan.title}</p>
             <p><strong>Career cluster:</strong> {activePlan.cluster}</p>
+            {activePlan.solAlignments?.length > 0 && (
+              <div className="sol-alignments">
+                <strong>Virginia SOL alignment:</strong>
+                <div className="chip-wrap" style={{ marginTop: '0.35rem' }}>
+                  {activePlan.solAlignments.map((sol) => (
+                    <span key={sol} className="sol-chip">{sol}</span>
+                  ))}
+                </div>
+              </div>
+            )}
             <h3>Recommended courses</h3>
             <ul>
               {activePlan.courses.map((c) => (
@@ -148,6 +158,9 @@ export default function PlannerWizard() {
               ))}
             </ul>
             <div className="plan-actions">
+              <button type="button" className="btn btn-secondary" onClick={() => window.print()}>
+                Print plan
+              </button>
               <button type="button" className="btn btn-secondary" onClick={reset}>
                 Start over
               </button>

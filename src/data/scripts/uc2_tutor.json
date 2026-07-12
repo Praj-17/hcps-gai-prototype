@@ -14,7 +14,8 @@
     "promptContext": "Student homework session · Socratic tutoring · no direct answers",
     "provenance": "HCPS tutoring pedagogy guidelines",
     "modelVersion": "HCPS GAI Assistant v1.0",
-    "lastUpdated": "2026-06-01"
+    "lastUpdated": "2026-06-01",
+    "solTag": "SOL A.1 — Expressions & Equations (Grade 8)"
   },
   "fallbackText": "Let's work through this together. Pick a subject above, or ask a homework question and I'll guide you step by step — I won't just give the answer.",
   "fallbackTranslations": {
@@ -67,7 +68,8 @@
             "promptContext": "Math tutoring · linear equations · step 1 of 3",
             "provenance": "HCPS tutoring pedagogy guidelines",
             "modelVersion": "HCPS GAI Assistant v1.0",
-            "lastUpdated": "2026-06-01"
+            "lastUpdated": "2026-06-01",
+            "solTag": "SOL A.1 — Expressions & Equations (Grade 8)"
           }
         },
         {

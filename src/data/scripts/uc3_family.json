@@ -1,87 +1,137 @@
 {
   "categories": {
     "Academic": {
-      "followUps": ["Homework help", "Reading support", "Math anxiety", "Organization"],
+      "labelVi": "Học thuật",
+      "followUps": [
+        { "en": "Homework help", "vi": "Giúp bài tập về nhà" },
+        { "en": "Reading support", "vi": "Hỗ trợ đọc hiểu" },
+        { "en": "Math anxiety", "vi": "Lo lắng về toán" },
+        { "en": "Organization", "vi": "Kỹ năng tổ chức" }
+      ],
       "resources": [
         {
           "title": "HCPS Family Resource Center — schedule a meeting",
+          "titleVi": "Trung tâm Tài nguyên Gia đình HCPS — đặt lịch hẹn",
           "type": "division",
-          "blurb": "One-on-one guidance for academic support strategies."
+          "blurb": "One-on-one guidance for academic support strategies.",
+          "blurbVi": "Hướng dẫn một-một về chiến lược hỗ trợ học thuật."
         },
         {
           "title": "Peer tutoring at your school",
+          "titleVi": "Gia sư đồng trang lứa tại trường",
           "type": "division",
-          "blurb": "Ask the counseling office about after-school peer tutors."
+          "blurb": "Ask the counseling office about after-school peer tutors.",
+          "blurbVi": "Hỏi văn phòng tư vấn về gia sư sau giờ học."
         },
         {
           "title": "Study skills checklist (general strategy)",
+          "titleVi": "Danh sách kỹ năng học tập (chiến lược chung)",
           "type": "strategy",
-          "blurb": "15-minute nightly review + planned breaks."
+          "blurb": "15-minute nightly review + planned breaks.",
+          "blurbVi": "Ôn tập 15 phút mỗi tối + nghỉ giải lao có kế hoạch."
         },
         {
           "title": "Public library homework clubs",
+          "titleVi": "Câu lạc bộ bài tập tại thư viện công cộng",
           "type": "strategy",
-          "blurb": "Free afternoon homework support at county libraries."
+          "blurb": "Free afternoon homework support at county libraries.",
+          "blurbVi": "Hỗ trợ bài tập miễn phí buổi chiều tại thư viện quận."
         }
       ]
     },
     "Behavioral": {
-      "followUps": ["Focus", "Peer conflict", "Anxiety at school", "Home routines"],
+      "labelVi": "Hành vi",
+      "followUps": [
+        { "en": "Focus", "vi": "Tập trung" },
+        { "en": "Peer conflict", "vi": "Xung đột với bạn bè" },
+        { "en": "Anxiety at school", "vi": "Lo âu ở trường" },
+        { "en": "Home routines", "vi": "Thói quen tại nhà" }
+      ],
       "resources": [
         {
           "title": "School counselor consultation",
+          "titleVi": "Tư vấn với cố vấn học đường",
           "type": "division",
-          "blurb": "Request a confidential check-in through the front office."
+          "blurb": "Request a confidential check-in through the front office.",
+          "blurbVi": "Yêu cầu buổi trao đổi bảo mật qua văn phòng trường."
         },
         {
           "title": "Social-emotional learning tip sheet",
+          "titleVi": "Tài liệu kỹ năng xã hội-cảm xúc",
           "type": "strategy",
-          "blurb": "Calm-down cascade and expected behavior conversation starters."
+          "blurb": "Calm-down cascade and expected behavior conversation starters.",
+          "blurbVi": "Các bước bình tĩnh và cách bắt đầu trò chuyện về hành vi mong đợi."
         },
         {
           "title": "HCPS Family Resource Center",
+          "titleVi": "Trung tâm Tài nguyên Gia đình HCPS",
           "type": "division",
-          "blurb": "Connect with family engagement specialists."
+          "blurb": "Connect with family engagement specialists.",
+          "blurbVi": "Kết nối với chuyên viên hỗ trợ gia đình."
         }
       ]
     },
     "Special Education": {
-      "followUps": ["IEP questions", "504 plan", "Accommodations", "Transition"],
+      "labelVi": "Giáo dục đặc biệt",
+      "followUps": [
+        { "en": "IEP questions", "vi": "Câu hỏi về IEP" },
+        { "en": "504 plan", "vi": "Kế hoạch 504" },
+        { "en": "Accommodations", "vi": "Điều chỉnh hỗ trợ" },
+        { "en": "Transition", "vi": "Chuyển tiếp" }
+      ],
       "resources": [
         {
           "title": "Exceptional Education family liaison",
+          "titleVi": "Liên hệ gia đình Giáo dục Đặc biệt",
           "type": "division",
-          "blurb": "Contact your school's special education coordinator."
+          "blurb": "Contact your school's special education coordinator.",
+          "blurbVi": "Liên hệ điều phối viên giáo dục đặc biệt tại trường."
         },
         {
           "title": "Understanding IEPs — parent guide",
+          "titleVi": "Hiểu về IEP — hướng dẫn phụ huynh",
           "type": "strategy",
-          "blurb": "What questions to bring to your next IEP meeting."
+          "blurb": "What questions to bring to your next IEP meeting.",
+          "blurbVi": "Những câu hỏi nên mang đến cuộc họp IEP tiếp theo."
         },
         {
           "title": "Procedural safeguards overview",
+          "titleVi": "Tổng quan biện pháp bảo vệ thủ tục",
           "type": "division",
-          "blurb": "Division packet explaining parent rights."
+          "blurb": "Division packet explaining parent rights.",
+          "blurbVi": "Tài liệu quận giải thích quyền của phụ huynh."
         }
       ]
     },
     "Other": {
-      "followUps": ["Enrollment", "Transportation", "Food insecurity", "General question"],
+      "labelVi": "Khác",
+      "followUps": [
+        { "en": "Enrollment", "vi": "Ghi danh" },
+        { "en": "Transportation", "vi": "Vận chuyển" },
+        { "en": "Food insecurity", "vi": "Thiếu an toàn thực phẩm" },
+        { "en": "General question", "vi": "Câu hỏi chung" }
+      ],
       "resources": [
         {
           "title": "HCPS Family Resource Center",
+          "titleVi": "Trung tâm Tài nguyên Gia đình HCPS",
           "type": "division",
-          "blurb": "Start here for most non-academic family needs."
+          "blurb": "Start here for most non-academic family needs.",
+          "blurbVi": "Bắt đầu tại đây cho hầu hết nhu cầu gia đình phi học thuật."
         },
         {
           "title": "School front office",
+          "titleVi": "Văn phòng trường",
           "type": "division",
-          "blurb": "Your school can route you to the right staff member."
+          "blurb": "Your school can route you to the right staff member.",
+          "blurbVi": "Trường có thể chuyển bạn đến nhân viên phù hợp."
         },
         {
           "title": "Community resource directory",
+          "titleVi": "Danh mục tài nguyên cộng đồng",
           "type": "strategy",
-          "blurb": "Local food, health, and after-school listings."
+          "blurb": "Local food, health, and after-school listings.",
+          "blurbVi": "Danh sách thực phẩm, y tế và chương trình sau giờ học địa phương."
         }
       ]
     }
@@ -92,7 +142,12 @@
       "step1": "Bạn đang tìm loại hỗ trợ nào?",
       "step2": "Cho chúng tôi biết thêm một chút",
       "submit": "Xem tài nguyên",
-      "outputTitle": "Tài nguyên được đề xuất"
+      "outputTitle": "Tài nguyên được đề xuất",
+      "divisionTag": "Theo quận",
+      "strategyTag": "Chiến lược",
+      "subtitle": "Trả lời từng phần bên dưới — tài nguyên gợi ý sẽ xuất hiện ở cuối.",
+      "selectCategoryHint": "Chọn loại hỗ trợ ở trên để xem các tùy chọn tiếp theo.",
+      "startOver": "Bắt đầu lại"
     }
   }
 }

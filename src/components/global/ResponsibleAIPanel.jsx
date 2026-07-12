@@ -1,6 +1,7 @@
-import { useEffect, useRef } from 'react';
+import { useRef } from 'react';
 import { Shield, X } from 'lucide-react';
 import { useAppState } from '../../context/AppStateContext';
+import { useFocusTrap } from '../../utils/useFocusTrap';
 import './ResponsibleAIPanel.css';
 
 const PRINCIPLES = [
@@ -18,7 +19,7 @@ const PRINCIPLES = [
   },
   {
     title: 'Equity & inclusion',
-    feature: 'Six languages with verified RTL rendering for Arabic and Dari.',
+    feature: 'Six languages with RTL layout support for Arabic and Dari (demo-verified in chat surfaces).',
   },
   {
     title: 'Transparency & explainability',
@@ -30,7 +31,7 @@ const A11Y_CHECKLIST = [
   'Skip link to main content',
   'Keyboard focus rings (:focus-visible)',
   'Screen-reader live regions on chat surfaces',
-  'Dialog modals with Escape to close',
+  'Dialog modals with focus trap and Escape to close',
   'RTL layout support for Arabic and Dari',
   'Reduced-motion preference respected',
   'WCAG 2.1 AA / Section 508 / VA IT Access Act alignment in progress',
@@ -38,23 +39,16 @@ const A11Y_CHECKLIST = [
 
 export default function ResponsibleAIPanel() {
   const { responsibleAIPanelOpen, setResponsibleAIPanelOpen } = useAppState();
-  const closeRef = useRef(null);
+  const panelRef = useRef(null);
 
-  useEffect(() => {
-    if (!responsibleAIPanelOpen) return undefined;
-    closeRef.current?.focus();
-    const onKey = (e) => {
-      if (e.key === 'Escape') setResponsibleAIPanelOpen(false);
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [responsibleAIPanelOpen, setResponsibleAIPanelOpen]);
+  useFocusTrap(responsibleAIPanelOpen, panelRef, () => setResponsibleAIPanelOpen(false));
 
   if (!responsibleAIPanelOpen) return null;
 
   return (
     <div className="rai-overlay" role="presentation" onClick={() => setResponsibleAIPanelOpen(false)}>
       <aside
+        ref={panelRef}
         className="rai-panel"
         role="dialog"
         aria-modal="true"
@@ -67,7 +61,6 @@ export default function ResponsibleAIPanel() {
             <h2 id="rai-heading">Responsible AI</h2>
           </div>
           <button
-            ref={closeRef}
             type="button"
             className="btn-ghost"
             aria-label="Close Responsible AI panel"

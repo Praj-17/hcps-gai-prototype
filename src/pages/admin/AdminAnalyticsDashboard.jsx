@@ -20,12 +20,26 @@ export default function AdminAnalyticsDashboard() {
   const [range, setRange] = useState('30d');
 
   const filtered = useMemo(() => {
+    const now = Date.now();
+    const rangeMs =
+      range === '7d'
+        ? 7 * 24 * 60 * 60 * 1000
+        : range === '90d'
+          ? 90 * 24 * 60 * 60 * 1000
+          : range === 'all'
+            ? null
+            : 30 * 24 * 60 * 60 * 1000;
+
     return allAuditRows.filter((row) => {
       if (role !== 'All' && row.role !== role) return false;
       if (eventType !== 'All' && row.eventType !== eventType) return false;
+      if (rangeMs != null) {
+        const ts = new Date(row.timestamp).getTime();
+        if (Number.isNaN(ts) || now - ts > rangeMs) return false;
+      }
       return true;
     });
-  }, [allAuditRows, role, eventType]);
+  }, [allAuditRows, role, eventType, range]);
 
   const columns = [
     {
@@ -51,7 +65,7 @@ export default function AdminAnalyticsDashboard() {
 
   return (
     <div>
-      <UseCaseBadge number={4} />
+      <UseCaseBadge label="Governance & Audit (G6)" />
       <div className="admin-header">
         <div>
           <h1 className="page-title">Analytics & Audit</h1>
@@ -109,6 +123,7 @@ export default function AdminAnalyticsDashboard() {
                 <option value="7d">7 days</option>
                 <option value="30d">30 days</option>
                 <option value="90d">90 days</option>
+                <option value="all">All time</option>
               </select>
             </label>
             <label>

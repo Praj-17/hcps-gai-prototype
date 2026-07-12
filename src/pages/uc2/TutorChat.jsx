@@ -15,6 +15,18 @@ import './TutorChat.css';
 
 const SCREEN_ID = 'uc2-tutor';
 
+const GRADE_BANDS = [
+  { id: 'elementary', labelKey: 'gradeBandElementary' },
+  { id: 'middle', labelKey: 'gradeBandMiddle' },
+  { id: 'high', labelKey: 'gradeBandHigh' },
+];
+
+const BAND_WELCOME = {
+  elementary: 'Hi! I\'m your study coach for grades K–5. Ask a homework question and I\'ll guide you step by step — I won\'t just give you the answer.',
+  middle: 'Hi! I\'m your study coach for middle school. Ask a homework question and I\'ll guide you step by step — I won\'t just give you the answer.',
+  high: 'Hi! I\'m your study coach for high school. Ask a homework question and I\'ll guide you step by step — I won\'t just give you the answer.',
+};
+
 export default function TutorChat() {
   const {
     currentLanguage,
@@ -27,6 +39,7 @@ export default function TutorChat() {
     ROLE_LABELS,
     currentRole,
   } = useAppState();
+  const [gradeBand, setGradeBand] = useState(null);
   const [typing, setTyping] = useState(false);
   const messages = chatHistory[SCREEN_ID] || [];
   const endRef = useRef(null);
@@ -43,14 +56,20 @@ export default function TutorChat() {
   }, [messages, typing]);
 
   useEffect(() => {
-    if (messages.length === 0 && script.welcome) {
-      setScreenHistory(SCREEN_ID, [{ ...script.welcome, role: 'ai' }]);
-    }
-  }, [messages.length, setScreenHistory]);
-
-  useEffect(() => {
     setExtraChips(getReplyChips(script, lastAi));
   }, [currentLanguage, lastAi]);
+
+  const startBand = (bandId) => {
+    setGradeBand(bandId);
+    const welcome = {
+      ...script.welcome,
+      text: BAND_WELCOME[bandId] || script.welcome.text,
+      role: 'ai',
+      solTag: bandId === 'elementary' ? 'SOL K–5 Math & ELA foundations' : bandId === 'middle' ? 'SOL 6–8 Math & Science' : 'SOL A.1 — Algebra I (Grade 8–9)',
+    };
+    setScreenHistory(SCREEN_ID, [welcome]);
+    setScreenConversationState(SCREEN_ID, null);
+  };
 
   const handleSend = async ({ text, translations, chipId }) => {
     appendMessage(SCREEN_ID, {
@@ -76,12 +95,44 @@ export default function TutorChat() {
         eventType: 'Tutor interaction',
         severity: 'low',
         status: 'Logged',
-        detail: `Socratic tutor turn: ${chipId || text.slice(0, 40)}`,
+        detail: `Socratic tutor (${gradeBand}): ${chipId || text.slice(0, 40)}`,
       });
     } finally {
       setTyping(false);
     }
   };
+
+  if (!gradeBand) {
+    return (
+      <div className="tutor-page">
+        <UseCaseBadge number={2} />
+        <div className="tutor-header-row">
+          <div>
+            <h1 className="page-title">GAI Tutor</h1>
+            <p className="page-subtitle">Choose your grade band to begin Socratic homework help.</p>
+          </div>
+          <Link to="/hub" className="back-btn">
+            ← All features
+          </Link>
+        </div>
+        <section className="card grade-band-picker" aria-labelledby="grade-band-heading">
+          <h2 id="grade-band-heading">{uiString('gradeBandTitle', currentLanguage)}</h2>
+          <div className="chip-wrap">
+            {GRADE_BANDS.map((band) => (
+              <button
+                key={band.id}
+                type="button"
+                className="chip"
+                onClick={() => startBand(band.id)}
+              >
+                {uiString(band.labelKey, currentLanguage)}
+              </button>
+            ))}
+          </div>
+        </section>
+      </div>
+    );
+  }
 
   return (
     <div className="tutor-page" dir={isRtl(currentLanguage) ? 'rtl' : 'ltr'}>
@@ -89,7 +140,9 @@ export default function TutorChat() {
       <div className="tutor-header-row">
         <div>
           <h1 className="page-title">GAI Tutor</h1>
-          <p className="page-subtitle">Socratic homework help — answers are guided, not given.</p>
+          <p className="page-subtitle">
+            Socratic homework help — {uiString(GRADE_BANDS.find((b) => b.id === gradeBand)?.labelKey || 'gradeBandHigh', currentLanguage)}
+          </p>
         </div>
         <Link to="/hub" className="back-btn">
           ← All features

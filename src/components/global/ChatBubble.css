@@ -47,3 +47,47 @@
   gap: 0.15rem;
   font-size: 0.85rem;
 }
+
+.sol-chip {
+  display: inline-block;
+  margin-bottom: 0.35rem;
+  padding: 0.15rem 0.45rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  background: var(--color-hcps-teal-100);
+  color: var(--color-hcps-navy-900);
+  border: 1px solid var(--color-hcps-teal-500);
+}
+
+.translation-fallback-caption {
+  margin: 0.35rem 0 0;
+  font-size: 0.78rem;
+  font-style: italic;
+  color: var(--color-gray-600);
+}
+
+.chat-bubble-actions {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.copy-response-btn {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.78rem;
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius-sm);
+  background: var(--color-white);
+  color: var(--color-gray-600);
+}
+
+.copy-response-btn:hover {
+  border-color: var(--color-hcps-navy-500);
+  color: var(--color-hcps-navy-700);
+}

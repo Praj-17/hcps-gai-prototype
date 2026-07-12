@@ -1,6 +1,7 @@
-import { useEffect, useRef } from 'react';
+import { useRef } from 'react';
 import { Settings, X } from 'lucide-react';
 import { useAppState } from '../../context/AppStateContext';
+import { useFocusTrap } from '../../utils/useFocusTrap';
 import './ModelRoutingPanel.css';
 
 export default function ModelRoutingPanel() {
@@ -11,23 +12,16 @@ export default function ModelRoutingPanel() {
     setSelectedModel,
     MODEL_OPTIONS,
   } = useAppState();
-  const closeRef = useRef(null);
+  const panelRef = useRef(null);
 
-  useEffect(() => {
-    if (!modelRoutingOpen) return undefined;
-    closeRef.current?.focus();
-    const onKey = (e) => {
-      if (e.key === 'Escape') setModelRoutingOpen(false);
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [modelRoutingOpen, setModelRoutingOpen]);
+  useFocusTrap(modelRoutingOpen, panelRef, () => setModelRoutingOpen(false));
 
   if (!modelRoutingOpen) return null;
 
   return (
     <div className="model-overlay" role="presentation" onClick={() => setModelRoutingOpen(false)}>
       <aside
+        ref={panelRef}
         className="model-panel card"
         role="dialog"
         aria-modal="true"
@@ -40,7 +34,6 @@ export default function ModelRoutingPanel() {
             <h2 id="model-heading">Model routing</h2>
           </div>
           <button
-            ref={closeRef}
             type="button"
             className="btn-ghost"
             aria-label="Close model routing"
@@ -50,7 +43,7 @@ export default function ModelRoutingPanel() {
           </button>
         </header>
         <p className="model-intro">
-          Model-agnostic routing — no vendor lock-in. HCPS can route requests to the best-fit model per use case.
+          Model-agnostic routing — no vendor lock-in. This panel demonstrates how HCPS can assign a preferred model per use case in production. Interview demo responses remain scripted regardless of selection.
         </p>
         <ul className="model-list">
           {MODEL_OPTIONS.map((m) => (
