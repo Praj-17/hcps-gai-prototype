@@ -1,8 +1,8 @@
 {
-  "ran_at": "2026-07-11T22:58:37",
+  "ran_at": "2026-07-13T16:35:57",
   "base_url": "http://localhost:5173",
-  "passed": 15,
-  "failed": 0,
+  "passed": 12,
+  "failed": 3,
   "total": 15,
   "steps": [
     {
@@ -39,10 +39,10 @@
     },
     {
       "step": 5,
-      "name": "Student tutor Socratic flow + Spanish chips",
-      "status": "PASS",
-      "detail": "\u00a1buena pregunta! resolvamos 2x + 5 = 15 juntos. \u00bfcu\u00e1l es el primer paso para ais",
-      "screenshot": "screenshots\\e2e-run\\05-tutor-socratic.png",
+      "name": "Student tutor Socratic flow",
+      "status": "FAIL",
+      "detail": "Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Solve 2x + 5 = 15\")\n",
+      "screenshot": "screenshots\\e2e-run\\05-FAIL.png",
       "console_errors": []
     },
     {
@@ -64,9 +64,9 @@
     {
       "step": 8,
       "name": "Parent family intake (Vietnamese)",
-      "status": "PASS",
-      "detail": "",
-      "screenshot": "screenshots\\e2e-run\\08-family-vietnamese.png",
+      "status": "FAIL",
+      "detail": "Locator.click: Timeout 15000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Academic\")\n",
+      "screenshot": "screenshots\\e2e-run\\08-FAIL.png",
       "console_errors": []
     },
     {
@@ -80,9 +80,9 @@
     {
       "step": 10,
       "name": "Data Analysis KPIs + charts",
-      "status": "PASS",
-      "detail": "",
-      "screenshot": "screenshots\\e2e-run\\10-data-analysis.png",
+      "status": "FAIL",
+      "detail": "Locator.click: Error: strict mode violation: get_by_role(\"link\", name=re.compile(r\"Data Analysis\", re.IGNORECASE)) resolved to 2 elements:\n    1) <a data-discover=\"true\" title=\"Data Analysis\" class=\"side-nav-link \" href=\"/schedule/analysis\">\u2026</a> aka get_by_role(\"link\", name=\"Data Analysis UC4\")\n    2) <a data-discover=\"true\" class=\"btn btn-secondary\" href=\"/schedule/analysis\">Data Analysis \u2192</a> aka get_by_role(\"link\", name=\"Data Analysis \u2192\")\n\nCall log:\n  - waiting for get_by_role(\"link\", name=re.compile(r\"Data Analysis\", re.IGNORECASE))\n",
+      "screenshot": "screenshots\\e2e-run\\10-FAIL.png",
       "console_errors": []
     },
     {

@@ -1,0 +1,908 @@
+{
+  "generated_at": "2026-07-13T11:04:35.605257+00:00",
+  "base_url": "http://localhost:5173",
+  "summary": {
+    "pass": 112,
+    "fail": 0,
+    "error": 0,
+    "total": 112
+  },
+  "results": [
+    {
+      "viewport": "macbookAir13",
+      "route": "/",
+      "role": "none",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookAir13\\landing.png"
+    },
+    {
+      "viewport": "macbookAir13",
+      "route": "/homepage",
+      "role": "Community Member",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookAir13\\homepage.png"
+    },
+    {
+      "viewport": "macbookAir13",
+      "route": "/hub",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookAir13\\hub.png"
+    },
+    {
+      "viewport": "macbookAir13",
+      "route": "/tutor",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookAir13\\tutor.png"
+    },
+    {
+      "viewport": "macbookAir13",
+      "route": "/planner",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookAir13\\planner.png"
+    },
+    {
+      "viewport": "macbookAir13",
+      "route": "/hub",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookAir13\\hub.png"
+    },
+    {
+      "viewport": "macbookAir13",
+      "route": "/family/support",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookAir13\\family_support.png"
+    },
+    {
+      "viewport": "macbookAir13",
+      "route": "/homepage",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookAir13\\homepage.png"
+    },
+    {
+      "viewport": "macbookAir13",
+      "route": "/staff/insights",
+      "role": "Teacher",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookAir13\\staff_insights.png"
+    },
+    {
+      "viewport": "macbookAir13",
+      "route": "/schedule",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookAir13\\schedule.png"
+    },
+    {
+      "viewport": "macbookAir13",
+      "route": "/schedule/analysis",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookAir13\\schedule_analysis.png"
+    },
+    {
+      "viewport": "macbookAir13",
+      "route": "/analytics",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookAir13\\analytics.png"
+    },
+    {
+      "viewport": "macbookAir13",
+      "route": "/leader/query",
+      "role": "Division Leader",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookAir13\\leader_query.png"
+    },
+    {
+      "viewport": "macbookAir13",
+      "route": "/analytics",
+      "role": "Division Leader",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookAir13\\analytics.png"
+    },
+    {
+      "viewport": "macbookPro14",
+      "route": "/",
+      "role": "none",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro14\\landing.png"
+    },
+    {
+      "viewport": "macbookPro14",
+      "route": "/homepage",
+      "role": "Community Member",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro14\\homepage.png"
+    },
+    {
+      "viewport": "macbookPro14",
+      "route": "/hub",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro14\\hub.png"
+    },
+    {
+      "viewport": "macbookPro14",
+      "route": "/tutor",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro14\\tutor.png"
+    },
+    {
+      "viewport": "macbookPro14",
+      "route": "/planner",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro14\\planner.png"
+    },
+    {
+      "viewport": "macbookPro14",
+      "route": "/hub",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro14\\hub.png"
+    },
+    {
+      "viewport": "macbookPro14",
+      "route": "/family/support",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro14\\family_support.png"
+    },
+    {
+      "viewport": "macbookPro14",
+      "route": "/homepage",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro14\\homepage.png"
+    },
+    {
+      "viewport": "macbookPro14",
+      "route": "/staff/insights",
+      "role": "Teacher",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro14\\staff_insights.png"
+    },
+    {
+      "viewport": "macbookPro14",
+      "route": "/schedule",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro14\\schedule.png"
+    },
+    {
+      "viewport": "macbookPro14",
+      "route": "/schedule/analysis",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro14\\schedule_analysis.png"
+    },
+    {
+      "viewport": "macbookPro14",
+      "route": "/analytics",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro14\\analytics.png"
+    },
+    {
+      "viewport": "macbookPro14",
+      "route": "/leader/query",
+      "role": "Division Leader",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro14\\leader_query.png"
+    },
+    {
+      "viewport": "macbookPro14",
+      "route": "/analytics",
+      "role": "Division Leader",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro14\\analytics.png"
+    },
+    {
+      "viewport": "macbookPro16",
+      "route": "/",
+      "role": "none",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro16\\landing.png"
+    },
+    {
+      "viewport": "macbookPro16",
+      "route": "/homepage",
+      "role": "Community Member",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro16\\homepage.png"
+    },
+    {
+      "viewport": "macbookPro16",
+      "route": "/hub",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro16\\hub.png"
+    },
+    {
+      "viewport": "macbookPro16",
+      "route": "/tutor",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro16\\tutor.png"
+    },
+    {
+      "viewport": "macbookPro16",
+      "route": "/planner",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro16\\planner.png"
+    },
+    {
+      "viewport": "macbookPro16",
+      "route": "/hub",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro16\\hub.png"
+    },
+    {
+      "viewport": "macbookPro16",
+      "route": "/family/support",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro16\\family_support.png"
+    },
+    {
+      "viewport": "macbookPro16",
+      "route": "/homepage",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro16\\homepage.png"
+    },
+    {
+      "viewport": "macbookPro16",
+      "route": "/staff/insights",
+      "role": "Teacher",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro16\\staff_insights.png"
+    },
+    {
+      "viewport": "macbookPro16",
+      "route": "/schedule",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro16\\schedule.png"
+    },
+    {
+      "viewport": "macbookPro16",
+      "route": "/schedule/analysis",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro16\\schedule_analysis.png"
+    },
+    {
+      "viewport": "macbookPro16",
+      "route": "/analytics",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro16\\analytics.png"
+    },
+    {
+      "viewport": "macbookPro16",
+      "route": "/leader/query",
+      "role": "Division Leader",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro16\\leader_query.png"
+    },
+    {
+      "viewport": "macbookPro16",
+      "route": "/analytics",
+      "role": "Division Leader",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\macbookPro16\\analytics.png"
+    },
+    {
+      "viewport": "windowsLaptop",
+      "route": "/",
+      "role": "none",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsLaptop\\landing.png"
+    },
+    {
+      "viewport": "windowsLaptop",
+      "route": "/homepage",
+      "role": "Community Member",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsLaptop\\homepage.png"
+    },
+    {
+      "viewport": "windowsLaptop",
+      "route": "/hub",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsLaptop\\hub.png"
+    },
+    {
+      "viewport": "windowsLaptop",
+      "route": "/tutor",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsLaptop\\tutor.png"
+    },
+    {
+      "viewport": "windowsLaptop",
+      "route": "/planner",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsLaptop\\planner.png"
+    },
+    {
+      "viewport": "windowsLaptop",
+      "route": "/hub",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsLaptop\\hub.png"
+    },
+    {
+      "viewport": "windowsLaptop",
+      "route": "/family/support",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsLaptop\\family_support.png"
+    },
+    {
+      "viewport": "windowsLaptop",
+      "route": "/homepage",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsLaptop\\homepage.png"
+    },
+    {
+      "viewport": "windowsLaptop",
+      "route": "/staff/insights",
+      "role": "Teacher",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsLaptop\\staff_insights.png"
+    },
+    {
+      "viewport": "windowsLaptop",
+      "route": "/schedule",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsLaptop\\schedule.png"
+    },
+    {
+      "viewport": "windowsLaptop",
+      "route": "/schedule/analysis",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsLaptop\\schedule_analysis.png"
+    },
+    {
+      "viewport": "windowsLaptop",
+      "route": "/analytics",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsLaptop\\analytics.png"
+    },
+    {
+      "viewport": "windowsLaptop",
+      "route": "/leader/query",
+      "role": "Division Leader",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsLaptop\\leader_query.png"
+    },
+    {
+      "viewport": "windowsLaptop",
+      "route": "/analytics",
+      "role": "Division Leader",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsLaptop\\analytics.png"
+    },
+    {
+      "viewport": "windowsDesktop",
+      "route": "/",
+      "role": "none",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsDesktop\\landing.png"
+    },
+    {
+      "viewport": "windowsDesktop",
+      "route": "/homepage",
+      "role": "Community Member",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsDesktop\\homepage.png"
+    },
+    {
+      "viewport": "windowsDesktop",
+      "route": "/hub",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsDesktop\\hub.png"
+    },
+    {
+      "viewport": "windowsDesktop",
+      "route": "/tutor",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsDesktop\\tutor.png"
+    },
+    {
+      "viewport": "windowsDesktop",
+      "route": "/planner",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsDesktop\\planner.png"
+    },
+    {
+      "viewport": "windowsDesktop",
+      "route": "/hub",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsDesktop\\hub.png"
+    },
+    {
+      "viewport": "windowsDesktop",
+      "route": "/family/support",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsDesktop\\family_support.png"
+    },
+    {
+      "viewport": "windowsDesktop",
+      "route": "/homepage",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsDesktop\\homepage.png"
+    },
+    {
+      "viewport": "windowsDesktop",
+      "route": "/staff/insights",
+      "role": "Teacher",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsDesktop\\staff_insights.png"
+    },
+    {
+      "viewport": "windowsDesktop",
+      "route": "/schedule",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsDesktop\\schedule.png"
+    },
+    {
+      "viewport": "windowsDesktop",
+      "route": "/schedule/analysis",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsDesktop\\schedule_analysis.png"
+    },
+    {
+      "viewport": "windowsDesktop",
+      "route": "/analytics",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsDesktop\\analytics.png"
+    },
+    {
+      "viewport": "windowsDesktop",
+      "route": "/leader/query",
+      "role": "Division Leader",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsDesktop\\leader_query.png"
+    },
+    {
+      "viewport": "windowsDesktop",
+      "route": "/analytics",
+      "role": "Division Leader",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\windowsDesktop\\analytics.png"
+    },
+    {
+      "viewport": "ipadLandscape",
+      "route": "/",
+      "role": "none",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\ipadLandscape\\landing.png"
+    },
+    {
+      "viewport": "ipadLandscape",
+      "route": "/homepage",
+      "role": "Community Member",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\ipadLandscape\\homepage.png"
+    },
+    {
+      "viewport": "ipadLandscape",
+      "route": "/hub",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\ipadLandscape\\hub.png"
+    },
+    {
+      "viewport": "ipadLandscape",
+      "route": "/tutor",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\ipadLandscape\\tutor.png"
+    },
+    {
+      "viewport": "ipadLandscape",
+      "route": "/planner",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\ipadLandscape\\planner.png"
+    },
+    {
+      "viewport": "ipadLandscape",
+      "route": "/hub",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\ipadLandscape\\hub.png"
+    },
+    {
+      "viewport": "ipadLandscape",
+      "route": "/family/support",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\ipadLandscape\\family_support.png"
+    },
+    {
+      "viewport": "ipadLandscape",
+      "route": "/homepage",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\ipadLandscape\\homepage.png"
+    },
+    {
+      "viewport": "ipadLandscape",
+      "route": "/staff/insights",
+      "role": "Teacher",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\ipadLandscape\\staff_insights.png"
+    },
+    {
+      "viewport": "ipadLandscape",
+      "route": "/schedule",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\ipadLandscape\\schedule.png"
+    },
+    {
+      "viewport": "ipadLandscape",
+      "route": "/schedule/analysis",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\ipadLandscape\\schedule_analysis.png"
+    },
+    {
+      "viewport": "ipadLandscape",
+      "route": "/analytics",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\ipadLandscape\\analytics.png"
+    },
+    {
+      "viewport": "ipadLandscape",
+      "route": "/leader/query",
+      "role": "Division Leader",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\ipadLandscape\\leader_query.png"
+    },
+    {
+      "viewport": "ipadLandscape",
+      "route": "/analytics",
+      "role": "Division Leader",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\ipadLandscape\\analytics.png"
+    },
+    {
+      "viewport": "narrow900",
+      "route": "/",
+      "role": "none",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\narrow900\\landing.png"
+    },
+    {
+      "viewport": "narrow900",
+      "route": "/homepage",
+      "role": "Community Member",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\narrow900\\homepage.png"
+    },
+    {
+      "viewport": "narrow900",
+      "route": "/hub",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\narrow900\\hub.png"
+    },
+    {
+      "viewport": "narrow900",
+      "route": "/tutor",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\narrow900\\tutor.png"
+    },
+    {
+      "viewport": "narrow900",
+      "route": "/planner",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\narrow900\\planner.png"
+    },
+    {
+      "viewport": "narrow900",
+      "route": "/hub",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\narrow900\\hub.png"
+    },
+    {
+      "viewport": "narrow900",
+      "route": "/family/support",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\narrow900\\family_support.png"
+    },
+    {
+      "viewport": "narrow900",
+      "route": "/homepage",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\narrow900\\homepage.png"
+    },
+    {
+      "viewport": "narrow900",
+      "route": "/staff/insights",
+      "role": "Teacher",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\narrow900\\staff_insights.png"
+    },
+    {
+      "viewport": "narrow900",
+      "route": "/schedule",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\narrow900\\schedule.png"
+    },
+    {
+      "viewport": "narrow900",
+      "route": "/schedule/analysis",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\narrow900\\schedule_analysis.png"
+    },
+    {
+      "viewport": "narrow900",
+      "route": "/analytics",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\narrow900\\analytics.png"
+    },
+    {
+      "viewport": "narrow900",
+      "route": "/leader/query",
+      "role": "Division Leader",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\narrow900\\leader_query.png"
+    },
+    {
+      "viewport": "narrow900",
+      "route": "/analytics",
+      "role": "Division Leader",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\narrow900\\analytics.png"
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/",
+      "role": "none",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\mobile390\\landing.png"
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/homepage",
+      "role": "Community Member",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\mobile390\\homepage.png"
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/hub",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\mobile390\\hub.png"
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/tutor",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\mobile390\\tutor.png"
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/planner",
+      "role": "Student",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\mobile390\\planner.png"
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/hub",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\mobile390\\hub.png"
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/family/support",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\mobile390\\family_support.png"
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/homepage",
+      "role": "Parent",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\mobile390\\homepage.png"
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/staff/insights",
+      "role": "Teacher",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\mobile390\\staff_insights.png"
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/schedule",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\mobile390\\schedule.png"
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/schedule/analysis",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\mobile390\\schedule_analysis.png"
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/analytics",
+      "role": "Building Administrator",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\mobile390\\analytics.png"
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/leader/query",
+      "role": "Division Leader",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\mobile390\\leader_query.png"
+    },
+    {
+      "viewport": "mobile390",
+      "route": "/analytics",
+      "role": "Division Leader",
+      "status": "PASS",
+      "issues": [],
+      "screenshot": "screenshots\\responsive\\mobile390\\analytics.png"
+    }
+  ]
+}

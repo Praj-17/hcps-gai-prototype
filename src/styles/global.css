@@ -61,6 +61,8 @@ img, svg {
   max-width: none;
   margin: 0;
   padding: 1.25rem 1.5rem 3rem;
+  min-width: 0;
+  overflow-x: clip;
 }
 
 .app-body--with-nav .app-main {
@@ -139,6 +141,13 @@ img, svg {
   box-shadow: var(--shadow-card);
   border: 1px solid var(--color-gray-100);
   padding: 1.25rem;
+  min-width: 0;
+}
+
+.card.table-scroll,
+.card:has(.data-table) {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .chip {
@@ -238,8 +247,14 @@ img, svg {
 
 .grid-3 {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 1rem;
+}
+
+@media (max-width: 1366px) {
+  .grid-3 {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
 }
 
 .progress-bar {
@@ -259,6 +274,7 @@ img, svg {
 
 .data-table {
   width: 100%;
+  min-width: 640px;
   border-collapse: collapse;
   font-size: 0.9rem;
 }
@@ -337,6 +353,16 @@ img, svg {
   border-top: 3px solid var(--color-ai-accent);
 }
 .kpi-tile.kpi-accent-ai .kpi-value { color: var(--color-ai-accent); }
+
+@media (max-width: 1366px) {
+  .app-main {
+    padding: 1.15rem 1.25rem 2.5rem;
+  }
+
+  .app-body--with-nav .app-main {
+    padding: 1.15rem 1.25rem 2.5rem;
+  }
+}
 
 @media (max-width: 768px) {
   .app-main {

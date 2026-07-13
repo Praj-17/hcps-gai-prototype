@@ -1,11 +1,13 @@
 .mock-home {
-  margin: -1.5rem -1.25rem 0;
+  width: 100%;
+  min-width: 0;
 }
 
 .hero {
   background: linear-gradient(135deg, var(--color-hcps-navy-900), var(--color-hcps-navy-500));
   color: white;
   padding: 2.5rem 1.5rem 1.5rem;
+  border-radius: var(--radius-md);
 }
 
 .hero-content {
@@ -13,7 +15,19 @@
   margin: 0 0 1.25rem;
   display: flex;
   gap: 1rem;
-  align-items: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.hero-content > div {
+  flex: 1 1 12rem;
+  min-width: 0;
+}
+
+.hero-content h1,
+.hero-content p {
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .hero-nav {
@@ -57,7 +71,7 @@
   position: fixed;
   right: 1.5rem;
   bottom: 5rem;
-  width: min(400px, calc(100vw - 2rem));
+  width: min(400px, calc(100vw - 20rem));
   height: min(560px, calc(100vh - 7rem));
   background: white;
   border-radius: var(--radius-lg);

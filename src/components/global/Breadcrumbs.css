@@ -1,5 +1,15 @@
 .breadcrumbs {
-  margin-bottom: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.breadcrumbs + * .use-case-badge,
+.breadcrumbs + .use-case-badge {
+  margin-top: 0;
+}
+
+.app-main > .use-case-badge:first-of-type,
+.app-main > *:first-child .use-case-badge:first-child {
+  margin-top: 0;
 }
 
 .breadcrumbs-list {
