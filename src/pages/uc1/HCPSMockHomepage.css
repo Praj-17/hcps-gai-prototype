@@ -50,6 +50,23 @@
   padding: 0 0.25rem;
 }
 
+.ask-hcps-card {
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.ask-hcps-card:hover {
+  border-color: var(--color-hcps-teal-500);
+  box-shadow: 0 8px 24px rgba(0, 122, 135, 0.15);
+  transform: translateY(-2px);
+}
+
+.ask-hcps-card:focus-visible {
+  outline: 2px solid var(--color-hcps-teal-500);
+  outline-offset: 2px;
+}
+
 .chat-launcher {
   position: fixed;
   right: 1.5rem;

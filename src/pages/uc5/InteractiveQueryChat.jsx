@@ -55,6 +55,8 @@ export default function InteractiveQueryChat() {
   }, [currentLanguage, lastAi]);
 
   const handleSend = async ({ text, translations, chipId }) => {
+    setRootCause(null);
+    setActiveSource(null);
     appendMessage(SCREEN_ID, {
       id: `u-${Date.now()}`,
       role: 'user',

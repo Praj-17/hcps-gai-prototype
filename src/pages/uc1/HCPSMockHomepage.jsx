@@ -96,6 +96,15 @@ export default function HCPSMockHomepage() {
 
   const transcript = messages.map((m) => `${m.role.toUpperCase()}: ${m.text}`).join('\n');
 
+  const openChat = () => setOpen(true);
+
+  const handleAskCardKeyDown = (event) => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      openChat();
+    }
+  };
+
   return (
     <div className="mock-home">
       <UseCaseBadge number={1} />
@@ -126,9 +135,16 @@ export default function HCPSMockHomepage() {
           <h3>Students</h3>
           <p>Academics, athletics, and career pathways.</p>
         </article>
-        <article className="card">
+        <article
+          className="card ask-hcps-card"
+          role="button"
+          tabIndex={0}
+          aria-label="Open Ask HCPS chat"
+          onClick={openChat}
+          onKeyDown={handleAskCardKeyDown}
+        >
           <h3>Ask HCPS</h3>
-          <p>Use the chat button for policy questions — powered by the HCPS GAI assistant.</p>
+          <p>Ask policy and calendar questions — powered by the HCPS GAI assistant.</p>
         </article>
       </section>
 
@@ -137,7 +153,7 @@ export default function HCPSMockHomepage() {
         type="button"
         className="chat-launcher"
         aria-label="Ask HCPS"
-        onClick={() => setOpen(true)}
+        onClick={openChat}
       >
         <MessageCircle size={22} /> Ask HCPS
       </button>

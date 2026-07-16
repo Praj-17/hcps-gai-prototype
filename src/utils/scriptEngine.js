@@ -34,6 +34,13 @@ function enrichMessage(msg) {
   };
 }
 
+function nextNonCorrectionIndex(turns, fromIndex) {
+  for (let i = fromIndex + 1; i < turns.length; i += 1) {
+    if (!turns[i]?.isCorrection) return i;
+  }
+  return null;
+}
+
 function findMultiTurn(convo, input, state) {
   const turns = convo.turns || [];
   if (!turns.length) return null;
@@ -47,23 +54,23 @@ function findMultiTurn(convo, input, state) {
     if (correction) {
       return {
         message: enrichMessage(asAiMessage(correction.aiResponse)),
-        newState: { convoId, turnIndex: state.turnIndex },
+        conversationState: { convoId, turnIndex: state.turnIndex },
       };
     }
 
-    const nextIdx = state.turnIndex + 1;
-    const nextTurn = turns[nextIdx];
+    const nextIdx = nextNonCorrectionIndex(turns, state.turnIndex);
+    const nextTurn = nextIdx != null ? turns[nextIdx] : null;
     if (nextTurn && inputMatches(input, nextTurn.triggers || [])) {
       return {
         message: enrichMessage(asAiMessage(nextTurn.aiResponse)),
-        newState: { convoId, turnIndex: nextIdx },
+        conversationState: { convoId, turnIndex: nextIdx },
       };
     }
 
     if (convo.wrongStepResponse) {
       return {
         message: enrichMessage(asAiMessage(convo.wrongStepResponse)),
-        newState: { convoId, turnIndex: state.turnIndex },
+        conversationState: { convoId, turnIndex: state.turnIndex },
       };
     }
     return null;
@@ -76,7 +83,7 @@ function findMultiTurn(convo, input, state) {
   if (entryHit) {
     return {
       message: enrichMessage(asAiMessage(turns[0].aiResponse)),
-      newState: { convoId, turnIndex: 0 },
+      conversationState: { convoId, turnIndex: 0 },
     };
   }
   return null;
