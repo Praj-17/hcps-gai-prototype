@@ -42,7 +42,7 @@ Follow Attachment J order: **UC1 → UC2 → UC3 → UC4 → UC5**, then governa
 
 **Parent:**
 1. Switch role → **Parent / Guardian** → **Family Support**
-2. Toggle **Tiếng Việt** — categories, follow-ups, and resource cards render in Vietnamese
+2. Header language → **Tiếng Việt** (or any of the six languages) — categories, follow-ups, and resource cards localize in-session
 3. Academic → Homework help → view tagged resources (Division-based / Strategy)
 
 ## UC4 — Master Scheduling & Data Analysis (Building Admin)

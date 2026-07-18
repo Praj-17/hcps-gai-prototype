@@ -4,6 +4,7 @@
   "home": "Home",
   "analytics": "Analytics & Audit",
   "responsibleAI": "Responsible AI",
+  "models": "Models",
   "send": "Send",
   "language": "Language",
   "aiDisclosure": "You're chatting with an AI assistant, not an HCPS staff member.",
@@ -30,5 +31,17 @@
   "gradeBandMiddle": "Middle (6–8)",
   "gradeBandHigh": "High (9–12)",
   "gradeBandContinue": "Start tutoring",
-  "printPlan": "Print plan"
+  "printPlan": "Print plan",
+  "signedInAs": "Signed in as",
+  "featureAskHcps": "Ask HCPS",
+  "featureTutor": "GAI Tutor",
+  "featurePlanner": "Academic & Career Planner",
+  "featureFamily": "Family Support",
+  "featureInsights": "Student Insights",
+  "featureSchedule": "Master Schedule Builder",
+  "featureAnalysis": "Data Analysis",
+  "featureAnalytics": "Analytics & Audit",
+  "featureLeader": "Division Decision Support",
+  "breadcrumbPage": "Page",
+  "brandSubtitle": "Generative AI Solution"
 }

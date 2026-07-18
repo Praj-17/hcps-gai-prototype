@@ -3,16 +3,28 @@ import { Shield, Settings } from 'lucide-react';
 import PlaceholderSeal from './PlaceholderSeal';
 import LanguageSelector from './LanguageSelector';
 import { useAppState } from '../../context/AppStateContext';
+import { uiString } from '../../utils/i18n';
 import './Header.css';
 
+/** Surfaces with Models / Responsible AI panels. */
 const AI_PATHS = ['/homepage', '/tutor', '/planner', '/family/support', '/leader/query', '/staff/insights'];
 
+/** Surfaces where content actually localizes — language selector only here. */
+const LANG_PATHS = ['/homepage', '/tutor', '/family/support', '/leader/query'];
+
 export default function Header() {
-  const { currentRole, ROLE_LABELS, setResponsibleAIPanelOpen, setModelRoutingOpen, clearRole } =
-    useAppState();
+  const {
+    currentRole,
+    ROLE_LABELS,
+    currentLanguage,
+    setResponsibleAIPanelOpen,
+    setModelRoutingOpen,
+    clearRole,
+  } = useAppState();
   const location = useLocation();
   const navigate = useNavigate();
-  const showLang = AI_PATHS.some((p) => location.pathname.startsWith(p));
+  const showLang = LANG_PATHS.some((p) => location.pathname.startsWith(p));
+  const showAiPanels = AI_PATHS.some((p) => location.pathname.startsWith(p));
   const showAnalytics = currentRole === 'buildingAdmin' || currentRole === 'divisionLeader';
   const homePath = '/hub';
 
@@ -28,35 +40,35 @@ export default function Header() {
           <PlaceholderSeal size={36} />
           <div>
             <strong>Henrico County Public Schools</strong>
-            <span>Generative AI Solution</span>
+            <span>{uiString('brandSubtitle', currentLanguage)}</span>
           </div>
         </Link>
         <nav className="header-nav" aria-label="Primary">
           <Link to="/" onClick={() => clearRole()}>
-            Switch Role
+            {uiString('switchRole', currentLanguage)}
           </Link>
         </nav>
         <div className="header-utils">
           {showLang && <LanguageSelector />}
-          {(showLang || showAnalytics) && (
+          {(showAiPanels || showAnalytics) && (
             <>
               <button
                 type="button"
                 className="header-rai-btn"
-                aria-label="Model routing"
+                aria-label={uiString('models', currentLanguage)}
                 onClick={() => setModelRoutingOpen(true)}
               >
                 <Settings size={16} aria-hidden="true" />
-                <span className="header-btn-label">Models</span>
+                <span className="header-btn-label">{uiString('models', currentLanguage)}</span>
               </button>
               <button
                 type="button"
                 className="header-rai-btn"
-                aria-label="Responsible AI"
+                aria-label={uiString('responsibleAI', currentLanguage)}
                 onClick={() => setResponsibleAIPanelOpen(true)}
               >
                 <Shield size={16} aria-hidden="true" />
-                <span className="header-btn-label">Responsible AI</span>
+                <span className="header-btn-label">{uiString('responsibleAI', currentLanguage)}</span>
               </button>
             </>
           )}
@@ -65,7 +77,7 @@ export default function Header() {
               type="button"
               className="role-badge"
               onClick={goSwitchRole}
-              aria-label={`Switch role — currently ${ROLE_LABELS[currentRole]}`}
+              aria-label={`${uiString('switchRole', currentLanguage)} — ${ROLE_LABELS[currentRole]}`}
             >
               {ROLE_LABELS[currentRole]}
             </button>

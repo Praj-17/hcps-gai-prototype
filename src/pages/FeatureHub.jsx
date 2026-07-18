@@ -3,10 +3,11 @@ import { Link, Navigate, useNavigate } from 'react-router-dom';
 import UseCaseBadge from '../components/global/UseCaseBadge';
 import { useAppState } from '../context/AppStateContext';
 import { getFeaturesForRole } from '../data/roleFeatures';
+import { uiString } from '../utils/i18n';
 import './FeatureHub.css';
 
 export default function FeatureHub() {
-  const { currentRole, ROLE_LABELS } = useAppState();
+  const { currentRole, ROLE_LABELS, currentLanguage } = useAppState();
   const navigate = useNavigate();
   const features = getFeaturesForRole(currentRole);
 
@@ -49,7 +50,7 @@ export default function FeatureHub() {
               <div className="feature-card-icon" aria-hidden="true">
                 <Icon size={28} />
               </div>
-              <h2>{feature.title}</h2>
+              <h2>{feature.titleKey ? uiString(feature.titleKey, currentLanguage) : feature.title}</h2>
               <p>{feature.description}</p>
               <span className="feature-card-cta">Open →</span>
             </Link>

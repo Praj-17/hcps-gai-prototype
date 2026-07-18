@@ -2,28 +2,34 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { ChevronRight } from 'lucide-react';
 import { useAppState } from '../../context/AppStateContext';
 import { getFeaturesForRole } from '../../data/roleFeatures';
+import { uiString } from '../../utils/i18n';
 import './Breadcrumbs.css';
 
-const PATH_LABELS = {
-  '/hub': 'Home',
-  '/homepage': 'Ask HCPS',
-  '/tutor': 'GAI Tutor',
-  '/planner': 'Academic & Career Planner',
-  '/staff/insights': 'Student Insights',
-  '/family/support': 'Family Support',
-  '/schedule': 'Master Schedule Builder',
-  '/schedule/analysis': 'Data Analysis',
-  '/leader/query': 'Division Decision Support',
-  '/analytics': 'Analytics & Audit',
+const PATH_KEYS = {
+  '/hub': 'home',
+  '/homepage': 'featureAskHcps',
+  '/tutor': 'featureTutor',
+  '/planner': 'featurePlanner',
+  '/staff/insights': 'featureInsights',
+  '/family/support': 'featureFamily',
+  '/schedule': 'featureSchedule',
+  '/schedule/analysis': 'featureAnalysis',
+  '/leader/query': 'featureLeader',
+  '/analytics': 'featureAnalytics',
 };
 
 export default function Breadcrumbs() {
-  const { currentRole, ROLE_LABELS, clearRole } = useAppState();
+  const { currentRole, ROLE_LABELS, clearRole, currentLanguage } = useAppState();
   const location = useLocation();
   const navigate = useNavigate();
   const pathname = location.pathname;
 
   if (!currentRole || pathname === '/') return null;
+
+  const pathLabel = (path) => {
+    const key = PATH_KEYS[path];
+    return key ? uiString(key, currentLanguage) : uiString('breadcrumbPage', currentLanguage);
+  };
 
   const goSwitchRole = () => {
     clearRole();
@@ -40,20 +46,21 @@ export default function Breadcrumbs() {
   ];
 
   if (pathname === '/hub') {
-    crumbs.push({ label: 'Home', to: null });
+    crumbs.push({ label: uiString('home', currentLanguage), to: null });
   } else if (feature) {
-    crumbs.push({ label: 'Home', to: '/hub' });
-    const label = PATH_LABELS[pathname] || feature.title;
+    crumbs.push({ label: uiString('home', currentLanguage), to: '/hub' });
+    const label = pathLabel(pathname) || (feature.titleKey
+      ? uiString(feature.titleKey, currentLanguage)
+      : feature.title);
     crumbs.push({ label, to: null });
     if (pathname === '/schedule/analysis') {
-      // Replace last with nested trail: Schedule → Analysis
       crumbs.pop();
-      crumbs.push({ label: 'Master Schedule Builder', to: '/schedule' });
-      crumbs.push({ label: 'Data Analysis', to: null });
+      crumbs.push({ label: pathLabel('/schedule'), to: '/schedule' });
+      crumbs.push({ label: pathLabel('/schedule/analysis'), to: null });
     }
   } else {
-    crumbs.push({ label: 'Home', to: '/hub' });
-    crumbs.push({ label: PATH_LABELS[pathname] || 'Page', to: null });
+    crumbs.push({ label: uiString('home', currentLanguage), to: '/hub' });
+    crumbs.push({ label: pathLabel(pathname), to: null });
   }
 
   return (

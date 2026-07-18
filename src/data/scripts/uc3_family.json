@@ -1,142 +1,503 @@
 {
   "categories": {
     "Academic": {
-      "labelVi": "Học thuật",
+      "label": {
+        "en": "Academic",
+        "es": "Académico",
+        "ar": "أكاديمي",
+        "prs": "علمی",
+        "pt": "Académico",
+        "vi": "Học thuật"
+      },
       "followUps": [
-        { "en": "Homework help", "vi": "Giúp bài tập về nhà" },
-        { "en": "Reading support", "vi": "Hỗ trợ đọc hiểu" },
-        { "en": "Math anxiety", "vi": "Lo lắng về toán" },
-        { "en": "Organization", "vi": "Kỹ năng tổ chức" }
+        {
+          "en": "Homework help",
+          "es": "Ayuda con la tarea",
+          "ar": "مساعدة في الواجبات",
+          "prs": "کمک در کارهای خانگی",
+          "pt": "Ajuda com deveres",
+          "vi": "Giúp bài tập về nhà"
+        },
+        {
+          "en": "Reading support",
+          "es": "Apoyo en lectura",
+          "ar": "دعم القراءة",
+          "prs": "حمایت از خواندن",
+          "pt": "Apoio à leitura",
+          "vi": "Hỗ trợ đọc hiểu"
+        },
+        {
+          "en": "Math anxiety",
+          "es": "Ansiedad ante las matemáticas",
+          "ar": "قلق من الرياضيات",
+          "prs": "اضطراب از ریاضی",
+          "pt": "Ansiedade com matemática",
+          "vi": "Lo lắng về toán"
+        },
+        {
+          "en": "Organization",
+          "es": "Organización",
+          "ar": "التنظيم",
+          "prs": "سازماندهی",
+          "pt": "Organização",
+          "vi": "Kỹ năng tổ chức"
+        }
       ],
       "resources": [
         {
-          "title": "HCPS Family Resource Center — schedule a meeting",
-          "titleVi": "Trung tâm Tài nguyên Gia đình HCPS — đặt lịch hẹn",
+          "title": {
+            "en": "HCPS Family Resource Center — schedule a meeting",
+            "es": "Centro de Recursos Familiares de HCPS — programe una reunión",
+            "ar": "مركز موارد الأسرة في HCPS — حدد موعدًا",
+            "prs": "مرکز منابع خانواده HCPS — تعیین وقت ملاقات",
+            "pt": "Centro de Recursos Familiares da HCPS — agende uma reunião",
+            "vi": "Trung tâm Tài nguyên Gia đình HCPS — đặt lịch hẹn"
+          },
           "type": "division",
-          "blurb": "One-on-one guidance for academic support strategies.",
-          "blurbVi": "Hướng dẫn một-một về chiến lược hỗ trợ học thuật."
+          "blurb": {
+            "en": "One-on-one guidance for academic support strategies.",
+            "es": "Orientación individual sobre estrategias de apoyo académico.",
+            "ar": "إرشاد فردي لاستراتيجيات الدعم الأكاديمي.",
+            "prs": "راهنمایی یک‌به‌یک برای راهبردهای حمایت علمی.",
+            "pt": "Orientação individual sobre estratégias de apoio académico.",
+            "vi": "Hướng dẫn một-một về chiến lược hỗ trợ học thuật."
+          }
         },
         {
-          "title": "Peer tutoring at your school",
-          "titleVi": "Gia sư đồng trang lứa tại trường",
+          "title": {
+            "en": "Peer tutoring at your school",
+            "es": "Tutoría entre pares en su escuela",
+            "ar": "دروس خصوصية من الأقران في مدرستك",
+            "prs": "تدریس همتا در مکتب شما",
+            "pt": "Tutoria entre pares na sua escola",
+            "vi": "Gia sư đồng trang lứa tại trường"
+          },
           "type": "division",
-          "blurb": "Ask the counseling office about after-school peer tutors.",
-          "blurbVi": "Hỏi văn phòng tư vấn về gia sư sau giờ học."
+          "blurb": {
+            "en": "Ask the counseling office about after-school peer tutors.",
+            "es": "Consulte la oficina de orientación sobre tutores después de clases.",
+            "ar": "اسأل مكتب الإرشاد عن مدرسين أقران بعد الدوام.",
+            "prs": "از دفتر مشاوره درباره معلمان همتا پس از مکتب بپرسید.",
+            "pt": "Pergunte ao gabinete de aconselhamento sobre tutores após as aulas.",
+            "vi": "Hỏi văn phòng tư vấn về gia sư sau giờ học."
+          }
         },
         {
-          "title": "Study skills checklist (general strategy)",
-          "titleVi": "Danh sách kỹ năng học tập (chiến lược chung)",
+          "title": {
+            "en": "Study skills checklist (general strategy)",
+            "es": "Lista de habilidades de estudio (estrategia general)",
+            "ar": "قائمة مهارات الدراسة (استراتيجية عامة)",
+            "prs": "فهرست مهارت‌های مطالعه (راهبرد عمومی)",
+            "pt": "Lista de competências de estudo (estratégia geral)",
+            "vi": "Danh sách kỹ năng học tập (chiến lược chung)"
+          },
           "type": "strategy",
-          "blurb": "15-minute nightly review + planned breaks.",
-          "blurbVi": "Ôn tập 15 phút mỗi tối + nghỉ giải lao có kế hoạch."
+          "blurb": {
+            "en": "15-minute nightly review + planned breaks.",
+            "es": "Repaso nocturno de 15 minutos + descansos planificados.",
+            "ar": "مراجعة ليلية لمدة 15 دقيقة + فترات راحة مخططة.",
+            "prs": "مرور شبانه ۱۵ دقیقه‌ای + استراحت‌های برنامه‌ریزی‌شده.",
+            "pt": "Revisão noturna de 15 minutos + pausas planeadas.",
+            "vi": "Ôn tập 15 phút mỗi tối + nghỉ giải lao có kế hoạch."
+          }
         },
         {
-          "title": "Public library homework clubs",
-          "titleVi": "Câu lạc bộ bài tập tại thư viện công cộng",
+          "title": {
+            "en": "Public library homework clubs",
+            "es": "Clubes de tarea en la biblioteca pública",
+            "ar": "نوادي الواجبات في المكتبة العامة",
+            "prs": "باشگاه‌های تکالیف در کتابخانه عمومی",
+            "pt": "Clubes de deveres na biblioteca pública",
+            "vi": "Câu lạc bộ bài tập tại thư viện công cộng"
+          },
           "type": "strategy",
-          "blurb": "Free afternoon homework support at county libraries.",
-          "blurbVi": "Hỗ trợ bài tập miễn phí buổi chiều tại thư viện quận."
+          "blurb": {
+            "en": "Free afternoon homework support at county libraries.",
+            "es": "Apoyo gratuito por la tarde en las bibliotecas del condado.",
+            "ar": "دعم مجاني للواجبات بعد الظهر في مكتبات المقاطعة.",
+            "prs": "حمایت رایگان تکالیف بعدازظهر در کتابخانه‌های شهرستان.",
+            "pt": "Apoio gratuito aos deveres à tarde nas bibliotecas do condado.",
+            "vi": "Hỗ trợ bài tập miễn phí buổi chiều tại thư viện quận."
+          }
         }
       ]
     },
     "Behavioral": {
-      "labelVi": "Hành vi",
+      "label": {
+        "en": "Behavioral",
+        "es": "Conductual",
+        "ar": "سلوكي",
+        "prs": "رفتاری",
+        "pt": "Comportamental",
+        "vi": "Hành vi"
+      },
       "followUps": [
-        { "en": "Focus", "vi": "Tập trung" },
-        { "en": "Peer conflict", "vi": "Xung đột với bạn bè" },
-        { "en": "Anxiety at school", "vi": "Lo âu ở trường" },
-        { "en": "Home routines", "vi": "Thói quen tại nhà" }
+        {
+          "en": "Focus",
+          "es": "Concentración",
+          "ar": "التركيز",
+          "prs": "تمرکز",
+          "pt": "Concentração",
+          "vi": "Tập trung"
+        },
+        {
+          "en": "Peer conflict",
+          "es": "Conflicto entre compañeros",
+          "ar": "نزاع مع الأقران",
+          "prs": "درگیری با همسالان",
+          "pt": "Conflito entre pares",
+          "vi": "Xung đột với bạn bè"
+        },
+        {
+          "en": "Anxiety at school",
+          "es": "Ansiedad en la escuela",
+          "ar": "القلق في المدرسة",
+          "prs": "اضطراب در مکتب",
+          "pt": "Ansiedade na escola",
+          "vi": "Lo âu ở trường"
+        },
+        {
+          "en": "Home routines",
+          "es": "Rutinas en casa",
+          "ar": "روتين المنزل",
+          "prs": "روال‌های خانه",
+          "pt": "Rotinas em casa",
+          "vi": "Thói quen tại nhà"
+        }
       ],
       "resources": [
         {
-          "title": "School counselor consultation",
-          "titleVi": "Tư vấn với cố vấn học đường",
+          "title": {
+            "en": "School counselor consultation",
+            "es": "Consulta con el consejero escolar",
+            "ar": "استشارة المرشد المدرسي",
+            "prs": "مشاوره با مشاور مکتب",
+            "pt": "Consulta com o conselheiro escolar",
+            "vi": "Tư vấn với cố vấn học đường"
+          },
           "type": "division",
-          "blurb": "Request a confidential check-in through the front office.",
-          "blurbVi": "Yêu cầu buổi trao đổi bảo mật qua văn phòng trường."
+          "blurb": {
+            "en": "Request a confidential check-in through the front office.",
+            "es": "Solicite una reunión confidencial a través de la oficina principal.",
+            "ar": "اطلب مقابلة سرية عبر المكتب الأمامي.",
+            "prs": "از طریق دفتر جلو یک جلسه محرمانه درخواست کنید.",
+            "pt": "Peça um encontro confidencial através do gabinete principal.",
+            "vi": "Yêu cầu buổi trao đổi bảo mật qua văn phòng trường."
+          }
         },
         {
-          "title": "Social-emotional learning tip sheet",
-          "titleVi": "Tài liệu kỹ năng xã hội-cảm xúc",
+          "title": {
+            "en": "Social-emotional learning tip sheet",
+            "es": "Guía de aprendizaje socioemocional",
+            "ar": "ورقة نصائح للتعلم الاجتماعي العاطفي",
+            "prs": "برگه نکات یادگیری اجتماعی-عاطفی",
+            "pt": "Folha de dicas de aprendizagem socioemocional",
+            "vi": "Tài liệu kỹ năng xã hội-cảm xúc"
+          },
           "type": "strategy",
-          "blurb": "Calm-down cascade and expected behavior conversation starters.",
-          "blurbVi": "Các bước bình tĩnh và cách bắt đầu trò chuyện về hành vi mong đợi."
+          "blurb": {
+            "en": "Calm-down cascade and expected behavior conversation starters.",
+            "es": "Pasos para calmarse e ideas para hablar sobre la conducta esperada.",
+            "ar": "خطوات للتهدئة ونقاط بدء محادثة حول السلوك المتوقع.",
+            "prs": "مراحل آرام‌شدن و شروع گفتگو درباره رفتار مورد انتظار.",
+            "pt": "Passos para acalmar e ideias para falar sobre o comportamento esperado.",
+            "vi": "Các bước bình tĩnh và cách bắt đầu trò chuyện về hành vi mong đợi."
+          }
         },
         {
-          "title": "HCPS Family Resource Center",
-          "titleVi": "Trung tâm Tài nguyên Gia đình HCPS",
+          "title": {
+            "en": "HCPS Family Resource Center",
+            "es": "Centro de Recursos Familiares de HCPS",
+            "ar": "مركز موارد الأسرة في HCPS",
+            "prs": "مرکز منابع خانواده HCPS",
+            "pt": "Centro de Recursos Familiares da HCPS",
+            "vi": "Trung tâm Tài nguyên Gia đình HCPS"
+          },
           "type": "division",
-          "blurb": "Connect with family engagement specialists.",
-          "blurbVi": "Kết nối với chuyên viên hỗ trợ gia đình."
+          "blurb": {
+            "en": "Connect with family engagement specialists.",
+            "es": "Conéctese con especialistas en participación familiar.",
+            "ar": "تواصل مع متخصصي مشاركة الأسرة.",
+            "prs": "با متخصصان مشارکت خانواده ارتباط بگیرید.",
+            "pt": "Ligue-se a especialistas em envolvimento familiar.",
+            "vi": "Kết nối với chuyên viên hỗ trợ gia đình."
+          }
         }
       ]
     },
     "Special Education": {
-      "labelVi": "Giáo dục đặc biệt",
+      "label": {
+        "en": "Special Education",
+        "es": "Educación especial",
+        "ar": "التربية الخاصة",
+        "prs": "آموزش ویژه",
+        "pt": "Educação especial",
+        "vi": "Giáo dục đặc biệt"
+      },
       "followUps": [
-        { "en": "IEP questions", "vi": "Câu hỏi về IEP" },
-        { "en": "504 plan", "vi": "Kế hoạch 504" },
-        { "en": "Accommodations", "vi": "Điều chỉnh hỗ trợ" },
-        { "en": "Transition", "vi": "Chuyển tiếp" }
+        {
+          "en": "IEP questions",
+          "es": "Preguntas sobre el IEP",
+          "ar": "أسئلة حول خطة IEP",
+          "prs": "سؤالات درباره IEP",
+          "pt": "Perguntas sobre o IEP",
+          "vi": "Câu hỏi về IEP"
+        },
+        {
+          "en": "504 plan",
+          "es": "Plan 504",
+          "ar": "خطة 504",
+          "prs": "برنامه ۵۰۴",
+          "pt": "Plano 504",
+          "vi": "Kế hoạch 504"
+        },
+        {
+          "en": "Accommodations",
+          "es": "Adaptaciones",
+          "ar": "التسهيلات",
+          "prs": "تسهیلات",
+          "pt": "Adaptações",
+          "vi": "Điều chỉnh hỗ trợ"
+        },
+        {
+          "en": "Transition",
+          "es": "Transición",
+          "ar": "الانتقال",
+          "prs": "انتقال",
+          "pt": "Transição",
+          "vi": "Chuyển tiếp"
+        }
       ],
       "resources": [
         {
-          "title": "Exceptional Education family liaison",
-          "titleVi": "Liên hệ gia đình Giáo dục Đặc biệt",
+          "title": {
+            "en": "Exceptional Education family liaison",
+            "es": "Enlace familiar de Educación Excepcional",
+            "ar": "منسق الأسرة للتربية الاستثنائية",
+            "prs": "رابط خانواده آموزش استثنایی",
+            "pt": "Ligação familiar de Educação Excecional",
+            "vi": "Liên hệ gia đình Giáo dục Đặc biệt"
+          },
           "type": "division",
-          "blurb": "Contact your school's special education coordinator.",
-          "blurbVi": "Liên hệ điều phối viên giáo dục đặc biệt tại trường."
+          "blurb": {
+            "en": "Contact your school's special education coordinator.",
+            "es": "Contacte al coordinador de educación especial de su escuela.",
+            "ar": "اتصل بمنسق التربية الخاصة في مدرستك.",
+            "prs": "با هماهنگ‌کننده آموزش ویژه مکتب خود تماس بگیرید.",
+            "pt": "Contacte o coordenador de educação especial da sua escola.",
+            "vi": "Liên hệ điều phối viên giáo dục đặc biệt tại trường."
+          }
         },
         {
-          "title": "Understanding IEPs — parent guide",
-          "titleVi": "Hiểu về IEP — hướng dẫn phụ huynh",
+          "title": {
+            "en": "Understanding IEPs — parent guide",
+            "es": "Entender los IEP — guía para padres",
+            "ar": "فهم خطط IEP — دليل لأولياء الأمور",
+            "prs": "درک IEP — راهنمای والدین",
+            "pt": "Compreender os IEP — guia para pais",
+            "vi": "Hiểu về IEP — hướng dẫn phụ huynh"
+          },
           "type": "strategy",
-          "blurb": "What questions to bring to your next IEP meeting.",
-          "blurbVi": "Những câu hỏi nên mang đến cuộc họp IEP tiếp theo."
+          "blurb": {
+            "en": "What questions to bring to your next IEP meeting.",
+            "es": "Qué preguntas llevar a su próxima reunión del IEP.",
+            "ar": "الأسئلة التي يجب طرحها في اجتماع IEP التالي.",
+            "prs": "چه سؤالاتی را به جلسه بعدی IEP ببرید.",
+            "pt": "Que perguntas levar à próxima reunião do IEP.",
+            "vi": "Những câu hỏi nên mang đến cuộc họp IEP tiếp theo."
+          }
         },
         {
-          "title": "Procedural safeguards overview",
-          "titleVi": "Tổng quan biện pháp bảo vệ thủ tục",
+          "title": {
+            "en": "Procedural safeguards overview",
+            "es": "Resumen de salvaguardas procesales",
+            "ar": "نظرة عامة على الضمانات الإجرائية",
+            "prs": "مروری بر حفاظت‌های رویه‌ای",
+            "pt": "Visão geral das salvaguardas processuais",
+            "vi": "Tổng quan biện pháp bảo vệ thủ tục"
+          },
           "type": "division",
-          "blurb": "Division packet explaining parent rights.",
-          "blurbVi": "Tài liệu quận giải thích quyền của phụ huynh."
+          "blurb": {
+            "en": "Division packet explaining parent rights.",
+            "es": "Paquete de la división que explica los derechos de los padres.",
+            "ar": "حزمة من الإدارة توضح حقوق أولياء الأمور.",
+            "prs": "بسته بخش که حقوق والدین را توضیح می‌دهد.",
+            "pt": "Pacote da divisão que explica os direitos dos pais.",
+            "vi": "Tài liệu quận giải thích quyền của phụ huynh."
+          }
         }
       ]
     },
     "Other": {
-      "labelVi": "Khác",
+      "label": {
+        "en": "Other",
+        "es": "Otro",
+        "ar": "أخرى",
+        "prs": "دیگر",
+        "pt": "Outro",
+        "vi": "Khác"
+      },
       "followUps": [
-        { "en": "Enrollment", "vi": "Ghi danh" },
-        { "en": "Transportation", "vi": "Vận chuyển" },
-        { "en": "Food insecurity", "vi": "Thiếu an toàn thực phẩm" },
-        { "en": "General question", "vi": "Câu hỏi chung" }
+        {
+          "en": "Enrollment",
+          "es": "Inscripción",
+          "ar": "التسجيل",
+          "prs": "ثبت‌نام",
+          "pt": "Matrícula",
+          "vi": "Ghi danh"
+        },
+        {
+          "en": "Transportation",
+          "es": "Transporte",
+          "ar": "النقل",
+          "prs": "حمل‌ونقل",
+          "pt": "Transporte",
+          "vi": "Vận chuyển"
+        },
+        {
+          "en": "Food insecurity",
+          "es": "Inseguridad alimentaria",
+          "ar": "انعدام الأمن الغذائي",
+          "prs": "ناامنی غذایی",
+          "pt": "Insegurança alimentar",
+          "vi": "Thiếu an toàn thực phẩm"
+        },
+        {
+          "en": "General question",
+          "es": "Pregunta general",
+          "ar": "سؤال عام",
+          "prs": "سؤال عمومی",
+          "pt": "Pergunta geral",
+          "vi": "Câu hỏi chung"
+        }
       ],
       "resources": [
         {
-          "title": "HCPS Family Resource Center",
-          "titleVi": "Trung tâm Tài nguyên Gia đình HCPS",
+          "title": {
+            "en": "HCPS Family Resource Center",
+            "es": "Centro de Recursos Familiares de HCPS",
+            "ar": "مركز موارد الأسرة في HCPS",
+            "prs": "مرکز منابع خانواده HCPS",
+            "pt": "Centro de Recursos Familiares da HCPS",
+            "vi": "Trung tâm Tài nguyên Gia đình HCPS"
+          },
           "type": "division",
-          "blurb": "Start here for most non-academic family needs.",
-          "blurbVi": "Bắt đầu tại đây cho hầu hết nhu cầu gia đình phi học thuật."
+          "blurb": {
+            "en": "Start here for most non-academic family needs.",
+            "es": "Comience aquí para la mayoría de las necesidades familiares no académicas.",
+            "ar": "ابدأ هنا لمعظم احتياجات الأسرة غير الأكاديمية.",
+            "prs": "برای بیشتر نیازهای غیرعلمی خانواده از اینجا شروع کنید.",
+            "pt": "Comece aqui para a maioria das necessidades familiares não académicas.",
+            "vi": "Bắt đầu tại đây cho hầu hết nhu cầu gia đình phi học thuật."
+          }
         },
         {
-          "title": "School front office",
-          "titleVi": "Văn phòng trường",
+          "title": {
+            "en": "School front office",
+            "es": "Oficina principal de la escuela",
+            "ar": "المكتب الأمامي للمدرسة",
+            "prs": "دفتر جلو مکتب",
+            "pt": "Gabinete principal da escola",
+            "vi": "Văn phòng trường"
+          },
           "type": "division",
-          "blurb": "Your school can route you to the right staff member.",
-          "blurbVi": "Trường có thể chuyển bạn đến nhân viên phù hợp."
+          "blurb": {
+            "en": "Your school can route you to the right staff member.",
+            "es": "Su escuela puede dirigirlo al miembro del personal adecuado.",
+            "ar": "يمكن لمدرستك توجيهك إلى الموظف المناسب.",
+            "prs": "مکتب شما می‌تواند شما را به کارمند مناسب هدایت کند.",
+            "pt": "A sua escola pode encaminhá-lo para o funcionário certo.",
+            "vi": "Trường có thể chuyển bạn đến nhân viên phù hợp."
+          }
         },
         {
-          "title": "Community resource directory",
-          "titleVi": "Danh mục tài nguyên cộng đồng",
+          "title": {
+            "en": "Community resource directory",
+            "es": "Directorio de recursos comunitarios",
+            "ar": "دليل موارد المجتمع",
+            "prs": "فهرست منابع جامعه",
+            "pt": "Diretório de recursos comunitários",
+            "vi": "Danh mục tài nguyên cộng đồng"
+          },
           "type": "strategy",
-          "blurb": "Local food, health, and after-school listings.",
-          "blurbVi": "Danh sách thực phẩm, y tế và chương trình sau giờ học địa phương."
+          "blurb": {
+            "en": "Local food, health, and after-school listings.",
+            "es": "Listados locales de alimentos, salud y actividades después de clases.",
+            "ar": "قوائم محلية للغذاء والصحة وبرامج ما بعد الدوام.",
+            "prs": "فهرست‌های محلی غذا، بهداشت و برنامه‌های پس از مکتب.",
+            "pt": "Listagens locais de alimentação, saúde e atividades após as aulas.",
+            "vi": "Danh sách thực phẩm, y tế và chương trình sau giờ học địa phương."
+          }
         }
       ]
     }
   },
   "uiTranslations": {
+    "en": {
+      "title": "Family Support",
+      "step1": "What kind of support are you looking for?",
+      "step2": "Tell us a bit more",
+      "submit": "See resources",
+      "outputTitle": "Suggested resources",
+      "divisionTag": "Division-based",
+      "strategyTag": "Strategy",
+      "subtitle": "Answer each section below — suggested resources appear at the end.",
+      "selectCategoryHint": "Select a support type above to see follow-up options.",
+      "startOver": "Start over",
+      "allFeatures": "← All features"
+    },
+    "es": {
+      "title": "Apoyo familiar",
+      "step1": "¿Qué tipo de apoyo está buscando?",
+      "step2": "Cuéntenos un poco más",
+      "submit": "Ver recursos",
+      "outputTitle": "Recursos sugeridos",
+      "divisionTag": "Basado en la división",
+      "strategyTag": "Estrategia",
+      "subtitle": "Responda cada sección a continuación — los recursos sugeridos aparecen al final.",
+      "selectCategoryHint": "Seleccione un tipo de apoyo arriba para ver opciones de seguimiento.",
+      "startOver": "Empezar de nuevo",
+      "allFeatures": "← Todas las funciones"
+    },
+    "ar": {
+      "title": "دعم الأسرة",
+      "step1": "ما نوع الدعم الذي تبحث عنه؟",
+      "step2": "أخبرنا بالمزيد قليلاً",
+      "submit": "عرض الموارد",
+      "outputTitle": "الموارد المقترحة",
+      "divisionTag": "من الإدارة",
+      "strategyTag": "استراتيجية",
+      "subtitle": "أجب عن كل قسم أدناه — تظهر الموارد المقترحة في النهاية.",
+      "selectCategoryHint": "اختر نوع الدعم أعلاه لرؤية خيارات المتابعة.",
+      "startOver": "البدء من جديد",
+      "allFeatures": "← جميع الميزات"
+    },
+    "prs": {
+      "title": "حمایت خانواده",
+      "step1": "به دنبال چه نوع حمایتی هستید؟",
+      "step2": "کمی بیشتر بگویید",
+      "submit": "مشاهده منابع",
+      "outputTitle": "منابع پیشنهادی",
+      "divisionTag": "مبتنی بر بخش",
+      "strategyTag": "راهبرد",
+      "subtitle": "هر بخش زیر را پاسخ دهید — منابع پیشنهادی در پایان ظاهر می‌شوند.",
+      "selectCategoryHint": "نوع حمایت را در بالا انتخاب کنید تا گزینه‌های بعدی را ببینید.",
+      "startOver": "شروع دوباره",
+      "allFeatures": "← همه ویژگی‌ها"
+    },
+    "pt": {
+      "title": "Apoio familiar",
+      "step1": "Que tipo de apoio procura?",
+      "step2": "Conte-nos um pouco mais",
+      "submit": "Ver recursos",
+      "outputTitle": "Recursos sugeridos",
+      "divisionTag": "Baseado na divisão",
+      "strategyTag": "Estratégia",
+      "subtitle": "Responda a cada secção abaixo — os recursos sugeridos aparecem no final.",
+      "selectCategoryHint": "Selecione um tipo de apoio acima para ver opções de acompanhamento.",
+      "startOver": "Recomeçar",
+      "allFeatures": "← Todas as funcionalidades"
+    },
     "vi": {
       "title": "Hỗ trợ gia đình",
       "step1": "Bạn đang tìm loại hỗ trợ nào?",
@@ -147,7 +508,8 @@
       "strategyTag": "Chiến lược",
       "subtitle": "Trả lời từng phần bên dưới — tài nguyên gợi ý sẽ xuất hiện ở cuối.",
       "selectCategoryHint": "Chọn loại hỗ trợ ở trên để xem các tùy chọn tiếp theo.",
-      "startOver": "Bắt đầu lại"
+      "startOver": "Bắt đầu lại",
+      "allFeatures": "← Tất cả tính năng"
     }
   }
 }

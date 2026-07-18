@@ -16,6 +16,7 @@ export const ROLE_FEATURES = {
     {
       id: 'chatbot',
       title: 'Ask HCPS',
+      titleKey: 'featureAskHcps',
       description: 'Public website chatbot for policies, calendars, and general questions.',
       path: '/homepage',
       icon: MessageCircle,
@@ -26,6 +27,7 @@ export const ROLE_FEATURES = {
     {
       id: 'tutor',
       title: 'GAI Tutor',
+      titleKey: 'featureTutor',
       description: 'Socratic homework help — guided step by step, not answer dumps.',
       path: '/tutor',
       icon: GraduationCap,
@@ -34,6 +36,7 @@ export const ROLE_FEATURES = {
     {
       id: 'planner',
       title: 'Academic & Career Planner',
+      titleKey: 'featurePlanner',
       description: 'Explore strengths, post-high-school paths, and personalized course plans.',
       path: '/planner',
       icon: Map,
@@ -44,6 +47,7 @@ export const ROLE_FEATURES = {
     {
       id: 'family',
       title: 'Family Support',
+      titleKey: 'featureFamily',
       description: 'Guided intake for academic, attendance, and wellness resources.',
       path: '/family/support',
       icon: Users,
@@ -52,6 +56,7 @@ export const ROLE_FEATURES = {
     {
       id: 'chatbot',
       title: 'Ask HCPS',
+      titleKey: 'featureAskHcps',
       description: 'Chat with the division assistant about policies and how to get help.',
       path: '/homepage',
       icon: MessageCircle,
@@ -62,6 +67,7 @@ export const ROLE_FEATURES = {
     {
       id: 'insights',
       title: 'Student Insights',
+      titleKey: 'featureInsights',
       description: 'Search the student roster and generate suggested intervention plans.',
       path: '/staff/insights',
       icon: School,
@@ -72,6 +78,7 @@ export const ROLE_FEATURES = {
     {
       id: 'schedule',
       title: 'Master Schedule Builder',
+      titleKey: 'featureSchedule',
       description: 'Auto-generate draft schedules and resolve conflicts.',
       path: '/schedule',
       icon: Calendar,
@@ -80,6 +87,7 @@ export const ROLE_FEATURES = {
     {
       id: 'analysis',
       title: 'Data Analysis',
+      titleKey: 'featureAnalysis',
       description: 'Enrollment KPIs and trend charts for your building.',
       path: '/schedule/analysis',
       icon: BarChart3,
@@ -88,6 +96,7 @@ export const ROLE_FEATURES = {
     {
       id: 'analytics',
       title: 'Analytics & Audit',
+      titleKey: 'featureAnalytics',
       description: 'Usage logs, filters, and export for responsible AI oversight.',
       path: '/analytics',
       icon: Shield,
@@ -98,6 +107,7 @@ export const ROLE_FEATURES = {
     {
       id: 'query',
       title: 'Division Decision Support',
+      titleKey: 'featureLeader',
       description: 'Ask questions about division data and root-cause analysis.',
       path: '/leader/query',
       icon: Landmark,
@@ -106,6 +116,7 @@ export const ROLE_FEATURES = {
     {
       id: 'analytics',
       title: 'Analytics & Audit',
+      titleKey: 'featureAnalytics',
       description: 'Usage logs, filters, and export for responsible AI oversight.',
       path: '/analytics',
       icon: Shield,

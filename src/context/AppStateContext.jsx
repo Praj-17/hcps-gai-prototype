@@ -1,5 +1,6 @@
-import { createContext, useContext, useMemo, useState, useCallback } from 'react';
+import { createContext, useContext, useMemo, useState, useCallback, useEffect } from 'react';
 import auditLogSeed from '../data/mock/audit_log.json';
+import { isRtl } from '../utils/i18n';
 
 const AppStateContext = createContext(null);
 
@@ -49,6 +50,11 @@ export function AppStateProvider({ children }) {
   const [thumbsDownStreak, setThumbsDownStreak] = useState(0);
   const [runtimeAuditEvents, setRuntimeAuditEvents] = useState([]);
   const [triageItems, setTriageItems] = useState(seedTriageItems);
+
+  useEffect(() => {
+    document.documentElement.lang = currentLanguage === 'prs' ? 'fa' : currentLanguage;
+    document.documentElement.dir = isRtl(currentLanguage) ? 'rtl' : 'ltr';
+  }, [currentLanguage]);
 
   const showToast = useCallback((message) => {
     setToast(message);

@@ -27,6 +27,41 @@ const BAND_WELCOME = {
   high: 'Hi! I\'m your study coach for high school. Ask a homework question and I\'ll guide you step by step — I won\'t just give you the answer.',
 };
 
+/** SOL chips must match the selected grade band (never leak a higher-grade label). */
+const BAND_SOL_TAGS = {
+  elementary: {
+    default: 'SOL K–5 Math & ELA foundations',
+    math: 'SOL 5.4 — Patterns & Equations (Grade 5)',
+    science: 'SOL 4.4 — Living Systems (Grade 4)',
+    ela: 'SOL 4.5 — Reading & Theme (Grade 4)',
+  },
+  middle: {
+    default: 'SOL 6–8 Math & Science',
+    math: 'SOL 8.14 — Expressions & Equations (Grade 8)',
+    science: 'SOL LS.5 — Photosynthesis (Life Science)',
+    ela: 'SOL 7.5 — Reading & Theme (Grade 7)',
+  },
+  high: {
+    default: 'SOL A.1 — Algebra I (Grade 8–9)',
+    math: 'SOL A.1 — Expressions & Equations (Algebra I)',
+    science: 'SOL BIO.2 — Photosynthesis (Biology)',
+    ela: 'SOL E9.4 — Theme & Analysis (English 9)',
+  },
+};
+
+function subjectFromConvo(convoId, messageId) {
+  const key = `${convoId || ''} ${messageId || ''}`.toLowerCase();
+  if (key.includes('math') || key.includes('tutor-m')) return 'math';
+  if (key.includes('science') || key.includes('tutor-s')) return 'science';
+  if (key.includes('ela') || key.includes('tutor-e')) return 'ela';
+  return 'default';
+}
+
+function solTagForBand(bandId, subject = 'default') {
+  const band = BAND_SOL_TAGS[bandId] || BAND_SOL_TAGS.high;
+  return band[subject] || band.default;
+}
+
 export default function TutorChat() {
   const {
     currentLanguage,
@@ -67,7 +102,7 @@ export default function TutorChat() {
       ...script.welcome,
       text: BAND_WELCOME[bandId] || script.welcome.text,
       role: 'ai',
-      solTag: bandId === 'elementary' ? 'SOL K–5 Math & ELA foundations' : bandId === 'middle' ? 'SOL 6–8 Math & Science' : 'SOL A.1 — Algebra I (Grade 8–9)',
+      solTag: solTagForBand(bandId),
     };
     setScreenHistory(SCREEN_ID, [welcome]);
     setScreenConversationState(SCREEN_ID, null);
@@ -90,8 +125,14 @@ export default function TutorChat() {
         conversationState[SCREEN_ID]
       );
       setScreenConversationState(SCREEN_ID, newState);
-      appendMessage(SCREEN_ID, { ...message, id: `${message.id}-${Date.now()}` });
-      setExtraChips(getReplyChips(script, message));
+      const subject = subjectFromConvo(newState?.convoId, message?.id);
+      const stamped = {
+        ...message,
+        id: `${message.id}-${Date.now()}`,
+        solTag: solTagForBand(gradeBand, subject),
+      };
+      appendMessage(SCREEN_ID, stamped);
+      setExtraChips(getReplyChips(script, stamped));
       logAuditEvent({
         role: currentRole ? ROLE_LABELS[currentRole] : 'Student',
         eventType: 'Tutor interaction',
