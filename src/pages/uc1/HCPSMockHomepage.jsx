@@ -141,15 +141,7 @@ export default function HCPSMockHomepage() {
             </nav>
           </section>
 
-          <section className="home-cards grid-3">
-            <article className="card">
-              <h3>Families</h3>
-              <p>Enrollment, transportation, and engagement resources.</p>
-            </article>
-            <article className="card">
-              <h3>Students</h3>
-              <p>Academics, athletics, and career pathways.</p>
-            </article>
+          <section className="home-cards">
             <article
               className="card ask-hcps-card"
               role="button"
