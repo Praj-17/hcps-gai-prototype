@@ -14,12 +14,12 @@ import { useAppState } from '../context/AppStateContext';
 import './LandingSelect.css';
 
 const ROLES = [
-  { id: 'student', label: 'Student', desc: 'Tutor & academic planner', icon: GraduationCap },
-  { id: 'parent', label: 'Parent / Guardian', desc: 'Family support resources', icon: Users },
   { id: 'community', label: 'Community Member', desc: 'Public website chatbot', icon: UserRound },
+  { id: 'student', label: 'Student', desc: 'Tutor & academic planner', icon: GraduationCap },
   { id: 'teacher', label: 'Teacher / Staff', desc: 'Student insights & interventions', icon: School },
   { id: 'buildingAdmin', label: 'Building Administrator', desc: 'Master schedule & analytics', icon: Building2 },
   { id: 'divisionLeader', label: 'Division Leader', desc: 'Root-cause decision support', icon: Landmark },
+  { id: 'parent', label: 'Parent / Guardian', desc: 'Family support resources', icon: Users },
 ];
 
 export default function LandingSelect() {
